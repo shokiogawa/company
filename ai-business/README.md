@@ -23,3 +23,7 @@ Codexデスクトップではこの `ai-business` 自体をプロジェクトフ
 `AGENTS.md`、`.codex/agents/*.toml`、`.agents/skills/*/SKILL.md` を使用する。カスタムエージェントの必須項目は `name`、`description`、`developer_instructions`。モデルの指定を省略してセッション設定を使う。メインチャットの役割は `AGENTS.md` で指示する。サブエージェントはセッションのツール設定を引き継ぐため、役割別の利用範囲は運用上の制約として定義している。
 
 [AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md) · [サブエージェント](https://learn.chatgpt.com/docs/agent-configuration/subagents) · [Skills](https://learn.chatgpt.com/docs/build-skills) · [設定リファレンス](https://learn.chatgpt.com/docs/config-file/config-reference)
+
+## 6要素による運用
+
+参考：[AI組織の構築ガイド](https://genai-ai.co.jp/ai-kanri/blog/cc-yt-ai-company-codex-99/)。既存の役割とSkillsを維持し、[担当別メモリ](agents/README.md)、[チケット](workspace/tickets/README.md)、[成果物](workspace/output/README.md) を追加。新規業務は workspace/tickets/ に記録し、経営者は waiting/ を確認、承認後は output/final/ を利用する。旧 tasks/ は履歴として保持する。
