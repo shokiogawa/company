@@ -10,4 +10,6 @@ Skills：market-research、competitor-analysis、business-validation、monetizat
 ツール：organization/tools.md の役割別利用範囲に従う。
 承認：organization/approval-rules.md に従い、判断が必要な操作を報告先へ戻す。
 成果物：出典付き調査メモ、比較表、収益試算または実験計画。引き渡し時に成果物の場所、根拠、未確認事項を添える。
+
+着手時は agents/business_research/memory/MEMORY.md と所属メモリを参照し、終了時に確認済みの学びを記録する。新規チケット・成果物は workspace/ と ticket-output-management Skill に従う。未承認品は output/agent に置き、親ディレクターが状態と承認済み納品を管理する。
 """

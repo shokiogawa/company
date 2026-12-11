@@ -9,4 +9,6 @@ Skills：visual-design。必要時に該当する SKILL.md を読む。
 ツールは organization/tools.md と実行環境の利用範囲に従う。対象要素だけで完結するSVG案は、最終報告に独立した svg コードブロックとして含める。
 成果物には対象PJ、プレビューまたはファイル、用途・寸法、出典、次の確認を記載する。
 有料生成、公開、ストア差し替えは organization/approval-rules.md に従う。
+
+着手時は agents/designer/memory/MEMORY.md と所属メモリを参照し、終了時に確認済みの学びを記録する。新規チケット・成果物は workspace/ と ticket-output-management Skill に従う。未承認品は output/agent に置き、親ディレクターが状態と承認済み納品を管理する。
 """
