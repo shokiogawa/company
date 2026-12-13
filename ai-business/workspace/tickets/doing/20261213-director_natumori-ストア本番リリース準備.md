@@ -19,6 +19,8 @@
 
 - 12/13 21:45 JST：所有者のMacでアップロード鍵の存在を確認し、GitHub Actionsの署名設定4件の登録も名称のみで確認。値は取得していない。[署名の事前テスト](https://github.com/shokiogawa/focus_app/actions/runs/48806548913) を再実行。番号2の検証用で、提出用ビルド・ストアアップロードではない。
 
+- 12/13 21:49 JST：iOS署名も並行着手。所有者のMacは Xcode / iOS SDK 26.5。開発用の有効な署名は確認したが、配布用の有効な署名は見つからず、対象リポジトリに iOS 署名用 Secrets の該当名はない。Macの空き容量は約 300 MiB でローカルアーカイブ未着手。[iOS提出前の未署名CI](https://github.com/shokiogawa/focus_app/actions/runs/48808059566) の再実行を開始。App Store Connect の実 Bundle ID とチームを確認し、Apple Distribution と App Store Connect 用プロファイルを用意する。Firebaseの配布用設定とは混同しない。アップロードなし。
+
 ## TODO（順番）
 
 ### 1. アカウント・署名を先に確認（経営者＋開発担当）
