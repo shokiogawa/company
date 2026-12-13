@@ -10,6 +10,8 @@
 - 状態: DOING
 - 使用Skills: app-release、ticket-output-management
 
+共通手順：[モバイルアプリのストアリリース手順（Android / iOS）](../../../organization/mobile-store-release-runbook.md)。
+
 ## 現在地（2026-12-13 JST）
 
 - [Androidテスト版35](https://github.com/shokiogawa/focus_app/actions/runs/49103918006) は「夏の帰り道」アイコンを含み、Firebase App Distributionの配信成功を確認。[main CI](https://github.com/shokiogawa/focus_app/actions/runs/49103918250) はAndroid・iOSを含む4ジョブすべて成功。実機動作は未確認、ストアは未公開。 Firebase版はGoogle Play公開用ビルドではない。
