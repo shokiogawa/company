@@ -33,6 +33,8 @@
 
 - 12/13 22:20 JST：[Android の検証用 AAB](https://github.com/shokiogawa/focus_app/actions/runs/48806548913) は再実行にて署名と承認済み音源の検証がどちらも成功。番号2の旧検証版。最新版・新しい番号での提出候補作成、所有者限定の受け渡し、Play Console の公開条件確認は未完了。アップロードなし。
 
+- 12/13 22:32 JST以降：所有者が Android・iOS とも GitHub Actions＋非公開受け取りを承認。専用非公開リポジトリ `shokiogawa/natumori-release-delivery` を作成し、所有者以外の協力者なしと確認。専用ブランチと所有者の承認に限定し、[Android AAB（候補36）](https://github.com/shokiogawa/focus_app/actions/runs/49116041502)・[iOS IPA](https://github.com/shokiogawa/focus_app/actions/runs/49116039981) の検証・受け渡しを待機。iOSの証明書ファイル・照合済みプロファイルは専用環境へ登録済み。iOSのパスワードと、非公開受け取り先にだけ Contents 書き込み可能な期限付きトークンの私的入力が残る。ワークフローは構文確認済み、実行結果と成果物は未確認。ストア操作なし。
+
 ## TODO（順番）
 
 ### 1. アカウント・署名を先に確認（経営者＋開発担当）
