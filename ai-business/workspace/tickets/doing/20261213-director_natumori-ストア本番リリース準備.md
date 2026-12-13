@@ -12,11 +12,11 @@
 
 共通手順：[モバイルアプリのストアリリース手順（Android / iOS）](../../../organization/mobile-store-release-runbook.md)。
 
-## 現在地（2026-12-13 JST）
+## 現在地（2026-12-14 08:00 JST）
 
 - [Androidテスト版35](https://github.com/shokiogawa/focus_app/actions/runs/49103918006) は「夏の帰り道」アイコンを含み、Firebase App Distributionの配信成功を確認。[main CI](https://github.com/shokiogawa/focus_app/actions/runs/49103918250) はAndroid・iOSを含む4ジョブすべて成功。実機動作は未確認、ストアは未公開。 Firebase版はGoogle Play公開用ビルドではない。
-- Android：最後の [提出用AAB確認](https://github.com/shokiogawa/focus_app/actions/runs/48806548913) は本番署名の設定不足で停止。[PR #42](https://github.com/shokiogawa/focus_app/pull/42) は承認済みBGMの同梱・検証用、未マージ。
-- iOS：main CIは未署名ビルドに成功。提出前検証 [PR #43](https://github.com/shokiogawa/focus_app/pull/43) の [初回実行](https://github.com/shokiogawa/focus_app/actions/runs/48808059566) はキャンセル。App Store用署名・アップロード完了の根拠なし。
+- Android：[提出候補の署名済みAAB 36](https://github.com/shokiogawa/focus_app/actions/runs/49116041502) は検証済みで所有者が非公開で受け取り可能。Google Playには未アップロード。
+- iOS：未署名ビルドは成功。提出候補の [署名済みIPAの実行](https://github.com/shokiogawa/focus_app/actions/runs/49116039981) は所有者の承認待ち。App Store Connectには未アップロード。
 - [プライバシーポリシー](https://shokiogawa.github.io/focus_app/privacy/) は既存。審査に出すビルドの実際のデータ取り扱いと突き合わせてから申告。
 
 - 12/13 21:45 JST：所有者のMacでアップロード鍵の存在を確認し、GitHub Actionsの署名設定4件の登録も名称のみで確認。値は取得していない。[署名の事前テスト](https://github.com/shokiogawa/focus_app/actions/runs/48806548913) を再実行。番号2の検証用で、提出用ビルド・ストアアップロードではない。
@@ -38,6 +38,11 @@
 - 12/13 22:42 JST：所有者の入力後、Android/iOSの署名・非公開受け取り設定名がすべて揃ったことを確認。受け取り先は非公開かつ所有者以外の共同作業者0名。両OSの新しい実行は所有者の承認待ち。旧iOS署名検証を取り消し済み。成果物・ストア提出は未確認。
 
 - 12/13 22:52 JST：[Android ビルド36](https://github.com/shokiogawa/focus_app/actions/runs/49116041502) の署名・パッケージ・対象API・ビルド番号・BGM検証が成功。受け取り専用リポジトリの下書きにAAB（106,385,255バイト）とチェックサムの登録、SHA-256一致を確認し、所有者の個別会話へ案内。Playへのアップロードは未実施。[iOS](https://github.com/shokiogawa/focus_app/actions/runs/49116039981) は所有者の承認待ち。
+
+## 12/14 朝：提出候補の購入表示レビュー（コード確認）
+
+- [購入ダイアログ](https://github.com/shokiogawa/focus_app/blob/0271d0f30b2a1bb6e8cd15d1525335fcea5a1a61/lib/features/purchase/presentation/purchase_dialog.dart#L5-L15) のデモ決済は既定で無効。一方、[夏めぐりのセットカード](https://github.com/shokiogawa/focus_app/blob/0271d0f30b2a1bb6e8cd15d1525335fcea5a1a61/lib/features/summer_map/presentation/summer_map_page.dart#L84) と[風景の詳細](https://github.com/shokiogawa/focus_app/blob/0271d0f30b2a1bb6e8cd15d1525335fcea5a1a61/lib/features/summer_map/presentation/summer_map_page.dart#L180-L182) は別条件で 980 円／480 円や購入ボタンを表示し、[設定](https://github.com/shokiogawa/focus_app/blob/0271d0f30b2a1bb6e8cd15d1525335fcea5a1a61/lib/features/settings/presentation/settings_page.dart#L14) にもデモ購入表示が残る。購入画面の無効化だけでは表示は消えない。
+- 初版を課金なしにする場合の受け入れ条件：新規インストールで、セット、個別価格、購入ボタン、設定の購入表示が出ない。未解放の風景は購入できるように見せず、公開対象の風景・タイマー・記録を従来どおり使える。Android / iPhone の候補版で確認し、修正があれば再署名してから提出。課金する場合はデモ表示／処理を実決済・復元に置き換える。今回はコード変更なし。
 
 ## TODO（順番）
 
@@ -63,7 +68,7 @@
 - [ ] 対象ビルド・公開範囲・手順を示して、各ストアの提出と公開の承認を確認。Appleは手動リリース推奨。承認後にストアへ提出し、審査通過後に公開。ストアの公開URLとインストール可否まで確認。
 
 ## ストア掲載原稿
-- [日本語の掲載文・スクリーンショット構成](20261213-director_natumori-ストア掲載原稿.md) を準備。ログインが必要なため、両ストアとも入稿・提出は未実施。直近の署名済み提出ビルドは未確認。
+- [日本語の掲載文・スクリーンショット構成](20261213-director_natumori-ストア掲載原稿.md) を準備。ログインが必要なため、両ストアとも入稿・提出は未実施。Androidは署名済み候補36を確認。iOSの署名済み候補は未確認。
 
 ## 成果物・受入条件
 [アプリ側の公開手順](https://github.com/shokiogawa/focus_app/blob/main/docs/store-release.md)。両OSの署名済みビルド、申告・掲載素材・実機確認の証跡、提出・公開の承認が揃うこと。**このチケット追加では、提出・公開・アプリコード変更は行っていない。**
