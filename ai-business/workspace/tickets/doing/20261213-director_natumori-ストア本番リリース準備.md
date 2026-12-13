@@ -25,6 +25,8 @@
 
 - 12/13 22:00 JST：Macにダウンロードした App Store 用プロファイルが有効で、natumori の Bundle ID と Mac 上の有効な Apple Distribution 証明書に一致することを確認。[iOS の未署名事前ビルド](https://github.com/shokiogawa/focus_app/actions/runs/48808059566) で SDK、コンパイル、承認済み BGM の検証が成功。署名済みビルドと App Store Connect へのアップロードは未実施。
 
+- 12/13 22:05 JST：配布用鍵を所有者の Mac に書き出したことを確認し、所有者のみ読み書き可能に設定。内容は未閲覧、外部送信なし。Mac の空きは約 280 MiB。ブランチを制限した署名専用の GitHub Actions 環境か、空きを確保した Mac のどちらで署名するか確認待ち。公開アーティファクト、ストア操作なし。
+
 ## TODO（順番）
 
 ### 1. アカウント・署名を先に確認（経営者＋開発担当）
