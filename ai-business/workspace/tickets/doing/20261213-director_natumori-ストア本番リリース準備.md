@@ -17,6 +17,8 @@
 - iOS：main CIは未署名ビルドに成功。提出前検証 [PR #43](https://github.com/shokiogawa/focus_app/pull/43) の [初回実行](https://github.com/shokiogawa/focus_app/actions/runs/48808059566) はキャンセル。App Store用署名・アップロード完了の根拠なし。
 - [プライバシーポリシー](https://shokiogawa.github.io/focus_app/privacy/) は既存。審査に出すビルドの実際のデータ取り扱いと突き合わせてから申告。
 
+- 12/13 21:45 JST：所有者のMacでアップロード鍵の存在を確認し、GitHub Actionsの署名設定4件の登録も名称のみで確認。値は取得していない。[署名の事前テスト](https://github.com/shokiogawa/focus_app/actions/runs/48806548913) を再実行。番号2の検証用で、提出用ビルド・ストアアップロードではない。
+
 ## TODO（順番）
 
 ### 1. アカウント・署名を先に確認（経営者＋開発担当）
