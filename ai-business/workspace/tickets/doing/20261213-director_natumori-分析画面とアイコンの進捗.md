@@ -62,3 +62,8 @@
 ### 新デザインのmain反映（2026-12-13 13:11 JST）
 - 経営者が13:10 JSTに [実装PR #47](https://github.com/shokiogawa/focus_app/pull/47) のmainマージを指示。[CI](https://github.com/shokiogawa/focus_app/actions/runs/49064302090) が全4ジョブ成功後、[mainへ反映](https://github.com/shokiogawa/focus_app/commit/67a86e9809bfb032a7ba343810e64f8436857569)。
 - マージ後のFirebase配信、実機動作、ストア提出・公開は未確認。CI成功とは分けて追跡する。
+
+### main反映後の検証（2026-12-13 13:18 JST）
+- [main CI](https://github.com/shokiogawa/focus_app/actions/runs/49065314733) の分析・テスト、Android・iOSビルドとBGM確認が成功。[Android Firebaseテスト版34](https://github.com/shokiogawa/focus_app/actions/runs/49065314527) で Distribute Android の成功を確認。
+- iPhoneは [初回の新デザイン実行画面](https://github.com/shokiogawa/focus_app/actions/runs/49063346444) を4画面確認。表示を変えない不要importの削除後の[再撮影](https://github.com/shokiogawa/focus_app/actions/runs/49064296549)はシミュレーター準備で時間切れのため、初回撮影を実装の見た目の参考とする。
+- 次はFirebase版34で実機確認。ストアは未公開。旧ビルド32・33は配信失敗の履歴として残す。
