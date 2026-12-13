@@ -12,7 +12,7 @@
 
 ## 現在地（2026-12-13 JST）
 
-- [Android Firebase版34](https://github.com/shokiogawa/focus_app/actions/runs/49065314527) は配信済み。新デザインと日付別記録を含むが、「夏の帰り道」アイコンの [PR #48](https://github.com/shokiogawa/focus_app/pull/48) は確認時点でCI中。Firebase版はGoogle Play公開用ビルドではない。
+- [Android Firebase版34](https://github.com/shokiogawa/focus_app/actions/runs/49065314527) は配信済み。新デザインと日付別記録を含むが、「夏の帰り道」アイコンの [PR #48](https://github.com/shokiogawa/focus_app/pull/48) は両OSを含むCI成功後、mainへ反映済み。新アイコンを含むFirebaseテスト版は確認待ち。Firebase版はGoogle Play公開用ビルドではない。
 - Android：最後の [提出用AAB確認](https://github.com/shokiogawa/focus_app/actions/runs/48806548913) は本番署名の設定不足で停止。[PR #42](https://github.com/shokiogawa/focus_app/pull/42) は承認済みBGMの同梱・検証用、未マージ。
 - iOS：main CIは未署名ビルドに成功。提出前検証 [PR #43](https://github.com/shokiogawa/focus_app/pull/43) の [初回実行](https://github.com/shokiogawa/focus_app/actions/runs/48808059566) はキャンセル。App Store用署名・アップロード完了の根拠なし。
 - [プライバシーポリシー](https://shokiogawa.github.io/focus_app/privacy/) は既存。審査に出すビルドの実際のデータ取り扱いと突き合わせてから申告。
