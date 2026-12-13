@@ -29,6 +29,8 @@
 
 - 12/13 22:06 JST：所有者が GitHub Actions での iOS 署名を選択。専用環境は専用ブランチのみ、所有者レビュー必須・管理者によるバイパス無効と確認。最新版 main を土台に署名・IPA 検証のみの [実行](https://github.com/shokiogawa/focus_app/actions/runs/49113431788) を準備。公開アーティファクトへの保存・ストア送信なし。main へ未マージ。
 
+- 12/13 22:20 JST：[Android の検証用 AAB](https://github.com/shokiogawa/focus_app/actions/runs/48806548913) は再実行にて署名と承認済み音源の検証がどちらも成功。番号2の旧検証版。最新版・新しい番号での提出候補作成、所有者限定の受け渡し、Play Console の公開条件確認は未完了。アップロードなし。
+
 ## TODO（順番）
 
 ### 1. アカウント・署名を先に確認（経営者＋開発担当）
