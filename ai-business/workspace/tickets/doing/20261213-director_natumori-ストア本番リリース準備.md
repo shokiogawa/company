@@ -23,6 +23,8 @@
 
 - 12/13 21:56 JST：所有者のMacに有効な Apple Distribution 証明書を1件確認。`com.shokiogawa.focusapp` に一致する有効な App Store 用プロファイルは端末上で未確認。App Store Connect 側の Bundle ID を確認し、対象プロファイルを作成するよう案内。証明書のエクスポート・CI登録・アップロードは未実施。
 
+- 12/13 22:00 JST：Macにダウンロードした App Store 用プロファイルが有効で、natumori の Bundle ID と Mac 上の有効な Apple Distribution 証明書に一致することを確認。[iOS の未署名事前ビルド](https://github.com/shokiogawa/focus_app/actions/runs/48808059566) で SDK、コンパイル、承認済み BGM の検証が成功。署名済みビルドと App Store Connect へのアップロードは未実施。
+
 ## TODO（順番）
 
 ### 1. アカウント・署名を先に確認（経営者＋開発担当）
