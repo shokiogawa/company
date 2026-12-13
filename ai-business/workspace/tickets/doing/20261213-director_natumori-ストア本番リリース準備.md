@@ -1,0 +1,43 @@
+# natumori 本番リリース TODO（Android・iOS）
+
+- ID: 20261213-director_natumori-ストア本番リリース準備
+- 案件: natumori（focus_app）
+- 発行日: 2026-12-13 JST
+- 担当: 開発担当AI（ビルド）、デザイナーAI（画像）、natumoriディレクター（提出準備）
+- 管理ディレクター: natumoriディレクター／事業統括
+- 期限: 初回公開日は未設定
+- 優先度: 高
+- 状態: DOING
+- 使用Skills: app-release、ticket-output-management
+
+## 現在地（2026-12-13 JST）
+
+- [Android Firebase版34](https://github.com/shokiogawa/focus_app/actions/runs/49065314527) は配信済み。新デザインと日付別記録を含むが、「夏の帰り道」アイコンの [PR #48](https://github.com/shokiogawa/focus_app/pull/48) は確認時点でCI中。Firebase版はGoogle Play公開用ビルドではない。
+- Android：最後の [提出用AAB確認](https://github.com/shokiogawa/focus_app/actions/runs/48806548913) は本番署名の設定不足で停止。[PR #42](https://github.com/shokiogawa/focus_app/pull/42) は承認済みBGMの同梱・検証用、未マージ。
+- iOS：main CIは未署名ビルドに成功。提出前検証 [PR #43](https://github.com/shokiogawa/focus_app/pull/43) の [初回実行](https://github.com/shokiogawa/focus_app/actions/runs/48808059566) はキャンセル。App Store用署名・アップロード完了の根拠なし。
+- [プライバシーポリシー](https://shokiogawa.github.io/focus_app/privacy/) は既存。審査に出すビルドの実際のデータ取り扱いと突き合わせてから申告。
+
+## TODO（順番）
+
+### 1. アカウント・署名を先に確認（経営者＋開発担当）
+- [ ] Play Consoleで対象アプリの本番アクセス、アカウントの確認状況・猶予期限、パッケージID `com.shokiogawa.focusapp` を確認。該当する個人アカウントに限り、クローズドテストで12人以上が14日間連続参加した後に本番アクセスを申請。Firebaseでは代替不可。[公式要件](https://support.google.com/googleplay/android-developer/answer/14151465)
+- [ ] Android：初回アップロード用の鍵を所有者管理で安全に作成・バックアップし、GitHub Actionsに署名Secretsを登録済みか確認。未登録なら登録。鍵とパスワードはチャット・Git・成果物に載せない。[Play App Signing](https://support.google.com/googleplay/android-developer/answer/9842756)
+- [ ] iOS：App Store Connectのアプリレコード、Bundle ID、チーム、署名方法、アップロード権限を確認。App Store提出に使える証明書／プロファイルまたは管理署名が必要。暗号化・輸出申告も確認。
+
+### 2. 公開ビルドの仕様を固める（開発担当）
+- [ ] 新アイコン反映後のmainを候補SHAに固定。ストア版番号の案は1.0.0。AndroidのversionCodeとiOSのbuild番号は過去提出分・候補間で競合しない番号を選ぶ。
+- [ ] 初版は「広告なし・実課金なし」を推奨（未決定）。その場合はデモ購入を無効にするだけでなく、夏めぐりの480円・980円表示や設定のデモ表記など、購入できると誤解される導線を隠す。「特別な夏」は初回に何を見せるか確定する。広告や買い切りを入れるなら本物のストア決済／復元、SDKと申告を先に確認。
+- [ ] Androidは署名付きAABを作り、対象API、署名証明書、パッケージID、アイコン、versionCode、承認済みBGMの同梱を検証。公開GitHubアーティファクトに非公開音源入りビルドを置かない。[対象API](https://support.google.com/googleplay/android-developer/answer/11926878)
+- [ ] iOSはSDK事前チェックをやり直し、提出用の署名済みアーカイブ／IPAを作る。App Store Connectにアップロード可能なSDKと、対象Bundle ID・アイコン・BGMを確認。[Appleの最小SDK要件](https://developer.apple.com/support/upcoming-requirements/requirement-20260428a/)
+
+### 3. 実機・ストア原稿（開発／デザイン／マーケティング）
+- [ ] Android・iPhoneで初回起動、集中開始〜終了、記録保存／当日合算、ロック中のBGM・環境音、割込み復帰と二重記録防止、オフライン、版更新時の記録保持を確認。iOSはTestFlight内部テスト等で提出候補を確認。
+- [ ] 最新の公開候補でストア画像を撮り直す（ホーム・夏めぐり・記録）。iPadをサポートする場合は必要サイズの実画面を確認。Playのアイコン・フィーチャーグラフィック、説明文・カテゴリ・公開地域・年齢区分、Appleの審査メモ・サポートURLを用意。
+- [ ] ポリシー本文、Play データセーフティ、Apple App Privacyを本番候補のSDKと挙動に揃える。BGM・環境音・画像の商用利用範囲と必要なクレジットを再確認する。[Googleの申告案内](https://support.google.com/googleplay/android-developer/answer/10787469)・[Appleの申告案内](https://developer.apple.com/help/app-store-connect/manage-app-information/manage-app-privacy/)
+
+### 4. 審査提出と一般公開（経営者承認）
+- [ ] AndroidのPlay登録／アップロード、必要な確認・テスト・本番アクセスを完了。iOSのスクリーンショット・メタデータとビルドを揃える。
+- [ ] 対象ビルド・公開範囲・手順を示して、各ストアの提出と公開の承認を確認。Appleは手動リリース推奨。承認後にストアへ提出し、審査通過後に公開。ストアの公開URLとインストール可否まで確認。
+
+## 成果物・受入条件
+[アプリ側の公開手順](https://github.com/shokiogawa/focus_app/blob/main/docs/store-release.md)。両OSの署名済みビルド、申告・掲載素材・実機確認の証跡、提出・公開の承認が揃うこと。**このチケット追加では、提出・公開・アプリコード変更は行っていない。**
