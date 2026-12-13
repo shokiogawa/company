@@ -58,3 +58,7 @@
 ### デザイン実装の進捗
 - 2026-12-13 12:46 JST：経営者がモックのデザインで開発を依頼。マージ・配信の指示ではない。
 - [実装PR #47](https://github.com/shokiogawa/focus_app/pull/47)。風景、60分の達成、解放条件と既存操作は維持。記録の補間lintを修正。CI・シミュレーター検証が次。マージ、Firebase配信、ストア公開は未実施。
+
+### 新デザインのmain反映（2026-12-13 13:11 JST）
+- 経営者が13:10 JSTに [実装PR #47](https://github.com/shokiogawa/focus_app/pull/47) のmainマージを指示。[CI](https://github.com/shokiogawa/focus_app/actions/runs/49064302090) が全4ジョブ成功後、[mainへ反映](https://github.com/shokiogawa/focus_app/commit/67a86e9809bfb032a7ba343810e64f8436857569)。
+- マージ後のFirebase配信、実機動作、ストア提出・公開は未確認。CI成功とは分けて追跡する。
