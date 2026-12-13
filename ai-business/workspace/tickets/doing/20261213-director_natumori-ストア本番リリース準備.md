@@ -21,6 +21,8 @@
 
 - 12/13 21:49 JST：iOS署名も並行着手。所有者のMacは Xcode / iOS SDK 26.5。開発用の有効な署名は確認したが、配布用の有効な署名は見つからず、対象リポジトリに iOS 署名用 Secrets の該当名はない。Macの空き容量は約 300 MiB でローカルアーカイブ未着手。[iOS提出前の未署名CI](https://github.com/shokiogawa/focus_app/actions/runs/48808059566) の再実行を開始。App Store Connect の実 Bundle ID とチームを確認し、Apple Distribution と App Store Connect 用プロファイルを用意する。Firebaseの配布用設定とは混同しない。アップロードなし。
 
+- 12/13 21:56 JST：所有者のMacに有効な Apple Distribution 証明書を1件確認。`com.shokiogawa.focusapp` に一致する有効な App Store 用プロファイルは端末上で未確認。App Store Connect 側の Bundle ID を確認し、対象プロファイルを作成するよう案内。証明書のエクスポート・CI登録・アップロードは未実施。
+
 ## TODO（順番）
 
 ### 1. アカウント・署名を先に確認（経営者＋開発担当）
