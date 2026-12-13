@@ -23,6 +23,8 @@
 
 ## 3. 所有者だけが成果物を受け取れる状態にする
 
+初回セットアップと他アプリへの差し替えは [非公開ビルド受け渡しの設定テンプレート](mobile-private-delivery-setup.md) を使う。
+
 - [ ] 公開ソースリポジトリの Actions アーティファクト、キャッシュ、Git の差分、Release に AAB/IPA（承認済みでも非公開の素材を含む）を置かない。所有者のMacで生成するか、所有者だけがアクセスできる非公開の専用受取先へ転送する。
 - [ ] 専用 GitHub リポジトリを使う場合は、共有先なし・可視性 Private を所有者が確認。転送には、その1リポジトリだけを対象とする期限付きの fine-grained token（Contents: write）を専用 Environment に登録する。広範な個人トークンや通常の `GITHUB_TOKEN` を転用しない。転送直前にも宛先の所有者・可視性を検査し、一致しなければ停止する。
 - [ ] 一意のファイル名とビルド番号でアップロードし、元ファイルの SHA-256 と受取先の照合結果、サイズ、対応するコミットとCIリンクを記録。所有者アカウントで実際にダウンロードできることまで確認する。URLは所有者のプライベートな連絡先に届ける。保管期限とトークン失効日も決める。
@@ -44,8 +46,8 @@
 
 - ソースは `shokiogawa/focus_app`。両OSのIDは `com.shokiogawa.focusapp`。公開用アプリレコード・権限は各コンソールで最終照合。
 - Android：[Firebase版35](https://github.com/shokiogawa/focus_app/actions/runs/49103918006) はテスト配信済み。旧番号2の[署名・BGM検証](https://github.com/shokiogawa/focus_app/actions/runs/48806548913) は成功したが、AABは非公開素材を守るため保存していない。**提出候補は番号36を予定**。Play / Firebase の新しい番号に先行がないことを確認してから確定。
-- iOS：[未署名の事前ビルド](https://github.com/shokiogawa/focus_app/actions/runs/48808059566) は成功。所有者のMac上で有効な Apple Distribution 証明書と一致するプロファイルを確認済み。[署名検証ジョブ](https://github.com/shokiogawa/focus_app/actions/runs/49113431788) の準備は、署名済みIPAを取得できたことを意味しない。
-- 両OSとも GitHub Actions で署名し、所有者だけがアクセスできる専用の非公開受取リポジトリへ渡す方針。環境設定、トークン、署名済み成果物を受け取れる経路を確認中。ストアのアップロード、審査提出、一般公開はいずれも未実施。
+- iOS：[未署名の事前ビルド](https://github.com/shokiogawa/focus_app/actions/runs/48808059566) は成功。所有者のMac上で有効な Apple Distribution 証明書と一致するプロファイルを確認済み。旧署名検証は置き換え、[非公開受け取り用IPAジョブ](https://github.com/shokiogawa/focus_app/actions/runs/49116039981) を準備。署名済みIPAを取得できたことを意味しない。
+- 両OSとも GitHub Actions で署名し、所有者だけがアクセスできる専用の非公開受取リポジトリへ渡す方針。環境の保護と登録名を確認済み。両OSのジョブを実行し、署名後に非公開受け取り先で実物を確認する。ストアのアップロード、審査提出、一般公開はいずれも未実施。
 - 進捗・残作業は [natumori 本番リリースチケット](../workspace/tickets/doing/20261213-director_natumori-ストア本番リリース準備.md) で管理。承認元、日時、対象、確認できた証跡を残す。
 
 ## 公式資料（実行前に最新版を確認）
