@@ -67,3 +67,7 @@
 - [main CI](https://github.com/shokiogawa/focus_app/actions/runs/49065314733) の分析・テスト、Android・iOSビルドとBGM確認が成功。[Android Firebaseテスト版34](https://github.com/shokiogawa/focus_app/actions/runs/49065314527) で Distribute Android の成功を確認。
 - iPhoneは [初回の新デザイン実行画面](https://github.com/shokiogawa/focus_app/actions/runs/49063346444) を4画面確認。表示を変えない不要importの削除後の[再撮影](https://github.com/shokiogawa/focus_app/actions/runs/49064296549)はシミュレーター準備で時間切れのため、初回撮影を実装の見た目の参考とする。
 - 次はFirebase版34で実機確認。ストアは未公開。旧ビルド32・33は配信失敗の履歴として残す。
+
+### 「夏の宵」アイコン案（2026-12-13 夜）
+- 既存ストップウォッチは維持し、背景 #132137、輪郭 #BDD6E5、三日月 #F4DCA0。波を落ち着いた青2色に。比較画像はチャットの確認用。
+- 経営者の意向を受けた案で、採用・本体変更は未実施。Firebaseテスト版34は引き続き朝日版。
