@@ -25,13 +25,14 @@
 - [ ] iOS：App Store Connectのアプリレコード、Bundle ID、チーム、署名方法、アップロード権限を確認。App Store提出に使える証明書／プロファイルまたは管理署名が必要。暗号化・輸出申告も確認。
 
 ### 2. 公開ビルドの仕様を固める（開発担当）
-- [ ] 新アイコン反映後のmainを候補SHAに固定。ストア版番号の案は1.0.0。AndroidのversionCodeとiOSのbuild番号は過去提出分・候補間で競合しない番号を選ぶ。
+- [ ] 新アイコン反映後のmainを候補SHAに固定。ストア版番号の案は1.0.0。Androidの `versionCode` はテスト／ストア間で単調増加するよう明示的に指定。現時点では Firebase の 35 より大きく、作成時点の最新テスト／提出済み番号も上回ること。[Firebaseログ](https://github.com/shokiogawa/focus_app/actions/runs/49103918006/job/151048064413) は 35、[ストアCI](https://github.com/shokiogawa/focus_app/actions/runs/48806548913/job/150058365049) は署名前に停止し、ビルド予定番号は 2。別々の CI 実行番号をそのまま使わない。iOS の build 番号も既存の提出候補と衝突しないようにする。
 - [ ] 初版は「広告なし・実課金なし」を推奨（未決定）。その場合はデモ購入を無効にするだけでなく、夏めぐりの480円・980円表示や設定のデモ表記など、購入できると誤解される導線を隠す。「特別な夏」は初回に何を見せるか確定する。広告や買い切りを入れるなら本物のストア決済／復元、SDKと申告を先に確認。
-- [ ] Androidは署名付きAABを作り、対象API、署名証明書、パッケージID、アイコン、versionCode、承認済みBGMの同梱を検証。公開GitHubアーティファクトに非公開音源入りビルドを置かない。[対象API](https://support.google.com/googleplay/android-developer/answer/11926878)
+- [ ] Androidは署名付きAABを作り、対象API、署名証明書、パッケージID、アイコン、versionCode、承認済みBGMの同梱を検証。再実行前に、検証済み AAB を所有者が受け取れる経路（所有者の Mac で生成・検証、または所有者限定のストレージへの受け渡し）を決める。PR #42 は公開 GitHub アーティファクトへのアップロードを削除しており、代替経路は未設定。非公開音源入りビルドは公開しない。[対象API](https://support.google.com/googleplay/android-developer/answer/11926878)
 - [ ] iOSはSDK事前チェックをやり直し、提出用の署名済みアーカイブ／IPAを作る。App Store Connectにアップロード可能なSDKと、対象Bundle ID・アイコン・BGMを確認。[Appleの最小SDK要件](https://developer.apple.com/support/upcoming-requirements/requirement-20260428a/)
 
 ### 3. 実機・ストア原稿（開発／デザイン／マーケティング）
 - [ ] Android・iPhoneで初回起動、集中開始〜終了、記録保存／当日合算、ロック中のBGM・環境音、割込み復帰と二重記録防止、オフライン、版更新時の記録保持を確認。iOSはTestFlight内部テスト等で提出候補を確認。
+- [ ] Android の Firebase 版からの移行：配信済み APK の証明書の SHA-256 を、Play Console の**アプリ署名証明書**（アップロード証明書ではない）と突合する。Firebase 版の実署名は未確認。別端末にダミーの集中記録を作り、上書き更新と強制終了・再起動後に日付別グラフと夏めぐりの進捗が残るか確認する。署名不一致なら上書き更新は不可。実データがある端末でアンインストールしない。保存が必要な記録がある場合のみ、ローカルの書き出し・復元をリリース前に検討。[Android の更新条件](https://developer.android.com/google/play/app-updates)
 - [ ] 最新の公開候補でストア画像を撮り直す（ホーム・夏めぐり・記録）。iPadをサポートする場合は必要サイズの実画面を確認。Playのアイコン・フィーチャーグラフィック、説明文・カテゴリ・公開地域・年齢区分、Appleの審査メモ・サポートURLを用意。
 - [ ] ポリシー本文、Play データセーフティ、Apple App Privacyを本番候補のSDKと挙動に揃える。BGM・環境音・画像の商用利用範囲と必要なクレジットを再確認する。[Googleの申告案内](https://support.google.com/googleplay/android-developer/answer/10787469)・[Appleの申告案内](https://developer.apple.com/help/app-store-connect/manage-app-information/manage-app-privacy/)
 
