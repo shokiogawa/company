@@ -83,3 +83,4 @@
 - 20:16 JST承認：PR #48のmainマージ。CI完了待ち。ストアの変更承認とは別。
 
 - 20:27 JST：[PR #48](https://github.com/shokiogawa/focus_app/pull/48) の [CI](https://github.com/shokiogawa/focus_app/actions/runs/49102748770) がAndroid・iOSを含めて全4ジョブ成功し、承認どおり [mainへ反映](https://github.com/shokiogawa/focus_app/commit/7f4118b490cc2419e2471e7adf96eb595dec9620)。Firebaseは自動配信の結果待ち。ストア操作なし。
+- 20:45 JSTの確認：[Androidテスト版35](https://github.com/shokiogawa/focus_app/actions/runs/49103918006) は「夏の帰り道」アイコンを含み、Firebase App Distributionの配信成功を確認。[main CI](https://github.com/shokiogawa/focus_app/actions/runs/49103918250) はAndroid・iOSを含む4ジョブすべて成功。実機動作は未確認、ストアは未公開。
