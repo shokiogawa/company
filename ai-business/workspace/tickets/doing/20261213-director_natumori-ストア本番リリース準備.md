@@ -1,0 +1,98 @@
+# natumori 本番リリース TODO（Android・iOS）
+
+- ID: 20261213-director_natumori-ストア本番リリース準備
+- 案件: natumori（focus_app）
+- 発行日: 2026-12-13 JST
+- 担当: 開発担当AI（ビルド）、デザイナーAI（画像）、natumoriディレクター（提出準備）
+- 管理ディレクター: natumoriディレクター／事業統括
+- 期限: 初回公開日は未設定
+- 優先度: 高
+- 状態: DOING
+- 使用Skills: app-release、ticket-output-management
+
+共通手順：[モバイルアプリのストアリリース手順（Android / iOS）](../../../organization/mobile-store-release-runbook.md)。
+
+## 現在地（2026-12-14 08:00 JST）
+
+- [Androidテスト版35](https://github.com/shokiogawa/focus_app/actions/runs/49103918006) は「夏の帰り道」アイコンを含み、Firebase App Distributionの配信成功を確認。[main CI](https://github.com/shokiogawa/focus_app/actions/runs/49103918250) はAndroid・iOSを含む4ジョブすべて成功。実機動作は未確認、ストアは未公開。 Firebase版はGoogle Play公開用ビルドではない。
+- Android：[提出候補の署名済みAAB 36](https://github.com/shokiogawa/focus_app/actions/runs/49116041502) は検証済みで所有者が非公開で受け取り可能。Google Playには未アップロード。
+- iOS：未署名ビルドは成功。提出候補の [署名済みIPAの実行](https://github.com/shokiogawa/focus_app/actions/runs/49116039981) は所有者の承認待ち。App Store Connectには未アップロード。
+- [プライバシーポリシー](https://shokiogawa.github.io/focus_app/privacy/) は既存。審査に出すビルドの実際のデータ取り扱いと突き合わせてから申告。
+
+- 12/13 21:45 JST：所有者のMacでアップロード鍵の存在を確認し、GitHub Actionsの署名設定4件の登録も名称のみで確認。値は取得していない。[署名の事前テスト](https://github.com/shokiogawa/focus_app/actions/runs/48806548913) を再実行。番号2の検証用で、提出用ビルド・ストアアップロードではない。
+
+- 12/13 21:49 JST：iOS署名も並行着手。所有者のMacは Xcode / iOS SDK 26.5。開発用の有効な署名は確認したが、配布用の有効な署名は見つからず、対象リポジトリに iOS 署名用 Secrets の該当名はない。Macの空き容量は約 300 MiB でローカルアーカイブ未着手。[iOS提出前の未署名CI](https://github.com/shokiogawa/focus_app/actions/runs/48808059566) の再実行を開始。App Store Connect の実 Bundle ID とチームを確認し、Apple Distribution と App Store Connect 用プロファイルを用意する。Firebaseの配布用設定とは混同しない。アップロードなし。
+
+- 12/13 21:56 JST：所有者のMacに有効な Apple Distribution 証明書を1件確認。`com.shokiogawa.focusapp` に一致する有効な App Store 用プロファイルは端末上で未確認。App Store Connect 側の Bundle ID を確認し、対象プロファイルを作成するよう案内。証明書のエクスポート・CI登録・アップロードは未実施。
+
+- 12/13 22:00 JST：Macにダウンロードした App Store 用プロファイルが有効で、natumori の Bundle ID と Mac 上の有効な Apple Distribution 証明書に一致することを確認。[iOS の未署名事前ビルド](https://github.com/shokiogawa/focus_app/actions/runs/48808059566) で SDK、コンパイル、承認済み BGM の検証が成功。署名済みビルドと App Store Connect へのアップロードは未実施。
+
+- 12/13 22:05 JST：配布用鍵を所有者の Mac に書き出したことを確認し、所有者のみ読み書き可能に設定。内容は未閲覧、外部送信なし。Mac の空きは約 280 MiB。ブランチを制限した署名専用の GitHub Actions 環境か、空きを確保した Mac のどちらで署名するか確認待ち。公開アーティファクト、ストア操作なし。
+
+- 12/13 22:06 JST：所有者が GitHub Actions での iOS 署名を選択。専用環境は専用ブランチのみ、所有者レビュー必須・管理者によるバイパス無効と確認。最新版 main を土台に署名・IPA 検証のみの [実行](https://github.com/shokiogawa/focus_app/actions/runs/49113431788) を準備。公開アーティファクトへの保存・ストア送信なし。main へ未マージ。
+
+- 12/13 22:20 JST：[Android の検証用 AAB](https://github.com/shokiogawa/focus_app/actions/runs/48806548913) は再実行にて署名と承認済み音源の検証がどちらも成功。番号2の旧検証版。最新版・新しい番号での提出候補作成、所有者限定の受け渡し、Play Console の公開条件確認は未完了。アップロードなし。
+
+- 12/13 22:32 JST以降：所有者が Android・iOS とも GitHub Actions＋非公開受け取りを承認。専用非公開リポジトリ `shokiogawa/natumori-release-delivery` を作成し、所有者以外の協力者なしと確認。専用ブランチと所有者の承認に限定し、[Android AAB（候補36）](https://github.com/shokiogawa/focus_app/actions/runs/49116041502)・[iOS IPA](https://github.com/shokiogawa/focus_app/actions/runs/49116039981) の検証・受け渡しを待機。iOSの証明書ファイル・照合済みプロファイルは専用環境へ登録済み。iOSのパスワードと、非公開受け取り先にだけ Contents 書き込み可能な期限付きトークンの私的入力が残る。ワークフローは構文確認済み、実行結果と成果物は未確認。ストア操作なし。
+
+- 12/13 22:42 JST：所有者の入力後、Android/iOSの署名・非公開受け取り設定名がすべて揃ったことを確認。受け取り先は非公開かつ所有者以外の共同作業者0名。両OSの新しい実行は所有者の承認待ち。旧iOS署名検証を取り消し済み。成果物・ストア提出は未確認。
+
+- 12/13 22:52 JST：[Android ビルド36](https://github.com/shokiogawa/focus_app/actions/runs/49116041502) の署名・パッケージ・対象API・ビルド番号・BGM検証が成功。受け取り専用リポジトリの下書きにAAB（106,385,255バイト）とチェックサムの登録、SHA-256一致を確認し、所有者の個別会話へ案内。Playへのアップロードは未実施。[iOS](https://github.com/shokiogawa/focus_app/actions/runs/49116039981) は所有者の承認待ち。
+
+## 12/14 朝：提出候補の購入表示レビュー（コード確認）
+
+- [購入ダイアログ](https://github.com/shokiogawa/focus_app/blob/0271d0f30b2a1bb6e8cd15d1525335fcea5a1a61/lib/features/purchase/presentation/purchase_dialog.dart#L5-L15) のデモ決済は既定で無効。一方、[夏めぐりのセットカード](https://github.com/shokiogawa/focus_app/blob/0271d0f30b2a1bb6e8cd15d1525335fcea5a1a61/lib/features/summer_map/presentation/summer_map_page.dart#L84) と[風景の詳細](https://github.com/shokiogawa/focus_app/blob/0271d0f30b2a1bb6e8cd15d1525335fcea5a1a61/lib/features/summer_map/presentation/summer_map_page.dart#L180-L182) は別条件で 980 円／480 円や購入ボタンを表示し、[設定](https://github.com/shokiogawa/focus_app/blob/0271d0f30b2a1bb6e8cd15d1525335fcea5a1a61/lib/features/settings/presentation/settings_page.dart#L14) にもデモ購入表示が残る。購入画面の無効化だけでは表示は消えない。
+- 初版を課金なしにする場合の受け入れ条件：新規インストールで、セット、個別価格、購入ボタン、設定の購入表示が出ない。未解放の風景は購入できるように見せず、公開対象の風景・タイマー・記録を従来どおり使える。Android / iPhone の候補版で確認し、修正があれば再署名してから提出。課金する場合はデモ表示／処理を実決済・復元に置き換える。今回はコード変更なし。
+
+## TODO（順番）
+
+### 1. アカウント・署名を先に確認（経営者＋開発担当）
+- [ ] Play Consoleで対象アプリの本番アクセス、アカウントの確認状況・猶予期限、パッケージID `com.shokiogawa.focusapp` を確認。該当する個人アカウントに限り、クローズドテストで12人以上が14日間連続参加した後に本番アクセスを申請。Firebaseでは代替不可。[公式要件](https://support.google.com/googleplay/android-developer/answer/14151465)
+- [ ] Android：初回アップロード用の鍵を所有者管理で安全に作成・バックアップし、GitHub Actionsに署名Secretsを登録済みか確認。未登録なら登録。鍵とパスワードはチャット・Git・成果物に載せない。[Play App Signing](https://support.google.com/googleplay/android-developer/answer/9842756)
+- [ ] iOS：App Store Connectのアプリレコード、Bundle ID、チーム、署名方法、アップロード権限を確認。App Store提出に使える証明書／プロファイルまたは管理署名が必要。暗号化・輸出申告も確認。
+
+### 2. 公開ビルドの仕様を固める（開発担当）
+- [ ] 新アイコン反映後のmainを候補SHAに固定。ストア版番号の案は1.0.0。Androidの `versionCode` はテスト／ストア間で単調増加するよう明示的に指定。現時点では Firebase の 35 より大きく、作成時点の最新テスト／提出済み番号も上回ること。[Firebaseログ](https://github.com/shokiogawa/focus_app/actions/runs/49103918006/job/151048064413) は 35、[ストアCI](https://github.com/shokiogawa/focus_app/actions/runs/48806548913/job/150058365049) は署名前に停止し、ビルド予定番号は 2。別々の CI 実行番号をそのまま使わない。iOS の build 番号も既存の提出候補と衝突しないようにする。
+- [ ] 初版は「広告なし・実課金なし」を推奨（未決定）。その場合はデモ購入を無効にするだけでなく、夏めぐりの480円・980円表示や設定のデモ表記など、購入できると誤解される導線を隠す。「特別な夏」は初回に何を見せるか確定する。広告や買い切りを入れるなら本物のストア決済／復元、SDKと申告を先に確認。
+- [ ] Androidは署名付きAABを作り、対象API、署名証明書、パッケージID、アイコン、versionCode、承認済みBGMの同梱を検証。再実行前に、検証済み AAB を所有者が受け取れる経路（所有者の Mac で生成・検証、または所有者限定のストレージへの受け渡し）を決める。PR #42 は公開 GitHub アーティファクトへのアップロードを削除しており、代替経路は未設定。非公開音源入りビルドは公開しない。[対象API](https://support.google.com/googleplay/android-developer/answer/11926878)
+- [ ] iOSはSDK事前チェックをやり直し、提出用の署名済みアーカイブ／IPAを作る。App Store Connectにアップロード可能なSDKと、対象Bundle ID・アイコン・BGMを確認。[Appleの最小SDK要件](https://developer.apple.com/support/upcoming-requirements/requirement-20260428a/)
+
+### 3. 実機・ストア原稿（開発／デザイン／マーケティング）
+- [ ] Android・iPhoneで初回起動、集中開始〜終了、記録保存／当日合算、ロック中のBGM・環境音、割込み復帰と二重記録防止、オフライン、版更新時の記録保持を確認。iOSはTestFlight内部テスト等で提出候補を確認。
+- [ ] Android の Firebase 版からの移行：配信済み APK の証明書の SHA-256 を、Play Console の**アプリ署名証明書**（アップロード証明書ではない）と突合する。Firebase 版の実署名は未確認。別端末にダミーの集中記録を作り、上書き更新と強制終了・再起動後に日付別グラフと夏めぐりの進捗が残るか確認する。署名不一致なら上書き更新は不可。実データがある端末でアンインストールしない。保存が必要な記録がある場合のみ、ローカルの書き出し・復元をリリース前に検討。[Android の更新条件](https://developer.android.com/google/play/app-updates)
+- [ ] 最新の公開候補でストア画像を撮り直す（ホーム・夏めぐり・記録）。iPadをサポートする場合は必要サイズの実画面を確認。Playのアイコン・フィーチャーグラフィック、説明文・カテゴリ・公開地域・年齢区分、Appleの審査メモ・サポートURLを用意。
+- [ ] ポリシー本文、Play データセーフティ、Apple App Privacyを本番候補のSDKと挙動に揃える。BGM・環境音・画像の商用利用範囲と必要なクレジットを再確認する。[Googleの申告案内](https://support.google.com/googleplay/android-developer/answer/10787469)・[Appleの申告案内](https://developer.apple.com/help/app-store-connect/manage-app-information/manage-app-privacy/)
+
+### 4. 審査提出と一般公開（経営者承認）
+- [ ] AndroidのPlay登録／アップロード、必要な確認・テスト・本番アクセスを完了。iOSのスクリーンショット・メタデータとビルドを揃える。
+- [ ] 対象ビルド・公開範囲・手順を示して、各ストアの提出と公開の承認を確認。Appleは手動リリース推奨。承認後にストアへ提出し、審査通過後に公開。ストアの公開URLとインストール可否まで確認。
+
+## 音源の利用許諾（12/14 追記・確認中）
+
+- [提出候補の同梱マニフェスト](https://github.com/shokiogawa/focus_app/blob/0271d0f30b2a1bb6e8cd15d1525335fcea5a1a61/scripts/fetch_private_bgm.py) に生成BGM 8曲。ビルドのハッシュ照合はファイルの一致を確認するもので、利用許諾の証明ではない。
+- 12/10に生成された長尺の夏祭り・花火・二人の勉強会は、制作記録と候補ファイル名を照合できた。生成日はStarterの契約期間内。生成履歴のワークスペース・適用プラン・音源IDと候補ファイルの対応は未確認で、他の曲にこの判断を流用しない。
+- [Eleven Music利用条件 §1.5・別表A](https://elevenlabs.io/music-terms) では、Starterの個人利用には商用メディア用途が含まれるが、楽曲の単独ストリーミング配信・音楽ライブラリ配布などは対象外。集中タイマーの演出用BGMとして同梱する想定で、単体販売・配布はしない。現時点でプラン変更や再生成は行わない。
+- [ ] 公開前に8曲それぞれについて、収録ファイルと生成日時・ワークスペース・生成時プラン・出力ID（取得できる場合）を照合。対応が取れない曲は確認できた素材に差し替えるか、初版から除外する。証跡の原本やアカウント情報は非公開で管理。
+- [ ] 既存の設定クレジットに載るMacLeodの2曲とミックス済みひぐらしは、提出候補の実機で表示・リンク・加工表記を確認。既存欄を使い、二重に画面は作らない。
+
+## ストア掲載原稿
+- [日本語の掲載文・スクリーンショット構成](20261213-director_natumori-ストア掲載原稿.md) を準備。ログインが必要なため、両ストアとも入稿・提出は未実施。Androidは署名済み候補36を確認。iOSの署名済み候補は未確認。
+
+## 成果物・受入条件
+[アプリ側の公開手順](https://github.com/shokiogawa/focus_app/blob/main/docs/store-release.md)。両OSの署名済みビルド、申告・掲載素材・実機確認の証跡、提出・公開の承認が揃うこと。**このチケット追加では、提出・公開・アプリコード変更は行っていない。**
+
+## 12/14：バックグラウンド再生中の音切れ（実機報告）
+
+- バックグラウンド中に音が時々途切れるとの報告。端末・ビルドは未確認。配信候補はバックグラウンド再生を設定し、音源もアプリに同梱。通信の待ち時間と断定しない。
+- [BGM制御](https://github.com/shokiogawa/focus_app/blob/0271d0f30b2a1bb6e8cd15d1525335fcea5a1a61/lib/features/audio/application/bgm_controller.dart)はプレーヤーの一時停止をシーンの再生状態へ反映し、[環境音プレーヤー](https://github.com/shokiogawa/focus_app/blob/0271d0f30b2a1bb6e8cd15d1525335fcea5a1a61/lib/features/audio/data/bgm_player.dart)もBGM停止に合わせて止まる。OSによる割り込みと手動停止の区別・復帰は要実機確認。短い途切れが決まった間隔で起きる場合は、別途ループの継ぎ目を確認。
+- [ ] Android・iPhoneで、ロック後・他アプリ切替後・短い音声割り込み後に両方の音が戻ること、および手動停止時は勝手に再開しないことを確認。症状が起きた風景と再生時間、メディア通知が残るかを控える。確認までは公開前の実機テストを完了扱いにしない。
+- 追加の実機情報：音は再生ボタンを押さず、アプリを開くだけで戻る。 ロック画面の再生カードは正常再生中から表示されていないとの追加報告（12/15）。表示の有無だけで再生の継続やサービスの停止を判定しない。この症状はループの継ぎ目より、バックグラウンドでのみ再生または出力が止まる経路を優先して調べる。ロックのみ／アプリ切替の両方で、メディア通知・再生位置・BGMと環境音それぞれの状態を確認する。原因未確定。
+
+### 12/15：実機で原因を絞る順番（未実施）
+
+1. Androidの現行Firebase版で、BGMと環境音の両方が分かる風景を選ぶ。まず動く背景をオフにして、画面ロックとホームに戻る操作を別々に試す。最初の5分と、問題が出なければ普段使う集中時間まで確認。テスト版を消したりデータを消去したりしない。
+2. 音が消えたらBGM・環境音のどちらが消えたかと経過時間を控える。アプリに戻ると曲が途中から戻るか、先頭からかも確認。ロック画面のカードは元から出ないため前後比較に使わない。通知欄で正常時に操作が出る場合は、通知欄だけ前後比較の補助に使える。
+3. BGMのみ・環境音のみで同じ操作を各1回試す。BGMが一時停止すると環境音は一緒に止まるが、その監視処理に対称な環境音の再開はない。片方だけ戻らない場合はこの経路を優先し、両方が消える場合は再生サービスの状態を先に追う。動く背景オフで再現しない場合はオンでも比較する。
+4. 合格条件：ロック・アプリ切替で途切れない。一時割り込み後は停止前に流れていた音だけ戻る。手動で停止した場合はアプリを開き直しても勝手に鳴らない。集中タイマーの記録は一度だけ保存される。
+
+- 12/15の追加情報：裏でBGM・環境音が両方止まり、アプリを開くと戻る。環境音だけの自動再開漏れより、BGM側が止まるきっかけと、音の出力／メディア再生サービスが裏で継続しているかの確認を優先。ロックだけと他アプリ切替を分け、再現時にアプリを戻す前後の再生状態、再生位置、割り込みイベントを比較。カード表示の変更は[別PR #52](https://github.com/shokiogawa/focus_app/pull/52)で、今回の原因確定や修正には数えない。
