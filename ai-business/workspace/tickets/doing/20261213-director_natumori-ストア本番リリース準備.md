@@ -80,3 +80,9 @@
 
 ## 成果物・受入条件
 [アプリ側の公開手順](https://github.com/shokiogawa/focus_app/blob/main/docs/store-release.md)。両OSの署名済みビルド、申告・掲載素材・実機確認の証跡、提出・公開の承認が揃うこと。**このチケット追加では、提出・公開・アプリコード変更は行っていない。**
+
+## 12/14：バックグラウンド再生中の音切れ（実機報告）
+
+- バックグラウンド中に音が時々途切れるとの報告。端末・ビルド・止まり方は未確認。配信候補はバックグラウンド再生を設定し、音源もアプリに同梱。通信の待ち時間と断定しない。
+- [BGM制御](https://github.com/shokiogawa/focus_app/blob/0271d0f30b2a1bb6e8cd15d1525335fcea5a1a61/lib/features/audio/application/bgm_controller.dart)はプレーヤーの一時停止をシーンの再生状態へ反映し、[環境音プレーヤー](https://github.com/shokiogawa/focus_app/blob/0271d0f30b2a1bb6e8cd15d1525335fcea5a1a61/lib/features/audio/data/bgm_player.dart)もBGM停止に合わせて止まる。OSによる割り込みと手動停止の区別・復帰は要実機確認。短い途切れが決まった間隔で起きる場合は、別途ループの継ぎ目を確認。
+- [ ] Android・iPhoneで、ロック後・他アプリ切替後・短い音声割り込み後に両方の音が戻ること、および手動停止時は勝手に再開しないことを確認。症状が起きた風景と再生時間、メディア通知が残るかを控える。確認までは公開前の実機テストを完了扱いにしない。
