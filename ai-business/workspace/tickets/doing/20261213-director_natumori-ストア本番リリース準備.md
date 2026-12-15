@@ -102,3 +102,8 @@
 - Google Play用の旧署名済みAAB：versionCode **36**、`0271d0f30b2a1bb6e8cd15d1525335fcea5a1a61`、[署名検証の実行](https://github.com/shokiogawa/focus_app/actions/runs/49116041502)。新しい風景ループ9本のmain反映より前。Playへの登録は未確認。
 - Firebaseテスト用APK：versionCode **36**、`64f6a1aea391de57f69f10441fedc4359ada6a7a`、[配信成功の実行](https://github.com/shokiogawa/focus_app/actions/runs/49417654189)。新しい風景ループ9本を含む。実機再生は未確認。
 - 次の提出候補は最新の承認対象コミットを固定し、その時点のテスト・ストア番号双方を確認して、上回るversionCodeを使用する。
+
+## 12/16：ロック画面の再生カード
+
+- Androidのロック画面に風景名と再生・一時停止・停止を出す実装は [PR #52](https://github.com/shokiogawa/focus_app/pull/52) に用意済み。[CI](https://github.com/shokiogawa/focus_app/actions/runs/49417284586) は解析・テストと両OSビルドが成功。音切れの修正は含まない。
+- 所有者から再生カードの実装依頼を再確認。mainマージとFirebase配信は未実施。次は承認後に最新mainとのCIを確認し、カード入りテスト版でロック画面の表示、再生・一時停止・停止をAndroid実機で確認する。音切れの再現確認は別項目のまま。
