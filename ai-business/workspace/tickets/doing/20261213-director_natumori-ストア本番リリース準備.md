@@ -52,7 +52,7 @@
 - [ ] iOS：App Store Connectのアプリレコード、Bundle ID、チーム、署名方法、アップロード権限を確認。App Store提出に使える証明書／プロファイルまたは管理署名が必要。暗号化・輸出申告も確認。
 
 ### 2. 公開ビルドの仕様を固める（開発担当）
-- [ ] 新アイコン反映後のmainを候補SHAに固定。ストア版番号の案は1.0.0。Androidの `versionCode` はテスト／ストア間で単調増加するよう明示的に指定。現時点では Firebase の 35 より大きく、作成時点の最新テスト／提出済み番号も上回ること。[Firebaseログ](https://github.com/shokiogawa/focus_app/actions/runs/49103918006/job/151048064413) は 35、[ストアCI](https://github.com/shokiogawa/focus_app/actions/runs/48806548913/job/150058365049) は署名前に停止し、ビルド予定番号は 2。別々の CI 実行番号をそのまま使わない。iOS の build 番号も既存の提出候補と衝突しないようにする。
+- [ ] 新アイコン反映後のmainを候補SHAに固定。ストア版番号の案は1.0.0。Androidの `versionCode` はテスト／ストア間で単調増加するよう明示的に指定。現時点では Firebase の 36 より大きく、作成時点の最新テスト／提出済み番号も上回ること。[Firebaseログ](https://github.com/shokiogawa/focus_app/actions/runs/49103918006/job/151048064413) は 35、[ストアCI](https://github.com/shokiogawa/focus_app/actions/runs/48806548913/job/150058365049) は署名前に停止し、ビルド予定番号は 2。別々の CI 実行番号をそのまま使わない。iOS の build 番号も既存の提出候補と衝突しないようにする。
 - [ ] 初版は「広告なし・実課金なし」を推奨（未決定）。その場合はデモ購入を無効にするだけでなく、夏めぐりの480円・980円表示や設定のデモ表記など、購入できると誤解される導線を隠す。「特別な夏」は初回に何を見せるか確定する。広告や買い切りを入れるなら本物のストア決済／復元、SDKと申告を先に確認。
 - [ ] Androidは署名付きAABを作り、対象API、署名証明書、パッケージID、アイコン、versionCode、承認済みBGMの同梱を検証。再実行前に、検証済み AAB を所有者が受け取れる経路（所有者の Mac で生成・検証、または所有者限定のストレージへの受け渡し）を決める。PR #42 は公開 GitHub アーティファクトへのアップロードを削除しており、代替経路は未設定。非公開音源入りビルドは公開しない。[対象API](https://support.google.com/googleplay/android-developer/answer/11926878)
 - [ ] iOSはSDK事前チェックをやり直し、提出用の署名済みアーカイブ／IPAを作る。App Store Connectにアップロード可能なSDKと、対象Bundle ID・アイコン・BGMを確認。[Appleの最小SDK要件](https://developer.apple.com/support/upcoming-requirements/requirement-20260428a/)
@@ -96,3 +96,9 @@
 4. 合格条件：ロック・アプリ切替で途切れない。一時割り込み後は停止前に流れていた音だけ戻る。手動で停止した場合はアプリを開き直しても勝手に鳴らない。集中タイマーの記録は一度だけ保存される。
 
 - 12/15の追加情報：裏でBGM・環境音が両方止まり、アプリを開くと戻る。環境音だけの自動再開漏れより、BGM側が止まるきっかけと、音の出力／メディア再生サービスが裏で継続しているかの確認を優先。ロックだけと他アプリ切替を分け、再現時にアプリを戻す前後の再生状態、再生位置、割り込みイベントを比較。カード表示の変更は[別PR #52](https://github.com/shokiogawa/focus_app/pull/52)で、今回の原因確定や修正には数えない。
+
+## 12/15追記：Androidの36は同じ番号の別ビルド
+
+- Google Play用の旧署名済みAAB：versionCode **36**、`0271d0f30b2a1bb6e8cd15d1525335fcea5a1a61`、[署名検証の実行](https://github.com/shokiogawa/focus_app/actions/runs/49116041502)。新しい風景ループ9本のmain反映より前。Playへの登録は未確認。
+- Firebaseテスト用APK：versionCode **36**、`64f6a1aea391de57f69f10441fedc4359ada6a7a`、[配信成功の実行](https://github.com/shokiogawa/focus_app/actions/runs/49417654189)。新しい風景ループ9本を含む。実機再生は未確認。
+- 次の提出候補は最新の承認対象コミットを固定し、その時点のテスト・ストア番号双方を確認して、上回るversionCodeを使用する。
