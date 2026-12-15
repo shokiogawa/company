@@ -109,3 +109,4 @@
 - 所有者から再生カードの実装依頼を再確認。mainマージとFirebase配信は未実施。次は承認後に最新mainとのCIを確認し、カード入りテスト版でロック画面の表示、再生・一時停止・停止をAndroid実機で確認する。音切れの再現確認は別項目のまま。
 - 12/16 08:20 JST：所有者がアプリ側PR #52のみmainマージ・Android Firebaseテスト配信を承認。mainへ [ddf092c](https://github.com/shokiogawa/focus_app/commit/ddf092c1529486ccb92ae863e0e7bb09056cb5ad) としてマージ済み。配信結果は未確認。ストア提出なし。
 - マージ後に [Android Firebaseテスト配信](https://github.com/shokiogawa/focus_app/actions/runs/49672779182) と [main CI](https://github.com/shokiogawa/focus_app/actions/runs/49672780108) が開始。配信成功後にビルド番号と実機確認結果を記録する。
+- 12/16 08:30 JST：Androidテスト版37の初回ビルドはMaven CentralのHTTP 429で失敗し、Firebase配信ステップには到達せず。同じ配信実行の失敗ジョブを1回再実行。結果待ち。
