@@ -108,3 +108,4 @@
 - Androidのロック画面に風景名と再生・一時停止・停止を出す実装は [PR #52](https://github.com/shokiogawa/focus_app/pull/52) に用意済み。[CI](https://github.com/shokiogawa/focus_app/actions/runs/49417284586) は解析・テストと両OSビルドが成功。音切れの修正は含まない。
 - 所有者から再生カードの実装依頼を再確認。mainマージとFirebase配信は未実施。次は承認後に最新mainとのCIを確認し、カード入りテスト版でロック画面の表示、再生・一時停止・停止をAndroid実機で確認する。音切れの再現確認は別項目のまま。
 - 12/16 08:20 JST：所有者がアプリ側PR #52のみmainマージ・Android Firebaseテスト配信を承認。mainへ [ddf092c](https://github.com/shokiogawa/focus_app/commit/ddf092c1529486ccb92ae863e0e7bb09056cb5ad) としてマージ済み。配信結果は未確認。ストア提出なし。
+- マージ後に [Android Firebaseテスト配信](https://github.com/shokiogawa/focus_app/actions/runs/49672779182) と [main CI](https://github.com/shokiogawa/focus_app/actions/runs/49672780108) が開始。配信成功後にビルド番号と実機確認結果を記録する。
