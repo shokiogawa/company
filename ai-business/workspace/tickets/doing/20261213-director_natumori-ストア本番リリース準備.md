@@ -131,3 +131,8 @@
 - 最新mainは音切れ対策入り `6450c7a`。[Firebase版38](https://github.com/shokiogawa/focus_app/actions/runs/49806978384) は配信済み、実機の音切れ再確認は未完了。[同じmainのCI](https://github.com/shokiogawa/focus_app/actions/runs/49806978815) は解析・テスト、AndroidとBGM検証が成功。iOSジョブはキャンセルでビルド結果なし。PR側のiOS成功とmainの結果は分ける。
 - Android：[旧署名実行](https://github.com/shokiogawa/focus_app/actions/runs/49116041502) の専用ワークフローは `STORE_VERSION_CODE: 36` に固定。単純な再実行では最新版・新しい番号にならない。最新候補のコミットを固定し、現在のテスト版38とPlayに登録済みの番号を確認して上回る番号を入力し、署名後に実AABの番号を確認する。
 - iOS：[承認待ちの署名実行](https://github.com/shokiogawa/focus_app/actions/runs/49116039981) は旧版 `0271d0f`。初回提出用には流用せず、公開範囲と対象コミットが決まったら新しい候補の未署名ビルド、署名、実機確認を分けて進める。ストア・署名設定は未変更。
+
+## 12/17 朝：背景再生で再発、診断用テストを準備
+
+- バックグラウンド再生で引き続き音切れが起きるとの報告。再生カードは最初から出ていない可能性があり、音切れの前後比較には使わない。端末のビルド番号、再現操作、主音声と環境音の実際の停止条件は未確認。
+- [診断PR #54](https://github.com/shokiogawa/focus_app/pull/54)：Firebase用Androidビルドのみ、設定画面から前面／背景切替・両音声の状態・OSの割り込みなどの短いログをコピーできる。端末メモリのみ、自動送信なし。再生動作は変えない。CI確認中、main反映・配信は未実施。ログに割り込みがなければ、次に再生サービスの維持と映像の有無を切り分ける。
