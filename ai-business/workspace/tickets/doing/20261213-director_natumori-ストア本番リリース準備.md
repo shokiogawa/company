@@ -52,7 +52,7 @@
 - [ ] iOS：App Store Connectのアプリレコード、Bundle ID、チーム、署名方法、アップロード権限を確認。App Store提出に使える証明書／プロファイルまたは管理署名が必要。暗号化・輸出申告も確認。
 
 ### 2. 公開ビルドの仕様を固める（開発担当）
-- [ ] 新アイコン反映後のmainを候補SHAに固定。ストア版番号の案は1.0.0。Androidの `versionCode` はテスト／ストア間で単調増加するよう明示的に指定。現時点では Firebase の 36 より大きく、作成時点の最新テスト／提出済み番号も上回ること。[Firebaseログ](https://github.com/shokiogawa/focus_app/actions/runs/49103918006/job/151048064413) は 35、[ストアCI](https://github.com/shokiogawa/focus_app/actions/runs/48806548913/job/150058365049) は署名前に停止し、ビルド予定番号は 2。別々の CI 実行番号をそのまま使わない。iOS の build 番号も既存の提出候補と衝突しないようにする。
+- [ ] 新アイコン反映後のmainを候補SHAに固定。ストア版番号の案は1.0.0。Androidの `versionCode` はテスト／ストア間で単調増加するよう明示的に指定。現時点の [Firebaseテスト版37](https://github.com/shokiogawa/focus_app/actions/runs/49672779182) に加え、作成時点のテストとPlayへの提出済み番号も上回ること。別々の CI 実行番号をそのまま使わない。iOS の build 番号も既存の提出候補と衝突しないようにする。
 - [ ] 初版は「広告なし・実課金なし」を推奨（未決定）。その場合はデモ購入を無効にするだけでなく、夏めぐりの480円・980円表示や設定のデモ表記など、購入できると誤解される導線を隠す。「特別な夏」は初回に何を見せるか確定する。広告や買い切りを入れるなら本物のストア決済／復元、SDKと申告を先に確認。
 - [ ] Androidは署名付きAABを作り、対象API、署名証明書、パッケージID、アイコン、versionCode、承認済みBGMの同梱を検証。再実行前に、検証済み AAB を所有者が受け取れる経路（所有者の Mac で生成・検証、または所有者限定のストレージへの受け渡し）を決める。PR #42 は公開 GitHub アーティファクトへのアップロードを削除しており、代替経路は未設定。非公開音源入りビルドは公開しない。[対象API](https://support.google.com/googleplay/android-developer/answer/11926878)
 - [ ] iOSはSDK事前チェックをやり直し、提出用の署名済みアーカイブ／IPAを作る。App Store Connectにアップロード可能なSDKと、対象Bundle ID・アイコン・BGMを確認。[Appleの最小SDK要件](https://developer.apple.com/support/upcoming-requirements/requirement-20260428a/)
@@ -111,3 +111,9 @@
 - マージ後に [Android Firebaseテスト配信](https://github.com/shokiogawa/focus_app/actions/runs/49672779182) と [main CI](https://github.com/shokiogawa/focus_app/actions/runs/49672780108) が開始。配信成功後にビルド番号と実機確認結果を記録する。
 - 12/16 08:30 JST：Androidテスト版37の初回ビルドはMaven CentralのHTTP 429で失敗し、Firebase配信ステップには到達せず。同じ配信実行の失敗ジョブを1回再実行。結果待ち。
 - 12/16 09:00 JST確認：同じ実行の再試行で [Android Firebaseテスト版37](https://github.com/shokiogawa/focus_app/actions/runs/49672779182) の配信ステップが成功。対象mainは `ddf092c1529486ccb92ae863e0e7bb09056cb5ad`。別のmain CIでは解析・テスト・iOSビルド成功、Androidビルドは初回失敗の記録が残る。音切れ修正やストア提出は含まない。次はAndroid実機で音を流してロックし、風景名・再生／一時停止／停止を確認する。
+
+## 12/16 夜：提出候補とテスト用ビルドの区別
+
+- [main CIのAndroidジョブ](https://github.com/shokiogawa/focus_app/actions/runs/49672780108/job/153001862335) の失敗はGradleの依存取得時のMaven Central HTTP 429。同一コミットのFirebase用APKはビルド・配信とも成功。main CIも全件成功とは扱わない。
+- [旧iOS署名実行](https://github.com/shokiogawa/focus_app/actions/runs/49116039981) は `0271d0f` で所有者承認待ち。風景動画9本と再生カードの反映前のため、承認しても署名経路の検証用であり、最新版の提出候補ではない。提出用は公開範囲を確定した新しいコミットから署名する。[GitHubの承認待ち上限](https://docs.github.com/en/actions/reference/limits) は30日。
+- Google Playの [内部アプリ共有](https://support.google.com/googleplay/android-developer/answer/9844679?hl=ja) は専用証明書で再署名するため、Play配布版への上書き移行の検証には使わない。Firebase APKとPlayのアプリ署名証明書を照合し、内部テストトラック等で予備端末のダミー記録が残るか確認。既存記録のある端末ではアンインストールしない。
