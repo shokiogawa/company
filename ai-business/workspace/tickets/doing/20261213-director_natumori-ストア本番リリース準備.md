@@ -117,3 +117,8 @@
 - [main CIのAndroidジョブ](https://github.com/shokiogawa/focus_app/actions/runs/49672780108/job/153001862335) の失敗はGradleの依存取得時のMaven Central HTTP 429。同一コミットのFirebase用APKはビルド・配信とも成功。main CIも全件成功とは扱わない。
 - [旧iOS署名実行](https://github.com/shokiogawa/focus_app/actions/runs/49116039981) は `0271d0f` で所有者承認待ち。風景動画9本と再生カードの反映前のため、承認しても署名経路の検証用であり、最新版の提出候補ではない。提出用は公開範囲を確定した新しいコミットから署名する。[GitHubの承認待ち上限](https://docs.github.com/en/actions/reference/limits) は30日。
 - Google Playの [内部アプリ共有](https://support.google.com/googleplay/android-developer/answer/9844679?hl=ja) は専用証明書で再署名するため、Play配布版への上書き移行の検証には使わない。Firebase APKとPlayのアプリ署名証明書を照合し、内部テストトラック等で予備端末のダミー記録が残るか確認。既存記録のある端末ではアンインストールしない。
+
+## 12/16 夜：音切れの再発と修正候補
+
+- 再生カードのテスト配信後も音切れが起きるとの報告。端末のビルド番号・収録シーン・発生時の操作は未確認。元の音切れの原因は断定しない。
+- [修正PR #53](https://github.com/shokiogawa/focus_app/pull/53)：手動の再生意思とOSの一時割り込みを分け、主音声の再開に環境音を追従させる。手動停止や出力先の切断後に勝手に再開しないことをユニットテストで検証する。mainマージ・配信なし。CI結果と実機での再現／修正確認は別に記録する。
