@@ -52,7 +52,7 @@
 - [ ] iOS：App Store Connectのアプリレコード、Bundle ID、チーム、署名方法、アップロード権限を確認。App Store提出に使える証明書／プロファイルまたは管理署名が必要。暗号化・輸出申告も確認。
 
 ### 2. 公開ビルドの仕様を固める（開発担当）
-- [ ] 新アイコン反映後のmainを候補SHAに固定。ストア版番号の案は1.0.0。Androidの `versionCode` はテスト／ストア間で単調増加するよう明示的に指定。現時点の [Firebaseテスト版37](https://github.com/shokiogawa/focus_app/actions/runs/49672779182) に加え、作成時点のテストとPlayへの提出済み番号も上回ること。別々の CI 実行番号をそのまま使わない。iOS の build 番号も既存の提出候補と衝突しないようにする。
+- [ ] 新アイコン反映後のmainを候補SHAに固定。ストア版番号の案は1.0.0。Androidの `versionCode` はテスト／ストア間で単調増加するよう明示的に指定。現時点の [Firebaseテスト版38](https://github.com/shokiogawa/focus_app/actions/runs/49806978384) に加え、作成時点のテストとPlayへの提出済み番号も上回ること。別々の CI 実行番号をそのまま使わない。iOS の build 番号も既存の提出候補と衝突しないようにする。
 - [ ] 初版は「広告なし・実課金なし」を推奨（未決定）。その場合はデモ購入を無効にするだけでなく、夏めぐりの480円・980円表示や設定のデモ表記など、購入できると誤解される導線を隠す。「特別な夏」は初回に何を見せるか確定する。広告や買い切りを入れるなら本物のストア決済／復元、SDKと申告を先に確認。
 - [ ] Androidは署名付きAABを作り、対象API、署名証明書、パッケージID、アイコン、versionCode、承認済みBGMの同梱を検証。再実行前に、検証済み AAB を所有者が受け取れる経路（所有者の Mac で生成・検証、または所有者限定のストレージへの受け渡し）を決める。PR #42 は公開 GitHub アーティファクトへのアップロードを削除しており、代替経路は未設定。非公開音源入りビルドは公開しない。[対象API](https://support.google.com/googleplay/android-developer/answer/11926878)
 - [ ] iOSはSDK事前チェックをやり直し、提出用の署名済みアーカイブ／IPAを作る。App Store Connectにアップロード可能なSDKと、対象Bundle ID・アイコン・BGMを確認。[Appleの最小SDK要件](https://developer.apple.com/support/upcoming-requirements/requirement-20260428a/)
@@ -125,3 +125,9 @@
 - 12/16 22:16 JST：[PR #53のCI](https://github.com/shokiogawa/focus_app/actions/runs/49799774411) で解析・ユニットテスト、Android/iOSビルド、同梱BGM検証が全て成功。実機の音切れは未検証。次は承認後にmainマージ・Androidテスト配信し、画面ロック、アプリ切替、一時割り込みと手動停止を分けて実機確認する。
 - 12/16 22:23 JST：所有者が音切れ対策PR #53のみmainマージとAndroid Firebaseテスト配信を承認。[mainへ反映](https://github.com/shokiogawa/focus_app/commit/6450c7ad254e647fef16269f696e6c56cbae478e)、配信結果は確認中。ストア操作なし。
 - 12/16 22:35 JST確認：[Android Firebaseテスト版38](https://github.com/shokiogawa/focus_app/actions/runs/49806978384) は初回で配信成功。対象main `6450c7ad254e647fef16269f696e6c56cbae478e`。[main CI](https://github.com/shokiogawa/focus_app/actions/runs/49806978815) は解析・テスト、Androidビルド、BGM検証が成功し、確認時点でiOSは待機中。ストア提出なし。次はAndroid実機でBGM・環境音を流したまま画面ロックとアプリ切替をそれぞれ確認し、元の音切れが解消したかを判定する。
+
+## 12/17 朝：ストア向け再ビルド前の確認
+
+- 最新mainは音切れ対策入り `6450c7a`。[Firebase版38](https://github.com/shokiogawa/focus_app/actions/runs/49806978384) は配信済み、実機の音切れ再確認は未完了。[同じmainのCI](https://github.com/shokiogawa/focus_app/actions/runs/49806978815) は解析・テスト、AndroidとBGM検証が成功。iOSジョブはキャンセルでビルド結果なし。PR側のiOS成功とmainの結果は分ける。
+- Android：[旧署名実行](https://github.com/shokiogawa/focus_app/actions/runs/49116041502) の専用ワークフローは `STORE_VERSION_CODE: 36` に固定。単純な再実行では最新版・新しい番号にならない。最新候補のコミットを固定し、現在のテスト版38とPlayに登録済みの番号を確認して上回る番号を入力し、署名後に実AABの番号を確認する。
+- iOS：[承認待ちの署名実行](https://github.com/shokiogawa/focus_app/actions/runs/49116039981) は旧版 `0271d0f`。初回提出用には流用せず、公開範囲と対象コミットが決まったら新しい候補の未署名ビルド、署名、実機確認を分けて進める。ストア・署名設定は未変更。
