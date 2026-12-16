@@ -123,3 +123,4 @@
 - 再生カードのテスト配信後も音切れが起きるとの報告。端末のビルド番号・収録シーン・発生時の操作は未確認。元の音切れの原因は断定しない。
 - [修正PR #53](https://github.com/shokiogawa/focus_app/pull/53)：手動の再生意思とOSの一時割り込みを分け、主音声の再開に環境音を追従させる。手動停止や出力先の切断後に勝手に再開しないことをユニットテストで検証する。mainマージ・配信なし。CI結果と実機での再現／修正確認は別に記録する。
 - 12/16 22:16 JST：[PR #53のCI](https://github.com/shokiogawa/focus_app/actions/runs/49799774411) で解析・ユニットテスト、Android/iOSビルド、同梱BGM検証が全て成功。実機の音切れは未検証。次は承認後にmainマージ・Androidテスト配信し、画面ロック、アプリ切替、一時割り込みと手動停止を分けて実機確認する。
+- 12/16 22:23 JST：所有者が音切れ対策PR #53のみmainマージとAndroid Firebaseテスト配信を承認。[mainへ反映](https://github.com/shokiogawa/focus_app/commit/6450c7ad254e647fef16269f696e6c56cbae478e)、配信結果は確認中。ストア操作なし。
