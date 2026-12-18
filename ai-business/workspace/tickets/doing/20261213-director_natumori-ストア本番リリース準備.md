@@ -147,3 +147,4 @@
 - 12/18 08:10 JST：音切れが再発。所有者の承認を受け、診断用の [PR #54](https://github.com/shokiogawa/focus_app/pull/54) のみ [mainへマージ](https://github.com/shokiogawa/focus_app/commit/2ba8f9611f943951a42d3ec5be84396919d16f7e)。AndroidのFirebase配信結果待ち。ストア操作なし。
 - 12/18 08:47 JST確認：[Android診断版39](https://github.com/shokiogawa/focus_app/actions/runs/50180454943) のAPKビルド（診断フラグ有効）とFirebase配信が成功。次はFirebase App Testerで版39へ更新し、音切れ後は強制終了せずアプリに戻って設定から診断ログをコピーする。実機での原因確認・修正・ストア提出は未実施。
 - 12/18 夜：バックグラウンドで一定時間後に止まるとの報告。ループの境目が仮説。診断版39の [再生コード](https://github.com/shokiogawa/focus_app/blob/2ba8f9611f943951a42d3ec5be84396919d16f7e/lib/features/audio/data/bgm_player.dart#L134-L152) では主音源・併用環境音とも `LoopMode.one` を明示。設定漏れは見つからず、実機のループ失敗は未確認。風景名と再生開始からの経過時間をもとに音源の長さと照合し、診断ログの completed・割り込み・出力切替を確認する。コールバックのない区間は無音や継続再生の証拠にしない。
+- 12/19：診断ログを確認。主音源・環境音とも再生開始まで確認できたが、背景移行、停止、割り込み、エラー、ループ境目を示す記録なし。停止直後に取得したものか、対象の風景と再生開始から停止までの概算を確認し、音源の長さと照合する。生ログは転記しない。
