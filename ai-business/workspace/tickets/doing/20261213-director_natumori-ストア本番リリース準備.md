@@ -52,7 +52,7 @@
 - [ ] iOS：App Store Connectのアプリレコード、Bundle ID、チーム、署名方法、アップロード権限を確認。App Store提出に使える証明書／プロファイルまたは管理署名が必要。暗号化・輸出申告も確認。
 
 ### 2. 公開ビルドの仕様を固める（開発担当）
-- [ ] 新アイコン反映後のmainを候補SHAに固定。ストア版番号の案は1.0.0。Androidの `versionCode` はテスト／ストア間で単調増加するよう明示的に指定。現時点では Firebase の 35 より大きく、作成時点の最新テスト／提出済み番号も上回ること。[Firebaseログ](https://github.com/shokiogawa/focus_app/actions/runs/49103918006/job/151048064413) は 35、[ストアCI](https://github.com/shokiogawa/focus_app/actions/runs/48806548913/job/150058365049) は署名前に停止し、ビルド予定番号は 2。別々の CI 実行番号をそのまま使わない。iOS の build 番号も既存の提出候補と衝突しないようにする。
+- [ ] 新アイコン反映後のmainを候補SHAに固定。ストア版番号の案は1.0.0。Androidの `versionCode` はテスト／ストア間で単調増加するよう明示的に指定。現時点の [Firebaseテスト版38](https://github.com/shokiogawa/focus_app/actions/runs/49806978384) に加え、作成時点のテストとPlayへの提出済み番号も上回ること。別々の CI 実行番号をそのまま使わない。iOS の build 番号も既存の提出候補と衝突しないようにする。
 - [ ] 初版は「広告なし・実課金なし」を推奨（未決定）。その場合はデモ購入を無効にするだけでなく、夏めぐりの480円・980円表示や設定のデモ表記など、購入できると誤解される導線を隠す。「特別な夏」は初回に何を見せるか確定する。広告や買い切りを入れるなら本物のストア決済／復元、SDKと申告を先に確認。
 - [ ] Androidは署名付きAABを作り、対象API、署名証明書、パッケージID、アイコン、versionCode、承認済みBGMの同梱を検証。再実行前に、検証済み AAB を所有者が受け取れる経路（所有者の Mac で生成・検証、または所有者限定のストレージへの受け渡し）を決める。PR #42 は公開 GitHub アーティファクトへのアップロードを削除しており、代替経路は未設定。非公開音源入りビルドは公開しない。[対象API](https://support.google.com/googleplay/android-developer/answer/11926878)
 - [ ] iOSはSDK事前チェックをやり直し、提出用の署名済みアーカイブ／IPAを作る。App Store Connectにアップロード可能なSDKと、対象Bundle ID・アイコン・BGMを確認。[Appleの最小SDK要件](https://developer.apple.com/support/upcoming-requirements/requirement-20260428a/)
@@ -96,3 +96,73 @@
 4. 合格条件：ロック・アプリ切替で途切れない。一時割り込み後は停止前に流れていた音だけ戻る。手動で停止した場合はアプリを開き直しても勝手に鳴らない。集中タイマーの記録は一度だけ保存される。
 
 - 12/15の追加情報：裏でBGM・環境音が両方止まり、アプリを開くと戻る。環境音だけの自動再開漏れより、BGM側が止まるきっかけと、音の出力／メディア再生サービスが裏で継続しているかの確認を優先。ロックだけと他アプリ切替を分け、再現時にアプリを戻す前後の再生状態、再生位置、割り込みイベントを比較。カード表示の変更は[別PR #52](https://github.com/shokiogawa/focus_app/pull/52)で、今回の原因確定や修正には数えない。
+
+## 12/15追記：Androidの36は同じ番号の別ビルド
+
+- Google Play用の旧署名済みAAB：versionCode **36**、`0271d0f30b2a1bb6e8cd15d1525335fcea5a1a61`、[署名検証の実行](https://github.com/shokiogawa/focus_app/actions/runs/49116041502)。新しい風景ループ9本のmain反映より前。Playへの登録は未確認。
+- Firebaseテスト用APK：versionCode **36**、`64f6a1aea391de57f69f10441fedc4359ada6a7a`、[配信成功の実行](https://github.com/shokiogawa/focus_app/actions/runs/49417654189)。新しい風景ループ9本を含む。実機再生は未確認。
+- 次の提出候補は最新の承認対象コミットを固定し、その時点のテスト・ストア番号双方を確認して、上回るversionCodeを使用する。
+
+## 12/16：ロック画面の再生カード
+
+- Androidのロック画面に風景名と再生・一時停止・停止を出す実装は [PR #52](https://github.com/shokiogawa/focus_app/pull/52) に用意済み。[CI](https://github.com/shokiogawa/focus_app/actions/runs/49417284586) は解析・テストと両OSビルドが成功。音切れの修正は含まない。
+- 所有者から再生カードの実装依頼を再確認。mainマージとFirebase配信は未実施。次は承認後に最新mainとのCIを確認し、カード入りテスト版でロック画面の表示、再生・一時停止・停止をAndroid実機で確認する。音切れの再現確認は別項目のまま。
+- 12/16 08:20 JST：所有者がアプリ側PR #52のみmainマージ・Android Firebaseテスト配信を承認。mainへ [ddf092c](https://github.com/shokiogawa/focus_app/commit/ddf092c1529486ccb92ae863e0e7bb09056cb5ad) としてマージ済み。配信結果は未確認。ストア提出なし。
+- マージ後に [Android Firebaseテスト配信](https://github.com/shokiogawa/focus_app/actions/runs/49672779182) と [main CI](https://github.com/shokiogawa/focus_app/actions/runs/49672780108) が開始。配信成功後にビルド番号と実機確認結果を記録する。
+- 12/16 08:30 JST：Androidテスト版37の初回ビルドはMaven CentralのHTTP 429で失敗し、Firebase配信ステップには到達せず。同じ配信実行の失敗ジョブを1回再実行。結果待ち。
+- 12/16 09:00 JST確認：同じ実行の再試行で [Android Firebaseテスト版37](https://github.com/shokiogawa/focus_app/actions/runs/49672779182) の配信ステップが成功。対象mainは `ddf092c1529486ccb92ae863e0e7bb09056cb5ad`。別のmain CIでは解析・テスト・iOSビルド成功、Androidビルドは初回失敗の記録が残る。音切れ修正やストア提出は含まない。次はAndroid実機で音を流してロックし、風景名・再生／一時停止／停止を確認する。
+
+## 12/16 夜：提出候補とテスト用ビルドの区別
+
+- [main CIのAndroidジョブ](https://github.com/shokiogawa/focus_app/actions/runs/49672780108/job/153001862335) の失敗はGradleの依存取得時のMaven Central HTTP 429。同一コミットのFirebase用APKはビルド・配信とも成功。main CIも全件成功とは扱わない。
+- [旧iOS署名実行](https://github.com/shokiogawa/focus_app/actions/runs/49116039981) は `0271d0f` で所有者承認待ち。風景動画9本と再生カードの反映前のため、承認しても署名経路の検証用であり、最新版の提出候補ではない。提出用は公開範囲を確定した新しいコミットから署名する。[GitHubの承認待ち上限](https://docs.github.com/en/actions/reference/limits) は30日。
+- Google Playの [内部アプリ共有](https://support.google.com/googleplay/android-developer/answer/9844679?hl=ja) は専用証明書で再署名するため、Play配布版への上書き移行の検証には使わない。Firebase APKとPlayのアプリ署名証明書を照合し、内部テストトラック等で予備端末のダミー記録が残るか確認。既存記録のある端末ではアンインストールしない。
+
+## 12/16 夜：音切れの再発と修正候補
+
+- 再生カードのテスト配信後も音切れが起きるとの報告。端末のビルド番号・収録シーン・発生時の操作は未確認。元の音切れの原因は断定しない。
+- [修正PR #53](https://github.com/shokiogawa/focus_app/pull/53)：手動の再生意思とOSの一時割り込みを分け、主音声の再開に環境音を追従させる。手動停止や出力先の切断後に勝手に再開しないことをユニットテストで検証する。mainマージ・配信なし。CI結果と実機での再現／修正確認は別に記録する。
+- 12/16 22:16 JST：[PR #53のCI](https://github.com/shokiogawa/focus_app/actions/runs/49799774411) で解析・ユニットテスト、Android/iOSビルド、同梱BGM検証が全て成功。実機の音切れは未検証。次は承認後にmainマージ・Androidテスト配信し、画面ロック、アプリ切替、一時割り込みと手動停止を分けて実機確認する。
+- 12/16 22:23 JST：所有者が音切れ対策PR #53のみmainマージとAndroid Firebaseテスト配信を承認。[mainへ反映](https://github.com/shokiogawa/focus_app/commit/6450c7ad254e647fef16269f696e6c56cbae478e)、配信結果は確認中。ストア操作なし。
+- 12/16 22:35 JST確認：[Android Firebaseテスト版38](https://github.com/shokiogawa/focus_app/actions/runs/49806978384) は初回で配信成功。対象main `6450c7ad254e647fef16269f696e6c56cbae478e`。[main CI](https://github.com/shokiogawa/focus_app/actions/runs/49806978815) は解析・テスト、Androidビルド、BGM検証が成功し、確認時点でiOSは待機中。ストア提出なし。次はAndroid実機でBGM・環境音を流したまま画面ロックとアプリ切替をそれぞれ確認し、元の音切れが解消したかを判定する。
+
+## 12/17 朝：ストア向け再ビルド前の確認
+
+- 最新mainは音切れ対策入り `6450c7a`。[Firebase版38](https://github.com/shokiogawa/focus_app/actions/runs/49806978384) は配信済み、実機の音切れ再確認は未完了。[同じmainのCI](https://github.com/shokiogawa/focus_app/actions/runs/49806978815) は解析・テスト、AndroidとBGM検証が成功。iOSジョブはキャンセルでビルド結果なし。PR側のiOS成功とmainの結果は分ける。
+- Android：[旧署名実行](https://github.com/shokiogawa/focus_app/actions/runs/49116041502) の専用ワークフローは `STORE_VERSION_CODE: 36` に固定。単純な再実行では最新版・新しい番号にならない。最新候補のコミットを固定し、現在のテスト版38とPlayに登録済みの番号を確認して上回る番号を入力し、署名後に実AABの番号を確認する。
+- iOS：[承認待ちの署名実行](https://github.com/shokiogawa/focus_app/actions/runs/49116039981) は旧版 `0271d0f`。初回提出用には流用せず、公開範囲と対象コミットが決まったら新しい候補の未署名ビルド、署名、実機確認を分けて進める。ストア・署名設定は未変更。
+
+## 12/17 朝：背景再生で再発、診断用テストを準備
+
+- バックグラウンド再生で引き続き音切れが起きるとの報告。再生カードは最初から出ていない可能性があり、音切れの前後比較には使わない。端末のビルド番号、再現操作、主音声と環境音の実際の停止条件は未確認。
+- [診断PR #54](https://github.com/shokiogawa/focus_app/pull/54)：Firebase用Androidビルドのみ、設定画面から前面／背景切替・両音声の状態・OSの割り込みなどの短いログをコピーできる。端末メモリのみ、自動送信なし。再生動作は変えない。CI確認中、main反映・配信は未実施。ログに割り込みがなければ、次に再生サービスの維持と映像の有無を切り分ける。
+- 12/17 08:18 JST：[診断PR #54のCI](https://github.com/shokiogawa/focus_app/actions/runs/49928284234) で解析・テスト、Android/iOSビルド、BGM検証が成功。診断版のmainマージとFirebase配信は承認待ち。実機で音が切れた後、設定から手動でログをコピーして原因を切り分ける。ストア作業なし。
+
+## 12/18 朝：診断版の配信判定と実機での切り分け
+
+- [Firebase版38の配信ジョブ](https://github.com/shokiogawa/focus_app/actions/runs/49806978384/job/153453566965) で番号38のAPK作成・配信成功を再確認。これは修正候補 #53 まで。診断ボタンは含まない。[診断PR #54](https://github.com/shokiogawa/focus_app/pull/54) は同じCI成功済みコミットで未マージ。配信承認待ち。ストア提出なし。
+- ビルド時に生成されるAndroid設定の[スクリプト](https://github.com/shokiogawa/focus_app/blob/6450c7ad254e647fef16269f696e6c56cbae478e/scripts/configure_background_audio.py) では、`mediaPlayback` サービスと `WAKE_LOCK` / フォアグラウンド再生の権限を指定済み。設定の存在は、配布APKでの実行状態や再生カード表示を証明しない。
+- 次回テスト配信後：更新したビルド番号と「音声の診断ログをコピー」ボタンを確認。同じ風景・出力先でBGMと環境音を流し、①画面ロック、②ロックせずホーム画面へ、を別々に試す。音が切れたら再生操作や強制終了をせずにアプリに戻り、直後にログをコピー。ログと一緒に①/②、だいたいの秒数、両方か片方かを控える。再生カードの有無は別項目。再現しなければ未再現として記録し、直ったとは判定しない。
+- ログの読み方：割り込み・出力切替があればそのイベントを起点に調べる。両音声の状態・位置が動いているのに聴こえない場合は、再生位置を発音の証拠にせず、出力経路を確認する。状態・位置も止まり、割り込み記録がなければ、風景の動きをオフにした同条件と比較し、再生サービスの継続を次に確認する。ログが空ならアプリの再起動有無も確認する。
+- 12/18 08:10 JST：音切れが再発。所有者の承認を受け、診断用の [PR #54](https://github.com/shokiogawa/focus_app/pull/54) のみ [mainへマージ](https://github.com/shokiogawa/focus_app/commit/2ba8f9611f943951a42d3ec5be84396919d16f7e)。AndroidのFirebase配信結果待ち。ストア操作なし。
+- 12/18 08:47 JST確認：[Android診断版39](https://github.com/shokiogawa/focus_app/actions/runs/50180454943) のAPKビルド（診断フラグ有効）とFirebase配信が成功。次はFirebase App Testerで版39へ更新し、音切れ後は強制終了せずアプリに戻って設定から診断ログをコピーする。実機での原因確認・修正・ストア提出は未実施。
+- 12/18 夜：バックグラウンドで一定時間後に止まるとの報告。ループの境目が仮説。診断版39の [再生コード](https://github.com/shokiogawa/focus_app/blob/2ba8f9611f943951a42d3ec5be84396919d16f7e/lib/features/audio/data/bgm_player.dart#L134-L152) では主音源・併用環境音とも `LoopMode.one` を明示。設定漏れは見つからず、実機のループ失敗は未確認。風景名と再生開始からの経過時間をもとに音源の長さと照合し、診断ログの completed・割り込み・出力切替を確認する。コールバックのない区間は無音や継続再生の証拠にしない。
+- 12/19：診断ログを確認。主音源・環境音とも再生開始まで確認できたが、背景移行、停止、割り込み、エラー、ループ境目を示す記録なし。停止直後に取得したものか、対象の風景と再生開始から停止までの概算を確認し、音源の長さと照合する。生ログは転記しない。
+- 12/19：追加ログで、バックグラウンド移行約59秒後、再生位置約93秒で `interruption:unknown/true`。直後1〜2msで両音源を一時停止する現行コードと一致し、復帰後も停止。直前の両音源は ready/playing。環境音位置の巻き戻り相当は観測したが、聴こえていたことは証明しない。この停止はループ終了イベントではなく、Android音声フォーカス喪失に対する処理。フォーカスを失ったきっかけや他の停止事例は未特定。画面ロックのみか他アプリ操作かを確認し、必要なら再現中の端末側フォーカス履歴で取得元を確認する。フォーカス喪失の無視・強制再開は行わない。生ログは転記しない。
+
+## 12/19 朝：診断版39と同じmainのビルドを確認
+
+- [main CI](https://github.com/shokiogawa/focus_app/actions/runs/50180455891)：診断版39と同じ `2ba8f96` で解析・テスト、Android/iOSビルド、BGM検証が成功。旧mainで未確認だったiOSビルドは今回のmainで確認できたが、`--no-codesign` のため提出用IPAではない。本番署名・審査提出なし。
+- Android音切れの次の確認は、同じ風景・音の出力先を使い、①画面ロックのみ、②ホームに戻るのみ、③別アプリで意図的に音を鳴らす対照、を別々に行う。①②で再現した場合は、許可済みの検証端末で再現直後の音声フォーカス履歴を確認し、要求元が別アプリ・同一アプリ・特定不能のどれかを記録する。履歴の生データは共有しない。③は割り込み時の正常停止と区別し、未再現は修正済みと扱わない。
+
+## Google Play提出前：アカウント条件を確認
+
+- [新規個人アカウントのテスト要件](https://support.google.com/googleplay/android-developer/answer/14151465) は、2023年11月13日より後に作成した個人デベロッパーアカウントが対象。基準日より前に利用していたアカウントがあるため、Natsumoriが同じアカウントか、対象アプリのダッシュボードで「製品版（Production）」が利用可能かを先に確認する。未確認のまま12人・連続14日を公開日程に組み込まない。
+- Play Consoleで、アカウントの利用停止に関する通知と未完了タスクを確認する。[取引業者ステータスの申告](https://support.google.com/googleplay/android-developer/answer/17594752?hl=ja) は本人確認とは別で、日本のみの配信でも既存の対象アカウントは2027年2月1日までに必要。完了状況と区分は所有者が画面で確認する。ストア・アカウント設定は未変更。
+- 12/19 10:31 JST：端末操作なしで止まるとの再報告。追加ログの背景区間は約35秒と103秒。音声フォーカス喪失、出力切替、停止命令、`completed` は記録なし。復帰直後に主音源の推定位置が約4秒戻って `buffering`→`ready`、環境音も復帰後にバッファ待ち。アプリ状態上の待ちは約20ms以内で、実際に聴こえなかった時間や原因はこのログから確定できない。前回のフォーカス喪失だけでは説明できない事象として扱う。次は同じ風景・出力先で「風景の動き」オフの単独比較。再現する場合は端末の再生サービス・実再生状態を確認し、設定やコードを推測で変えない。
+- 12/19 10:34 JST：風景の動きオフの比較でも停止が報告された。追加ログでは約55秒の背景区間の前後で主音源位置が約141秒→16秒、環境音約47秒→8秒と巻き戻る（ループと整合するが可聴出力は未確認）。別の約120秒の背景区間でもフォーカス喪失や停止命令なし。復帰時の短いバッファ待ちと、主音源に連動した環境音一時停止は確認。映像オフだけでは解消しない。このログの範囲でフォーカス対策やループ設定の変更はしない。
+- 次の実機確認：検証端末で版39を起動し、映像オフ・同一音源/出力先、2分以上の画面ロックのみ。止まった時点でアプリを開く前に、接続済み端末で再生サービスのフォアグラウンド状態、メディアセッション、音声出力・フォーカス状態を確認する。サービス・音声出力の差を分類してから修正を選ぶ。端末の出力全文は公開せず、アプリと該当時点の状態だけをまとめる。
+- 12/19 10:36 JST：追加ログでバックグラウンド中にもBGMのバッファ待ちがあり、その直後に現行ロジックが環境音を止めることを確認。フォーカス喪失は記録なし。[PR #55](https://github.com/shokiogawa/focus_app/pull/55) では再生意図が続くBGMのバッファ待ちに限り再生中の環境音を維持し、新規開始・手動停止・OS割り込みの条件は維持。回帰テスト追加、CI確認中。BGM自体のバッファ待ちの原因と実機での改善は未確認。main反映・配信なし。
+- 12/19 10:37 JST：所有者がPR #55のみmainへのマージを承認。[CI](https://github.com/shokiogawa/focus_app/actions/runs/50426342174) 成功後に同じ差分を反映する。手動配信・本番提出は対象外。
+- 12/19 10:46 JST：[PR #55のCI](https://github.com/shokiogawa/focus_app/actions/runs/50426342174) は全4件成功。承認された差分を [mainへマージ](https://github.com/shokiogawa/focus_app/commit/bb04a55a072620b175b918e25726dae491f4d39d)。BGM待ちに伴う環境音停止の対策のみ。自動テスト配信を確認中。本番提出・BGM自体の原因解消なし。
+- 12/19 10:54 JST確認：[Androidテスト版40](https://github.com/shokiogawa/focus_app/actions/runs/50427398792) は診断フラグ有効でAPK作成、Firebase配信成功。対象main `bb04a55`。環境音の連動停止対策のみ。BGM自体の途切れと実機での改善は未確認。ストア操作なし。
