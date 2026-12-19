@@ -167,3 +167,8 @@
 - 12/19 10:46 JST：[PR #55のCI](https://github.com/shokiogawa/focus_app/actions/runs/50426342174) は全4件成功。承認された差分を [mainへマージ](https://github.com/shokiogawa/focus_app/commit/bb04a55a072620b175b918e25726dae491f4d39d)。BGM待ちに伴う環境音停止の対策のみ。自動テスト配信を確認中。本番提出・BGM自体の原因解消なし。
 - 12/19 10:54 JST確認：[Androidテスト版40](https://github.com/shokiogawa/focus_app/actions/runs/50427398792) は診断フラグ有効でAPK作成、Firebase配信成功。対象main `bb04a55`。環境音の連動停止対策のみ。BGM自体の途切れと実機での改善は未確認。ストア操作なし。
 - 12/19 追加確認：診断ログの `AudioPlayer.position` は、[just_audioの `_getPositionFor` 実装](https://github.com/ryanheise/just_audio/blob/just_audio-v0.10.6/just_audio/lib/just_audio.dart#L671-L683) で、再生中・readyでは直近のイベント位置から経過時間を足した推定、bufferingでは直近のイベント位置を返す。復帰時の4〜6秒の位置差は表示推定の補正で説明でき、巻き戻りや無音の長さの証拠にはしない。版40の実機ではまずスピーカー出力を直接観測し、再現した場合にプレーヤーのイベント位置と推定位置、Android側の再生状態を照合する。出力の比較には検証音を使い、録音や端末ログの全文は公開しない。
+
+## 12/20 朝：版40と本番候補を分けて検証
+
+- [版40のmain CI](https://github.com/shokiogawa/focus_app/actions/runs/50427399398) は `bb04a55` で解析・テスト、Android/iOSビルド、BGM検証がすべて成功。iOSは未署名。Androidは [Firebase APK 40](https://github.com/shokiogawa/focus_app/actions/runs/50427398792) の配信成功と、Play向け署名済みAABを分ける。実機でのBGM改善は未確認。
+- [旧Android署名ワークフロー](https://github.com/shokiogawa/focus_app/blob/store-signing/natumori-android/.github/workflows/android-private-store-bundle.yml) は番号36固定で、現在のアプリ差分を取り込まないまま再実行しても候補にならない。次の候補は承認対象SHAを固定し、テスト版40とPlay Consoleの既存最大番号をどちらも上回る番号を採用する。ビルド後に署名・パッケージ名・実番号・同梱BGMを確認する。Firebase版だけが診断フラグを明示的に有効にしており、提出候補では有効化せず、端末上で「音声の診断ログをコピー」が表示されないことも確認する。未署名iOSのCI成功を提出可能とは扱わない。署名・配信・ストア設定は未変更。
