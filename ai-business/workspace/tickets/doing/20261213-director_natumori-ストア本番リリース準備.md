@@ -173,3 +173,8 @@
 - [版40のmain CI](https://github.com/shokiogawa/focus_app/actions/runs/50427399398) は `bb04a55` で解析・テスト、Android/iOSビルド、BGM検証がすべて成功。iOSは未署名。Androidは [Firebase APK 40](https://github.com/shokiogawa/focus_app/actions/runs/50427398792) の配信成功と、Play向け署名済みAABを分ける。実機でのBGM改善は未確認。
 - [旧Android署名ワークフロー](https://github.com/shokiogawa/focus_app/blob/store-signing/natumori-android/.github/workflows/android-private-store-bundle.yml) は番号36固定で、現在のアプリ差分を取り込まないまま再実行しても候補にならない。次の候補は承認対象SHAを固定し、テスト版40とPlay Consoleの既存最大番号をどちらも上回る番号を採用する。ビルド後に署名・パッケージ名・実番号・同梱BGMを確認する。Firebase版だけが診断フラグを明示的に有効にしており、提出候補では有効化せず、端末上で「音声の診断ログをコピー」が表示されないことも確認する。未署名iOSのCI成功を提出可能とは扱わない。署名・配信・ストア設定は未変更。
 - 12/20 13:58 JST：版40の実機確認を案内した後、BGMは途切れず環境音だけが途切れると報告（版番号の直接確認は未実施）。[版40のコード](https://github.com/shokiogawa/focus_app/blob/bb04a55a072620b175b918e25726dae491f4d39d/lib/features/audio/data/bgm_player.dart) では環境音プレーヤーに個別の状態・エラーログがある。環境音の `buffering`・`idle`・`ambient_error` が記録される場合と、`playing/ready` のまま聴こえない場合を区別する。風景名と、環境音が消えた直後のログを確認するまでは原因やBGM全般の改善を断定しない。
+
+## 12/21 朝：環境音素材と2系統再生の切り分け
+
+- 版40の[素材選択](https://github.com/shokiogawa/focus_app/blob/bb04a55a072620b175b918e25726dae491f4d39d/lib/features/audio/application/bgm_controller.dart)は風景ごとのM4Aを優先し、なければ同名WAV。Firebaseの[ビルド準備](https://github.com/shokiogawa/focus_app/blob/bb04a55a072620b175b918e25726dae491f4d39d/.github/workflows/android-distribute.yml)は[プレビュー音生成](https://github.com/shokiogawa/focus_app/blob/bb04a55a072620b175b918e25726dae491f4d39d/scripts/generate_preview_audio.py)を実行し、田んぼ・夏祭り・夜の自習に既存WAVを上書きせず48秒の予備音源を作る。発生風景と実際に選ばれたファイルは未確認。所要時間だけでループ不具合と断定しない。
+- 次は発生した風景と実収録ファイルを照合し、素材の末尾と先頭をつないで無音や段差を確認。素材が正常でログも決め手にならない場合、同じ環境音素材を副プレーヤーで鳴らす場合とBGMなしで主プレーヤーに載せる場合を、同じ端末・出力先で比較する。BGMの音量をゼロにするだけでは同じ比較にならない。自然再発時のログ待ち、修正やストア提出は行っていない。
