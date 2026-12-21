@@ -178,3 +178,8 @@
 
 - 版40の[素材選択](https://github.com/shokiogawa/focus_app/blob/bb04a55a072620b175b918e25726dae491f4d39d/lib/features/audio/application/bgm_controller.dart)は風景ごとのM4Aを優先し、なければ同名WAV。Firebaseの[ビルド準備](https://github.com/shokiogawa/focus_app/blob/bb04a55a072620b175b918e25726dae491f4d39d/.github/workflows/android-distribute.yml)は[プレビュー音生成](https://github.com/shokiogawa/focus_app/blob/bb04a55a072620b175b918e25726dae491f4d39d/scripts/generate_preview_audio.py)を実行し、田んぼ・夏祭り・夜の自習に既存WAVを上書きせず48秒の予備音源を作る。発生風景と実際に選ばれたファイルは未確認。所要時間だけでループ不具合と断定しない。
 - 次は発生した風景と実収録ファイルを照合し、素材の末尾と先頭をつないで無音や段差を確認。素材が正常でログも決め手にならない場合、同じ環境音素材を副プレーヤーで鳴らす場合とBGMなしで主プレーヤーに載せる場合を、同じ端末・出力先で比較する。BGMの音量をゼロにするだけでは同じ比較にならない。自然再発時のログ待ち、修正やストア提出は行っていない。
+
+## 12/22 朝：環境音単独停止時の処理と版40の検証範囲
+
+- [版40の再生コード](https://github.com/shokiogawa/focus_app/blob/bb04a55a072620b175b918e25726dae491f4d39d/lib/features/audio/data/bgm_player.dart#L36-L70)では、環境音の状態変化は診断に記録し、エラーは上位に通知するが、環境音の状態変化だけを受けた再開処理はない。通常の追従判断は主音源の状態通知で行う。次のログで主音源が `ready/true` のまま環境音だけ `false`・`idle`・エラーになるなら再開経路を確認。環境音も `ready/true` のまま聴こえないなら、再開処理を足す前に素材と端末の実出力を確認する。手動停止やOS割り込みは従来どおり尊重する。
+- [版40の配信ジョブ](https://github.com/shokiogawa/focus_app/actions/runs/50427398792)はビルド・配信成功。Actionsに版40の保存APKはないため、配信成功だけで同梱環境音の確認済みとはしない。既存のFirebase配信APKを入手できる場合は対象風景のM4A/WAVと無音部分を確認する。ソース修正・マージ・再配信・ストア提出なし。
