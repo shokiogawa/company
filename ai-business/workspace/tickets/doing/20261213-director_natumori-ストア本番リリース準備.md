@@ -197,3 +197,10 @@
 - 12/25 19:23 JST：所有者がPR #56のmainマージとAndroid Firebaseテスト配信を承認。PRのheadとCI成功を再確認し、squash merge `52a25895316c8c53effb76cd843291a153e43508` を確認。main pushの[CI](https://github.com/shokiogawa/focus_app/actions/runs/51770029493)・[Android配信版41](https://github.com/shokiogawa/focus_app/actions/runs/51770029222)が起動。結果待ち。実機での自動再生廃止と環境音の確認、ストア申告・提出は未実施。
 
 - 12/25 19:45 JST：[main CI](https://github.com/shokiogawa/focus_app/actions/runs/51770029493) 全4ジョブ成功。 [Androidテスト版41](https://github.com/shokiogawa/focus_app/actions/runs/51770029222) はFlutter analyze/test、release APK（診断フラグ付き・build-number 41）、非公開BGM取得、Distribute Androidの全ステップ成功。実機で起動無音・再生ボタン・停止中風景切替・ロック画面継続を確認する。環境音単独の途切れは未解決。iOSは未署名CIのみ成功。ストア提出・公開なし。
+
+## 12/25 23:35 JST：本番リリースへ進む依頼
+
+- 所有者からバックグラウンド再生は良さそうだったとの実機報告、本番リリースを希望。検証時間・風景・版番号および起動無音、停止、割込み、記録保持など全項目は未確認。テスト版41（main `52a2589`）を基準に候補を更新する。
+- Android/iOS署名ブランチは双方 `0271d0f` で、最新版mainから6コミット遅れ・署名差分2コミット先行。旧Android AAB 36・旧iOS承認待ちの再実行は今回の候補として扱わない。署名設定を保持し、正式候補mainを取り込む。Android版番号はFirebase 41とPlay既存最大値を上回ること、iOSはApp Store Connectの既存最大値を上回ることを確認。
+- main上の `summer_map_page.dart`（480/980円、購入ボタン）、`settings_page.dart`（デモ購入表示）に未実装決済の表示が残ることを再確認。広告・実課金なしの初版として誤認させないUIにするか、実決済実装後に公開するかを所有者に確認中。費用・公開・mainマージ・署名環境レビュー・ストア提出の個別承認は別。
+- 公式資料を再確認：[Playの新規個人アカウント要件](https://support.google.com/googleplay/android-developer/answer/14151465)、[Appleのビルドアップロード](https://developer.apple.com/jp/help/app-store-connect/manage-builds/upload-builds/)、[Eleven Music利用条件](https://elevenlabs.io/music-terms)。8曲の生成時プラン・対象素材の対応、ストアアカウント側の現在の資格・番号・申告、iOS実機確認は残る。未署名/未提出。
