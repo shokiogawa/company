@@ -195,3 +195,5 @@
 - 12/25 17:15 JST：[PR #56のCI](https://github.com/shokiogawa/focus_app/actions/runs/51751015892) は4ジョブ（非公開BGM検証、Flutter analyze/test、Android release、iOS unsigned release）全て成功。head ae896bfのmain向けPRはマージ可能。未マージ・未配信・実機未検証・ストア未提出。次はmainマージ・テスト配信の承認を得て、実機で審査用の挙動を確認する。
 
 - 12/25 19:23 JST：所有者がPR #56のmainマージとAndroid Firebaseテスト配信を承認。PRのheadとCI成功を再確認し、squash merge `52a25895316c8c53effb76cd843291a153e43508` を確認。main pushの[CI](https://github.com/shokiogawa/focus_app/actions/runs/51770029493)・[Android配信版41](https://github.com/shokiogawa/focus_app/actions/runs/51770029222)が起動。結果待ち。実機での自動再生廃止と環境音の確認、ストア申告・提出は未実施。
+
+- 12/25 19:45 JST：[main CI](https://github.com/shokiogawa/focus_app/actions/runs/51770029493) 全4ジョブ成功。 [Androidテスト版41](https://github.com/shokiogawa/focus_app/actions/runs/51770029222) はFlutter analyze/test、release APK（診断フラグ付き・build-number 41）、非公開BGM取得、Distribute Androidの全ステップ成功。実機で起動無音・再生ボタン・停止中風景切替・ロック画面継続を確認する。環境音単独の途切れは未解決。iOSは未署名CIのみ成功。ストア提出・公開なし。
