@@ -22,6 +22,30 @@ class TestPublisher(unittest.TestCase):
             publisher.publish("secret","123",{"caption":"test"},"a"*40)
             self.assertEqual(req.call_count,1)
 
+    def test_missing_media_response_never_posts(self):
+        with patch.object(publisher, "request", return_value={}) as req:
+            with self.assertRaises(publisher.PublishError):
+                publisher.publish("secret","123",{"caption":"test"},"a"*40)
+            self.assertEqual(req.call_count,1)
+
+    def test_post_only_when_container_finished(self):
+        entry = {"image":"images/a.jpg","caption":"test","alt_text":"夏","ai_generated":True}
+        with patch.object(publisher, "request", side_effect=[{"data":[]},{"id":"456"},{"status_code":"FINISHED"},{"id":"789"}]) as req:
+            with patch.object(publisher, "urlopen") as download:
+                download.return_value.__enter__.return_value.read.return_value = bytes([255,216,255])
+                publisher.publish("secret","123",entry,"a"*40)
+            self.assertEqual(req.call_count,4)
+            self.assertEqual(req.call_args.args[1:3], ("/123/media_publish","POST"))
+
+    def test_not_ready_never_publishes(self):
+        entry = {"image":"images/a.jpg","caption":"test","alt_text":"夏","ai_generated":False}
+        with patch.object(publisher, "request", side_effect=[{"data":[]},{"id":"456"},{"status_code":"ERROR"}]) as req:
+            with patch.object(publisher, "urlopen") as download:
+                download.return_value.__enter__.return_value.read.return_value = bytes([255,216,255])
+                with self.assertRaises(publisher.PublishError):
+                    publisher.publish("secret","123",entry,"a"*40)
+            self.assertEqual(req.call_count,3)
+
     def test_account_pin(self):
         with patch.object(publisher, "request", return_value={"data":[{"id":"123"}]}):
             self.assertEqual(publisher.account_id("secret","123"), "123")

@@ -105,7 +105,9 @@ def choose(entries, today):
 def publish(token, target, entry, sha):
     # Compare before creating anything. No blind retry on uncertain publication.
     recent = request(token, f"/{target}/media", params={"fields":"caption,timestamp", "limit":100})
-    if any(item.get("caption") == entry["caption"] for item in recent.get("data", [])):
+    if not isinstance(recent.get("data"), list):
+        raise PublishError("Recent media response not confirmed; publication blocked.")
+    if any(item.get("caption") == entry["caption"] for item in recent["data"]):
         print("Matching caption already published; skipped.")
         return
     url = image_url(entry, sha)
