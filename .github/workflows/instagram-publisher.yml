@@ -1,0 +1,47 @@
+name: Instagram publisher
+on:
+  pull_request:
+    paths:
+      - 'ai-business/projects/instagram/**'
+      - '.github/workflows/instagram-publisher.yml'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'verify: token only; preview: validate today; publish: post approved item'
+        type: choice
+        options: [verify, preview, publish]
+        default: verify
+  schedule:
+    - cron: '17 23 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: instagram-publisher
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate queue and unit tests
+        run: |
+          cd ai-business/projects/instagram
+          python3 -m unittest test_publisher.py
+          python3 publisher.py check
+  publish:
+    needs: check
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && vars.INSTAGRAM_AUTO_PUBLISH == 'true'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run requested operation
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
+          REQUESTED_MODE: ${{ github.event_name == 'schedule' && 'publish' || inputs.mode }}
+        run: python3 ai-business/projects/instagram/publisher.py "$REQUESTED_MODE"
