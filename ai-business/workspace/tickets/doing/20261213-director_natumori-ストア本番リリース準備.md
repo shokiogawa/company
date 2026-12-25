@@ -204,3 +204,6 @@
 - Android/iOS署名ブランチは双方 `0271d0f` で、最新版mainから6コミット遅れ・署名差分2コミット先行。旧Android AAB 36・旧iOS承認待ちの再実行は今回の候補として扱わない。署名設定を保持し、正式候補mainを取り込む。Android版番号はFirebase 41とPlay既存最大値を上回ること、iOSはApp Store Connectの既存最大値を上回ることを確認。
 - main上の `summer_map_page.dart`（480/980円、購入ボタン）、`settings_page.dart`（デモ購入表示）に未実装決済の表示が残ることを再確認。広告・実課金なしの初版として誤認させないUIにするか、実決済実装後に公開するかを所有者に確認中。費用・公開・mainマージ・署名環境レビュー・ストア提出の個別承認は別。
 - 公式資料を再確認：[Playの新規個人アカウント要件](https://support.google.com/googleplay/android-developer/answer/14151465)、[Appleのビルドアップロード](https://developer.apple.com/jp/help/app-store-connect/manage-builds/upload-builds/)、[Eleven Music利用条件](https://elevenlabs.io/music-terms)。8曲の生成時プラン・対象素材の対応、ストアアカウント側の現在の資格・番号・申告、iOS実機確認は残る。未署名/未提出。
+
+- 12/25 23:39 JST：経営者が「無料で先にリリース（おすすめ）」を選択。初版は広告なし・実課金なし。現行mainで全9風景にアクセス可能な仕様と既存記録・音声制御を維持し、画面からデモ購入・価格・仮広告枠と購入画面への導線を除去。
+- 12/25 23:41 JST：[focus_app PR #57](https://github.com/shokiogawa/focus_app/pull/57)（head `7344c8d`）を作成。v1.0.0に更新、無料リリースの仕様書を追加、設定のサンプル表記を除去。既存デモ永続化キーは温存。CI [51801264157](https://github.com/shokiogawa/focus_app/actions/runs/51801264157) の結果待ち。mainマージ・Firebaseテスト配信、署名・ストアアップロード・公開は未実施。CI成功後に経営者承認を確認する。 
