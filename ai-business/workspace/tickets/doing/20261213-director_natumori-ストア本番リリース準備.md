@@ -209,3 +209,5 @@
 - 12/25 23:41 JST：[focus_app PR #57](https://github.com/shokiogawa/focus_app/pull/57)（head `7344c8d`）を作成。v1.0.0に更新、無料リリースの仕様書を追加、設定のサンプル表記を除去。既存デモ永続化キーは温存。CI [51801264157](https://github.com/shokiogawa/focus_app/actions/runs/51801264157) の結果待ち。mainマージ・Firebaseテスト配信、署名・ストアアップロード・公開は未実施。CI成功後に経営者承認を確認する。 
 
 - 12/26 00:03 JST：所有者が「do it」と回答。PR #57（head `7344c8d`）のCI全成功確認後のmainマージとFirebaseテスト配信を承認。CI初回は解析/テスト・Android・BGM検証が成功、iOSビルドのみcancelled（ログ取得不可、原因未確認）。同じheadのiOSジョブを再実行した。全ジョブ成功確認前のマージ・署名・ストア提出なし。
+
+- 12/26 00:21 JST：同一headの [PR #57 CI再実行](https://github.com/shokiogawa/focus_app/actions/runs/51801264157) が全4ジョブ成功（iOSは未署名）。承認済みhead `7344c8d00c3a29684a3f917ff81702e5c2496d72`・mergeableを確認し、squash merge `21b240aa4b60845ce5aaa78fcc0fed6cb8e7f16c` 成功。main CIおよびAndroid Firebase配信結果を追跡中。本番署名・ストア提出は未実施。
