@@ -213,3 +213,11 @@
 - 12/26 00:21 JST：同一headの [PR #57 CI再実行](https://github.com/shokiogawa/focus_app/actions/runs/51801264157) が全4ジョブ成功（iOSは未署名）。承認済みhead `7344c8d00c3a29684a3f917ff81702e5c2496d72`・mergeableを確認し、squash merge `21b240aa4b60845ce5aaa78fcc0fed6cb8e7f16c` 成功。main CIおよびAndroid Firebase配信結果を追跡中。本番署名・ストア提出は未実施。
 
 - 12/26 00:51 JST：先ほどマージした無料版1.0.0（main `21b240a`）の [main CI](https://github.com/shokiogawa/focus_app/actions/runs/51806305666) 全4ジョブ成功、[Android Firebaseテスト配信版42](https://github.com/shokiogawa/focus_app/actions/runs/51806305274) もAPKビルド（build-number 42・診断有効）とDistribute Androidステップ成功。実機では起動時無音、背景再生、全9風景、タイマー・記録、仮課金・広告非表示を確認する。次工程は署名用ブランチの最新版取込とバージョン確認、署名環境承認、ストア申告・提出。iOS CIは未署名、本番公開なし。
+
+
+## 12/26 朝：署名候補の具体化（準備のみ）
+
+- 対象固定：無料版 v1.0.0、ソース `21b240aa4b60845ce5aaa78fcc0fed6cb8e7f16c`、両OS `com.shokiogawa.focusapp`。[CI](https://github.com/shokiogawa/focus_app/actions/runs/51806305666) と [Android版42](https://github.com/shokiogawa/focus_app/actions/runs/51806305274) の成功を照合。
+- [Android署名ブランチ比較](https://github.com/shokiogawa/focus_app/compare/main...store-signing/natumori-android)・[iOS署名ブランチ比較](https://github.com/shokiogawa/focus_app/compare/main...ios-signing/natumori-store)：両方ともmainの7コミット遅れ、署名専用2コミット先行。差分は署名workflow 2本と検証・非公開転送script 2本のみ。旧ブランチを直接再ビルドしない。
+- 変更案（本体ソースは変更しない）：最新版mainに上記4ファイルを取り込み、Android `STORE_VERSION_CODE` を43以上（Play上の最大値も確認）、バージョン名1.0.0・code一致・API・パッケージを署名後に検証。iOSの `GITHUB_RUN_NUMBER` 依存は明示した `STORE_BUILD_NUMBER` に変更（App Store Connectのアップロード済み番号を確認して確定）。`flutter build ios --config-only` に渡し、署名後Info.plistの `CFBundleShortVersionString`=1.0.0と `CFBundleVersion`=指定番号を照合する。通常CIと同じ環境音準備処理も照合し、必要な `generate_preview_audio.py` を署名workflowに入れる。
+- 受入：対象mainとの差分が署名用4ファイルに限定され、既存のprotected Environment・専用ブランチ・所有者レビュー、非公開受取先とSHA256/サイズ検証を維持。旧iOS実行は承認しない。署名対象SHA、番号、受取先を明示し、承認後に専用ブランチを更新・署名。Play/App Storeアプリレコードや使用済み番号、8曲の権利確認と実機検証は残る。署名・アップロード・審査・公開は未実施。
