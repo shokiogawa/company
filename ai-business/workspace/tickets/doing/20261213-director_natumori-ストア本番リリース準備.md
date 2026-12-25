@@ -191,3 +191,5 @@
 - 12/25 朝：[Google Playのフォアグラウンドサービス要件](https://support.google.com/googleplay/android-developer/answer/13392821?hl=ja)では、mediaPlaybackはユーザーが開始する再生が対象で、アプリ起動時の自動再生は対象外。現行実装では起動時にplaying=trueのため、公開前に修正する。
 - 12/25 16:53 JST：所有者より対応指示。現行mainを基点とする [focus_app PR #56](https://github.com/shokiogawa/focus_app/pull/56) を作成。起動直後は音声停止、明示的な再生で開始、風景選択時は再生・停止の状態を維持する。音声ボタンのツールチップ、回帰テスト、仕様・実機確認手順を追加。CI結果待ち。mainマージ、Firebase配信、Google Playへの提出は別途承認が必要。
 - 審査前に対象SDK・manifest・署名済みAABの実際の挙動、Play ConsoleのmediaPlayback申告を照合する。動画は起動時無音→明示再生→ホーム/ロック画面で継続→カードの停止操作→停止中の風景切替を実機で撮影。不要なFGSが残らないことも確認する。環境音の既存の音切れは別件として実機結果を追跡する。
+
+- 12/25 17:15 JST：[PR #56のCI](https://github.com/shokiogawa/focus_app/actions/runs/51751015892) は4ジョブ（非公開BGM検証、Flutter analyze/test、Android release、iOS unsigned release）全て成功。head ae896bfのmain向けPRはマージ可能。未マージ・未配信・実機未検証・ストア未提出。次はmainマージ・テスト配信の承認を得て、実機で審査用の挙動を確認する。
