@@ -13,3 +13,5 @@
 - 次に所有者がMeta開発者画面のInstagramアカウントIDをActions Secretsの INSTAGRAM_ACCOUNT_ID に登録し、対象アカウント固定をverifyする。初回の承認済み投稿と日時、定期公開開始を確認してから実投稿。Threadsは保留。
 
 - 12/25 21:48 JST：所有者より INSTAGRAM_ACCOUNT_ID の登録完了報告。[main検証の再実行](https://github.com/shokiogawa/company/actions/runs/51787110159) で「Token and configured target account verified.」を確認。指定IDはトークンに割り当てられたアカウントと一致。読み取り専用の検証であり投稿権限の実動作・画像投稿は未確認。公開キューは空、定期公開は未開始。次に初回の素材とキャプションを準備して公開内容・開始を承認する。
+
+- 12/25 21:54 JST：所有者が初回画像・キャプション「懐かしい帰り道」を今夜テスト投稿することを承認。投稿日を12/25に変更し approved=true。承認範囲はこの1件。定期公開は無効のまま。
