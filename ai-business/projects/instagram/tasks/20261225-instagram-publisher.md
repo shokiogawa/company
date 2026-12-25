@@ -17,3 +17,5 @@
 - 12/25 21:54 JST：所有者が初回画像・キャプション「懐かしい帰り道」を今夜テスト投稿することを承認。投稿日を12/25に変更し approved=true。承認範囲はこの1件。定期公開は無効のまま。
 
 - 12/25 21:58 JST：所有者承認済みの初回投稿（懐かしい帰り道）を [PR #6](https://github.com/shokiogawa/company/pull/6) からmain 93d9d98へ反映。main CI成功後、[Instagram publisher手動publish run #9](https://github.com/shokiogawa/company/actions/runs/51788503668) が全ジョブ成功。ログで指定アカウント確認と `Instagram publication confirmed.` を確認。Meta API公開成功、アプリ画面表示は所有者確認待ち。定期公開は未有効、Teams/Threads連携なし。次は定期投稿のテーマ・頻度・承認範囲・開始条件を確定。
+
+- 12/25 21:58 JST：所有者承認に基づき、12/26〜1/1の7日間、毎日1件の夏風景を自動投稿する試行を開始準備。新規生成7枚・短い文章・AIイラスト明示。投稿キューと[運用計画](../workspace/20261226-seven-day-summer-series.md) を登録。CI確認とスイッチ有効化後に実行する。
