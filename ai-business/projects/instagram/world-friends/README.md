@@ -195,3 +195,22 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 ### 制作メモ
 
 [Seu Dinheiro のリオとサンパウロのピザ職人への取材](https://www.seudinheiro.com/2026/lifestyle/pizza-do-rio-ou-pizza-de-sao-paulo-qual-a-melhor-chefs-respondem-lefp/)・[Folha de S.Paulo の食文化コラム](https://cozinhabruta.blogfolha.uol.com.br/2018/12/07/triste-e-o-pais-que-adora-pizza-com-ketchup/)（2026-12-27確認）。地域や個人による好みの違いを紹介。会話は創作。
+
+<a id="comic10"></a>
+## 第10話 ロシア「口笛でお金が飛んでく？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/10.png)
+
+### 投稿文
+
+🇷🇺 口笛をひと吹き。財布を開けたら、もう空っぽ！？👛
+
+ロシアには「家の中で口笛を吹くと、お金が逃げる」という言い伝えがあります。アナは真っ青。でも、さくらには思い当たることがあるようで…。
+
+みんなの家では、口笛を吹くと何が起きるって言われてた？
+
+#世界の友だち #4コマ漫画 #ロシア文化 #世界の迷信 #口笛
+
+### 制作メモ
+
+[南カリフォルニア大学 USC Digital Folklore Archives「Russian Superstitions」](https://folklore.usc.edu/russian-superstitions/)（2017年4月30日掲載、2026年12月27日確認）。室内の口笛と金運に関する伝承を紹介。アナの買い物と会話は創作。
