@@ -234,3 +234,23 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 ### 制作メモ
 
 [エジプト政府広報局](https://sis.gov.eg/en/media-center/news/pm-tours-tourist-walkway-ahead-of-gem-opening/)で遊歩道の経路、[Ahram Online](https://english.ahram.org.eg/NewsContentP/64/555769/GEM-opening/Connecting-the-GEM-and-the-Pyramids.aspx)で全長1.27kmとの報道を確認（2026年12月27日）。道路横断の企画を、ギザの遊歩道と遠近法を使った記念写真の話に変更。風景と会話は創作。
+
+<a id="comic12"></a>
+
+## 第12話 日本「肩、貸していい？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/12.png)
+
+### 投稿文
+
+🇯🇵「私の肩なら貸すよ！」と胸を張ったアナ。数分後、肩を借りていたのは…？🚃
+
+日本の電車で見かける、つかの間の居眠り。日本民営鉄道協会のアンケートでは、眠った人に寄りかかられて困るという声も。うとうとしたときは、お隣さんにも気づかいを。
+
+みんなは電車で寝ても、降りる駅で起きられる？💤
+
+#世界の友だち #4コマ漫画 #日本文化 #電車あるある #居眠り
+
+### 制作メモ
+
+[日本民営鉄道協会の調査・座席の座り方](https://www.mintetsu.or.jp/association/news/News25-13.pdf#page=3)と[ケンブリッジ大学掲載のブリギッテ・シテーガー著作一覧](https://www.ames.cam.ac.uk/sites/default/files/Steger%20publications.pdf)を2026年12月27日に確認。車内の居眠りを日本特有の習慣とは断定せず、友人同士の会話は創作。
