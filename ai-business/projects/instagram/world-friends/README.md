@@ -77,3 +77,7 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 #世界の友だち #4コマ漫画 #年越しそば #日本文化 #食文化
 
 [参考資料 日本政府観光局](https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/)（2026-12-26確認）。会話は創作。
+
+### 第4話 [リール版](../../../workspace/output/agent/20261226-designer-world-friends/WorldFriends04.mp4)
+
+15秒、1080×1920、BGM・効果音付き。上記の投稿文案を使用。Museは公開承認と重複の有無を確認してから投稿。
