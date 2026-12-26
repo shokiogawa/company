@@ -254,3 +254,23 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 ### 制作メモ
 
 [日本民営鉄道協会の調査・座席の座り方](https://www.mintetsu.or.jp/association/news/News25-13.pdf#page=3)と[ケンブリッジ大学掲載のブリギッテ・シテーガー著作一覧](https://www.ames.cam.ac.uk/sites/default/files/Steger%20publications.pdf)を2026年12月27日に確認。車内の居眠りを日本特有の習慣とは断定せず、友人同士の会話は創作。
+
+<a id="comic13"></a>
+
+## 第13話 ブラジル「９って何時？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/13.png)
+
+### 投稿文
+
+🇧🇷「明日はビーチの９で集合ね！」って言われたら、何時に行く？🏖️
+
+リオのイパネマ海岸では、番号のついた監視所が待ち合わせの目印に。アナが言っていた「９」は、海辺のポスト・ノーヴィ（Posto 9）のこと。じゃあ、集合時間は…？
+
+みんなの街の定番の待ち合わせ場所も教えてね！
+
+#世界の友だち #4コマ漫画 #ブラジル #リオデジャネイロ #イパネマ海岸
+
+### 制作メモ
+
+[リオ市観光局 Riotur「Posto 9」](https://www.riotur.rio/o-que-fazer/posto)で所在地、[Ipanema Inn の現地案内](https://blog.ipanemainn.com.br/conhecendo-cada-posto-de-ipanema/)で番号付きの施設が待ち合わせ場所になることを確認（2026年12月27日）。時間感覚を国籍で決めつけず、場所と時刻の聞き違いを描いた。会話と建物の描写は創作。
