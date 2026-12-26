@@ -4,3 +4,5 @@
 - 第1話を目視確認し、PNGのGitハッシュを照合。
 - [制作メモ](../../../projects/instagram/world-friends/README.md) / [第1話](../../../workspace/output/agent/20261226-designer-world-friends/01.png)
 - オーナーからcompany保存とMuse共有の依頼あり。Instagramへの投稿は未承認。次回はロシアの花束の習慣を確認する。
+
+- 2026-12-26 日報で第1話公開を確認。[第2話](../../../workspace/output/agent/20261226-designer-world-friends/02.png)は2本に各1本を足して4本になる描写を確認済み。Muse引き継ぎ用、投稿は未承認。
