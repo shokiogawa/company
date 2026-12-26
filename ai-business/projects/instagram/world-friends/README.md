@@ -81,3 +81,18 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 ### 第4話 [リール版](../../../workspace/output/agent/20261226-designer-world-friends/WorldFriends04.mp4)
 
 15秒、1080×1920、BGM・効果音付き。上記の投稿文案を使用。Museは公開承認と重複の有無を確認してから投稿。
+
+## 第5話 ブラジルの年越し（未投稿）
+
+[15秒のミニキャラアニメ](../../../workspace/output/agent/20261226-designer-world-friends/SevenWaves.mp4)
+
+### 投稿文案
+
+🇧🇷 年越しの海で、波を7回ジャンプ！  
+ブラジルでは、新年の幸運を願って7つの波を飛び越える人がいます。白い服で海に集まった4人。最後の波を見た瞬間、願いごとが変わったみたいです🌊
+
+みんななら何をお願いする？
+
+#世界の友だち #ブラジル #年越し #海外文化 #ショートアニメ
+
+[波の習慣](https://www.goiania.go.gov.br/wp-content/uploads/2024/12/RELATO%CC%81RIO-Reveillon-2025.pdf#page=1)・[白い服](https://www.visitbrasil.com/en/location/rio-de-janeiro-en/)（2026-12-26確認）。大波と会話は創作。

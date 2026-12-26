@@ -10,3 +10,5 @@
 - 2026-12-26 [第3話](../../../workspace/output/agent/20261226-designer-world-friends/03.png)の4コマと台詞を確認。Muse投稿用、公開承認待ち。
 
 - 2026-12-26 [第4話](../../../workspace/output/agent/20261226-designer-world-friends/04.png)はアナが挑戦し、さくらがツッコむ流れを確認。公開承認待ち。
+
+- 2026-12-26 [第5話](../../../workspace/output/agent/20261226-designer-world-friends/SevenWaves.mp4)15秒、映像・音声と終盤の波を確認。承認待ち。
