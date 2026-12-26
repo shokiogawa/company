@@ -178,3 +178,20 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 ### 制作メモ
 
 [Cultural Atlas「Egyptian Culture — Etiquette」Gift Giving](https://theculturalatlas.org/egyptian-culture/egyptian-culture-etiquette)・[Egypt Country Handbook 贈り主の前での開封について](https://upload.wikimedia.org/wikipedia/commons/e/e8/MCIA-EgyptHandbook.pdf#page=53)（2026-12-27確認）。開封のタイミングには個人差がある。２時間待つ展開は創作。
+
+<a id="comic09"></a>
+## 第9話 ブラジル「ピザにケチャップ！？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/09.png)
+
+### 投稿文
+
+🇧🇷 「じゃあ、ひと口だけ…」と言ったさくら。５分後、手を伸ばした先には何が？🍕
+
+リオデジャネイロでは、焼きたてのピザにケチャップをかけて食べる人もいます。ブラジルでも好みが分かれるこの組み合わせ、あなたなら試してみる？
+
+#世界の友だち #4コマ漫画 #ブラジル #リオデジャネイロ #世界の食文化
+
+### 制作メモ
+
+[Seu Dinheiro のリオとサンパウロのピザ職人への取材](https://www.seudinheiro.com/2026/lifestyle/pizza-do-rio-ou-pizza-de-sao-paulo-qual-a-melhor-chefs-respondem-lefp/)・[Folha de S.Paulo の食文化コラム](https://cozinhabruta.blogfolha.uol.com.br/2018/12/07/triste-e-o-pais-que-adora-pizza-com-ketchup/)（2026-12-27確認）。地域や個人による好みの違いを紹介。会話は創作。
