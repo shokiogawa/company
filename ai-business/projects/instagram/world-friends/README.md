@@ -159,3 +159,22 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 #世界の友だち #4コマ漫画 #ロシア文化 #世界の迷信 #海外雑学
 
 [清華大学出版社『Cross-cultural Business Etiquette』ロシアの民間伝承](https://www.tup.tsinghua.edu.cn/upload/books/yz/074363-01.pdf#page=189)（2026-12-27確認）。会話は創作。
+
+<a id="comic08"></a>
+## 第8話 エジプト「プレゼント、開けないの？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/08.png)
+
+### 投稿文
+
+🇪🇬 ３人で選んだプレゼント。開けた瞬間の顔が見たくて、気づけばお茶もすっかり冷めていました。🎁
+
+エジプトでは、贈り物を受け取ってすぐには開けず、渡してくれた人が帰ってから開けることもあります。ライラの「あとで」と、３人の「今見たい」。先に折れるのはどっち？
+
+あなたはプレゼントを渡したら、その場で開けてほしい派？
+
+#世界の友だち #4コマ漫画 #エジプト文化 #贈り物 #海外雑学
+
+### 制作メモ
+
+[Cultural Atlas「Egyptian Culture — Etiquette」Gift Giving](https://theculturalatlas.org/egyptian-culture/egyptian-culture-etiquette)・[Egypt Country Handbook 贈り主の前での開封について](https://upload.wikimedia.org/wikipedia/commons/e/e8/MCIA-EgyptHandbook.pdf#page=53)（2026-12-27確認）。開封のタイミングには個人差がある。２時間待つ展開は創作。
