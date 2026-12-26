@@ -214,3 +214,23 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 ### 制作メモ
 
 [南カリフォルニア大学 USC Digital Folklore Archives「Russian Superstitions」](https://folklore.usc.edu/russian-superstitions/)（2017年4月30日掲載、2026年12月27日確認）。室内の口笛と金運に関する伝承を紹介。アナの買い物と会話は創作。
+
+<a id="comic11"></a>
+
+## 第11話 エジプト「ピラミッドまで歩けるの？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/11.png)
+
+### 投稿文
+
+🇪🇬 指でつまめるくらい近いのに、歩いたら何分？📸
+
+大エジプト博物館とギザのピラミッドがある台地を結ぶ遊歩道は、なんと1キロ以上。アナの指先では、ほんの数センチなのに…！
+
+みんななら、ピラミッドをつまんで撮る？ 手のひらにのせて撮る？
+
+#世界の友だち #4コマ漫画 #エジプト旅行 #ギザのピラミッド #大エジプト博物館
+
+### 制作メモ
+
+[エジプト政府広報局](https://sis.gov.eg/en/media-center/news/pm-tours-tourist-walkway-ahead-of-gem-opening/)で遊歩道の経路、[Ahram Online](https://english.ahram.org.eg/NewsContentP/64/555769/GEM-opening/Connecting-the-GEM-and-the-Pyramids.aspx)で全長1.27kmとの報道を確認（2026年12月27日）。道路横断の企画を、ギザの遊歩道と遠近法を使った記念写真の話に変更。風景と会話は創作。
