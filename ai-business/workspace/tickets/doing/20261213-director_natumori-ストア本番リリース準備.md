@@ -221,3 +221,9 @@
 - [Android署名ブランチ比較](https://github.com/shokiogawa/focus_app/compare/main...store-signing/natumori-android)・[iOS署名ブランチ比較](https://github.com/shokiogawa/focus_app/compare/main...ios-signing/natumori-store)：両方ともmainの7コミット遅れ、署名専用2コミット先行。差分は署名workflow 2本と検証・非公開転送script 2本のみ。旧ブランチを直接再ビルドしない。
 - 変更案（本体ソースは変更しない）：最新版mainに上記4ファイルを取り込み、Android `STORE_VERSION_CODE` を43以上（Play上の最大値も確認）、バージョン名1.0.0・code一致・API・パッケージを署名後に検証。iOSの `GITHUB_RUN_NUMBER` 依存は明示した `STORE_BUILD_NUMBER` に変更（App Store Connectのアップロード済み番号を確認して確定）。`flutter build ios --config-only` に渡し、署名後Info.plistの `CFBundleShortVersionString`=1.0.0と `CFBundleVersion`=指定番号を照合する。通常CIと同じ環境音準備処理も照合し、必要な `generate_preview_audio.py` を署名workflowに入れる。
 - 受入：対象mainとの差分が署名用4ファイルに限定され、既存のprotected Environment・専用ブランチ・所有者レビュー、非公開受取先とSHA256/サイズ検証を維持。旧iOS実行は承認しない。署名対象SHA、番号、受取先を明示し、承認後に専用ブランチを更新・署名。Play/App Storeアプリレコードや使用済み番号、8曲の権利確認と実機検証は残る。署名・アップロード・審査・公開は未実施。
+
+
+## 12/27 朝：署名検証の具体的な不足と回帰条件
+
+- 最新main `21b240a` を再確認。旧Androidの署名確認は署名の存在・code・package・target API・BGMまでで、版名と想定アップロード証明書の照合がない。旧iOSは署名・プロファイル・bundle ID・BGMまでで、IPAの実際の版名・番号を検査しない。iOS署名workflowでは通常CIの環境音準備処理を省略している。private配布先の可視性だけでは所有者以外のアクセス不可を証明できない。
+- [12/27プロジェクト日報](../../../projects/natsumori/reports/2026-12-27.md) に具体的なCodex向け回帰条件・実機確認項目を記録。開発係は通常の非署名作業ブランチで修正候補を作り、版名・番号・証明書・素材の不一致で配布前に停止することを検証する。既存の署名専用ブランチ、保護環境、承認ゲートは変更しない。候補SHA、番号、受取先を経営者に提示して承認後に署名。ストア提出は別途承認。アプリコード・ストア操作は未変更。
