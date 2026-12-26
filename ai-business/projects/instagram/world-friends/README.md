@@ -108,3 +108,20 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 ### [第5話 アニメ試作720p](../../../workspace/output/agent/20261226-designer-world-friends/SevenWavesAnime720.mp4)
 
 第5話は旧ミニキャラ版を投稿せず、漫画の絵柄を引き継ぐ。Kling 3 Proで5秒の無音試作を1本生成。ジャンプ1回の確認用、未承認。
+
+<a id="comic05"></a>
+## 第5話 漫画「年越しに波を７回！？」（投稿待ち）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/05.png) ｜ @monotike 用。動画は対象外。
+
+### 投稿文
+
+🇧🇷 あと１回！ そのとき、アナの願いごとが変わった。🌊
+
+ブラジルでは、新年の幸運を願って海で波を７回跳び越える人がいます。４人そろって６回目までは順調だったのに…！
+
+みんななら、最後の波に何を願う？
+
+#世界の友だち #4コマ漫画 #ブラジル #年越し #世界の文化
+
+[ゴイアニア市の年越し資料](https://www.goiania.go.gov.br/wp-content/uploads/2024/12/RELATO%CC%81RIO-Reveillon-2025.pdf#page=1)（2026-12-26確認）。大波と会話は創作。
