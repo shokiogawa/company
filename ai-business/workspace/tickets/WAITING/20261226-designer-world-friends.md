@@ -1,0 +1,6 @@
+# 20261226-designer-world-friends 世界の友だち
+- 2026-12-26 JST / Codex・新規事業部 / 引き継ぎ先 Muse / WAITING
+- 目的・受入条件は4人の設定と第1話の画像を再利用できること。
+- 第1話を目視確認し、PNGのGitハッシュを照合。
+- [制作メモ](../../../projects/instagram/world-friends/README.md) / [第1話](../../../workspace/output/agent/20261226-designer-world-friends/01.png)
+- オーナーからcompany保存とMuse共有の依頼あり。Instagramへの投稿は未承認。次回はロシアの花束の習慣を確認する。
