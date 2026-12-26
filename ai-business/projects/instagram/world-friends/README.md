@@ -1,5 +1,9 @@
 # 世界の友だち｜Museへの引き継ぎ
 
+## 基本ルール（2026-12-26）
+
+「世界の友だち」@monotike の投稿は原則Museが担当。毎回ChatGPTはcompanyに画像・投稿文案・出典と日報を保存し、Supermemoryのshokiにも話数・タイトル・GitHubリンク・投稿状況を記録する。承認後にMuseが投稿し、両方に投稿URLと日時を記録する。
+
 [第1話の原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/01.png) · [制作票](../../../workspace/tickets/WAITING/20261226-designer-world-friends.md)
 
 ![最初のひと切れ、誰にあげる？](../../../workspace/output/agent/20261226-designer-world-friends/01.png)
@@ -17,7 +21,7 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 
 誕生日のアナが大切な人にケーキの最初のひと切れを贈る。期待する3人を前に、アナはひと切れを3等分。3等分は創作。[習慣の参考資料](https://birthdays.life/magazine/2015/11/01/saishonohitokire/)（2026-12-26確認）。
 
-次回候補は第3話エジプトのパンと暮らし、第4話日本で麺をすする音、第5話各国のバレンタイン。制作時に習慣を確認し、縦4対5、横長4段、大きな日本語の吹き出しで統一する。投稿は承認後。
+次回候補は第4話日本で麺をすする音、第5話各国のバレンタイン。制作時に習慣を確認し、縦4対5、横長4段、大きな日本語の吹き出しで統一する。投稿は承認後。
 
 ## 第2話 花束、2本じゃダメ？（Muse確認用・未投稿）
 
@@ -37,3 +41,21 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 ### 制作メモ
 
 [参考資料 Passport Magazine 2010年3月号](https://www.passportmagazine.ru/workdir/pdf/Passport_March_09.pdf#page=41)（2026-12-26確認）。掛け合いは創作。@monotike への投稿は承認後。
+
+## 第3話 パンがスプーン？（未投稿）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/03.png)
+
+![パンがスプーン？](../../../workspace/output/agent/20261226-designer-world-friends/03.png)
+
+### 投稿文案
+
+🇪🇬 スプーンをお願いしたら、パンが出てきた！
+
+エジプトの朝ごはんの定番「フール」は、そら豆をやわらかく煮込んだ料理。ライラのお気に入りは、平たいパンをちぎって豆をすくう食べ方。
+
+焼きたてのパンが目の前にあったら、あなたは豆までたどり着けそう？🫓
+
+#世界の友だち #4コマ漫画 #エジプト料理 #世界の朝ごはん #海外雑学
+
+[朝食とフールの参考資料 CultureShock! Egypt](https://www.egyptarch.gov.eg/sites/default/files/pdf/Books/Culture%20Shock_Egypt.pdf#page=217)（2026-12-26確認）。会話は創作。
