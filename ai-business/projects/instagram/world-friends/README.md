@@ -96,3 +96,7 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 #世界の友だち #ブラジル #年越し #海外文化 #ショートアニメ
 
 [波の習慣](https://www.goiania.go.gov.br/wp-content/uploads/2024/12/RELATO%CC%81RIO-Reveillon-2025.pdf#page=1)・[白い服](https://www.visitbrasil.com/en/location/rio-de-janeiro-en/)（2026-12-26確認）。大波と会話は創作。
+
+### [第5話 アニメ試作720p](../../../workspace/output/agent/20261226-designer-world-friends/SevenWavesAnime720.mp4)
+
+第5話は旧ミニキャラ版を投稿せず、漫画の絵柄を引き継ぐ。Kling 3 Proで5秒の無音試作を1本生成。ジャンプ1回の確認用、未承認。
