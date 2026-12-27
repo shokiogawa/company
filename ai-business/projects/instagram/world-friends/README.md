@@ -270,23 +270,23 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 
 <a id="comic12"></a>
 
-## 第12話 日本「肩、貸していい？」（投稿待ちストック）
+## 第12話 ロシア「空き瓶、置いちゃダメ？」（投稿待ち）
 
-[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/12.png)
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/12.png)（確定版。1コマ目でアリーナが空き瓶の底に手を差し込む） ｜ 日本語版 @monotike 2026-12-28 08:22 JST Muse確認・リール投稿用。公開前に重複確認。海外版対象外。
 
 ### 投稿文
 
-🇯🇵「私の肩なら貸すよ！」と胸を張ったアナ。数分後、肩を借りていたのは…？🚃
+🇷🇺「空じゃなきゃいいのね？」アナ、そういうことじゃないよ😂
 
-日本の電車で見かける、つかの間の居眠り。日本民営鉄道協会のアンケートでは、眠った人に寄りかかられて困るという声も。うとうとしたときは、お隣さんにも気づかいを。
+ロシアには、飲み終えたお酒の瓶を食卓に置いたままにすると縁起が悪い、という迷信があります。気にするかどうかは人それぞれ。アリーナは片づけてほしかっただけなのに…！
 
-みんなは電車で寝ても、降りる駅で起きられる？💤
+みんなの家にも、食卓で「それやっちゃダメ！」って言われること、ある？
 
-#世界の友だち #4コマ漫画 #日本文化 #電車あるある #居眠り
+#世界の友だち #4コマ漫画 #ロシア文化 #世界の迷信 #海外雑学
 
-### 制作メモ
+### 出典
 
-[日本民営鉄道協会の調査・座席の座り方](https://www.mintetsu.or.jp/association/news/News25-13.pdf#page=3)と[ケンブリッジ大学掲載のブリギッテ・シテーガー著作一覧](https://www.ames.cam.ac.uk/sites/default/files/Steger%20publications.pdf)を2026年12月27日に確認。車内の居眠りを日本特有の習慣とは断定せず、友人同士の会話は創作。
+[The Moscow Times, Bottles Be Gone](https://www.themoscowtimes.com/2016/03/21/moscow-lifehack-drinking-the-right-way-in-russia-bottles-be-gone-a52176)。水を注ぐくだりは創作。
 
 <a id="comic13"></a>
 
@@ -390,7 +390,7 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 
 ### 制作メモ
 
-[エジプトのCDWS講習資料](https://www.cdws.travel/downloads/rulesAndRegulations/b6864-Module%202%20Snorkel%20Supervision%20and%20risk%20management%20outline%20V1%2015%20May%202020.pdf#page=6)に基づき、魚を追わず観察するマナーを紹介。花に魚が集まる場面は創作。単発制作。第16話の企画は変更なし。
+[エジプトのCDWS講習資料](https://www.cdws.travel/downloads/rulesAndRegulations/b6864-Module%202%20Snorkel%20Supervision%20and%20risk%20management%20outline%20V1%2015%20May%202020.pdf#page=6)に基づき、魚を追わず観察するマナーを紹介。花に魚が集まる場面は創作。単発制作。
 
 <a id="comic09-egypt"></a>
 
@@ -460,3 +460,29 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 <a id="en01"></a>
 
 [英語版の管理台帳](en/README.md) · [英語版第1話](en/episodes/01.md)
+
+<a id="comic17"></a>
+
+## 第17話 ロシア「今、鏡見るの！？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/17.png) ｜ 日本語版 @monotike。第12話の枠は維持。日時未定。
+
+### 投稿文
+
+🇷🇺 タクシーが待ってるのに、今、鏡を見るの！？
+
+ロシアには、忘れ物を取りに家に戻ったら、もう一度出かける前に鏡を見て厄をよけるという言い伝えがあります。
+
+アリーナが何を忘れたか、何コマ目で気づいた？ 👀
+
+#世界の友だち #4コマ漫画 #ロシア文化 #世界の迷信 #忘れ物
+
+### 出典
+
+[バルナウル市の旅行者向け案内 p.15](https://barnaul.org/upload/medialibrary/46d/ryrui7rdtr333vz2beb00yzq1zkmjbq8/buklet_2020_soveti_turistam_v_barnaule.pdf#page=15) ・ [ロバチェフスキー大学の文化教材 p.56](https://www.unn.ru/books/met_files/Ruscult.pdf#page=56)。スマホのくだりは創作。
+
+## 投稿対象外の履歴
+
+日本語版 @monotike オーナー確定。12/28 08:22 JST は新第12話「空き瓶、置いちゃダメ？」のみ。旧第12話「肩、貸していい？」は投稿禁止。旧16番の空き瓶も別投稿しない。第17話は変更なし。
+
+[旧第12話の記録（公開不可）](https://github.com/shokiogawa/company/blob/6d2b52c5ff084e15fc4696668479fdf17ac6f319/ai-business/projects/instagram/world-friends/README.md#comic12)
