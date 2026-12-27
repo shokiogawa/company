@@ -451,22 +451,4 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 
 <a id="en01"></a>
 
-## World Friends 01 | Who Gets the First Slice?（海外版・投稿待ち）
-
-[English PNG](../../../workspace/output/agent/20261226-designer-world-friends/en/01.png)
-
-### Instagram caption
-
-🇧🇷 One slice of cake. Three best friends. Who would you pick? 🍰
-
-In Brazil, there’s a birthday tradition of giving the first slice of cake to someone special. Ana’s got three friends at the table, and they’re all thinking the same thing… 👀
-
-Who gets the first slice on your birthday?
-
-Follow World Friends for a trip around the world, one comic at a time. 🌍
-
-#WorldFriends #BrazilianCulture #BirthdayTraditions #FourPanelComic #CulturalDifferences
-
-[Original](../../../workspace/output/agent/20261226-designer-world-friends/01.png) · [Source](https://birthdays.life/magazine/2015/11/01/saishonohitokire/)
-
-海外版専用。アカウント作成済み、オーナーからMuseに連絡済み。公開後にURLと日時を記録。
+[英語版の管理台帳](en/README.md) · [英語版第1話](en/episodes/01.md)
