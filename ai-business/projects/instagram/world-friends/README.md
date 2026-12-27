@@ -8,7 +8,7 @@
 
 候補順（事実確認後に採用）
 
-5 ブラジルの年越しの波、6 日本のお年玉、7 ロシアの玄関と握手、8 エジプトのプレゼント、9 エジプトのモロヘイヤスープ、10 ロシアの口笛、11 エジプトの道路横断、12 日本の電車での居眠り、13 ブラジルの待ち合わせ、14 ロシアの笑顔、15 エジプトの雪、16 日本の入浴、17 バレンタイン、18 告白、19 デート代、20 プロポーズ。
+5 ブラジルの年越しの波、6 日本のお年玉、7 ロシアの玄関と握手、8 エジプトのプレゼント、9 エジプトのモロヘイヤスープ、10 ブラジルと日本のアボカド、11 エジプトの道路横断、12 日本の電車での居眠り、13 ブラジルの待ち合わせ、14 ロシアの笑顔、15 エジプトの雪、16 日本の入浴、17 バレンタイン、18 告白、19 デート代、20 プロポーズ。
 
 ## 基本ルール（2026-12-26）
 
@@ -199,7 +199,28 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 [Seu Dinheiro のリオとサンパウロのピザ職人への取材](https://www.seudinheiro.com/2026/lifestyle/pizza-do-rio-ou-pizza-de-sao-paulo-qual-a-melhor-chefs-respondem-lefp/)・[Folha de S.Paulo の食文化コラム](https://cozinhabruta.blogfolha.uol.com.br/2018/12/07/triste-e-o-pais-que-adora-pizza-com-ketchup/)（2026-12-27確認）。地域や個人による好みの違いを紹介。会話は創作。
 
 <a id="comic10"></a>
-## 第10話 ロシア「口笛でお金が飛んでく？」（投稿待ちストック）
+<a id="extra-avocado"></a>
+
+## 第10話 ブラジルと日本「アボカドに砂糖！？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/10-avocado.png)
+
+### 投稿文
+
+🥑 アボカドに砂糖をかけるアナと、醤油を持って固まるさくら。驚いたのは、お互いさま！
+
+🇧🇷 ブラジルには、アボカドに砂糖やライムを加えて甘いクリームにする食べ方があります。さくらの推しはわさび醤油。ひと口交換したら、ふたりの好みはどうなる？
+
+あなたは甘い派？ わさび醤油派？
+
+#世界の友だち #4コマ漫画 #ブラジル料理 #アボカド #異文化交流
+
+### 出典
+
+[Sabor Brasil「Creme de abacate」](https://www.saborbrasil.it/en/creme-de-abacate-sweet-avocado-cream/)
+
+<a id="whistle"></a>
+## 保留 ロシア「口笛でお金が飛んでく？」（旧10話・投稿対象外）
 
 [原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/10.png)
 
@@ -380,22 +401,3 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 
 [Egyptian Streets（2022年11月7日）](https://egyptianstreets.com/2022/11/07/why-do-egyptians-gasp-while-preparing-molokhiya/) 。第9話の旧2案は保留。
 
-<a id="extra-avocado"></a>
-
-## 番外編 ブラジルと日本「アボカドに砂糖！？」（投稿待ちストック）
-
-[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/extra-avocado.png)
-
-### 投稿文
-
-🥑 アボカドに砂糖をかけるアナと、醤油を持って固まるさくら。驚いたのは、お互いさま！
-
-🇧🇷 ブラジルには、アボカドに砂糖やライムを加えて甘いクリームにする食べ方があります。さくらの推しはわさび醤油。ひと口交換したら、ふたりの好みはどうなる？
-
-あなたは甘い派？ わさび醤油派？
-
-#世界の友だち #4コマ漫画 #ブラジル料理 #アボカド #異文化交流
-
-### 出典
-
-[Sabor Brasil「Creme de abacate」](https://www.saborbrasil.it/en/creme-de-abacate-sweet-avocado-cream/)
