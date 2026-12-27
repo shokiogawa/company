@@ -318,3 +318,21 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 ### 制作メモ
 
 [Ahram Online のセント・カトリーナ積雪写真報道](https://english.ahram.org.eg/NewsContent/1/64/321719/Index.aspx)（2026年12月27日確認）。過去の積雪例を紹介。雪ピラミッドは4人の創作で、現地の風習ではない。
+
+<a id="extra-red-sea"></a>
+
+## 番外編 エジプト「魚にモテすぎ！？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/extra-red-sea.png)
+
+### 投稿文
+
+🇪🇬 紅海でいちばんモテたのは、アナ…のどこ？🌺
+
+ライラのアドバイスどおり、魚を追いかけずにじっと浮かんでみたら、オレンジ色の魚が次々と。さくらが気づいた視線の先に注目！🐠
+
+#世界の友だち #4コマ漫画 #エジプト #紅海 #シュノーケリング
+
+### 制作メモ
+
+[エジプトのCDWS講習資料](https://www.cdws.travel/downloads/rulesAndRegulations/b6864-Module%202%20Snorkel%20Supervision%20and%20risk%20management%20outline%20V1%2015%20May%202020.pdf#page=6)に基づき、魚を追わず観察するマナーを紹介。花に魚が集まる場面は創作。単発制作。第16話の企画は変更なし。
