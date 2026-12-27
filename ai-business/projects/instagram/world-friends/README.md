@@ -379,3 +379,23 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 ### 出典
 
 [Egyptian Streets（2022年11月7日）](https://egyptianstreets.com/2022/11/07/why-do-egyptians-gasp-while-preparing-molokhiya/) 。第9話の旧2案は保留。
+
+<a id="extra-avocado"></a>
+
+## 番外編 ブラジルと日本「アボカドに砂糖！？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/extra-avocado.png)
+
+### 投稿文
+
+🥑 アボカドに砂糖をかけるアナと、醤油を持って固まるさくら。驚いたのは、お互いさま！
+
+🇧🇷 ブラジルには、アボカドに砂糖やライムを加えて甘いクリームにする食べ方があります。さくらの推しはわさび醤油。ひと口交換したら、ふたりの好みはどうなる？
+
+あなたは甘い派？ わさび醤油派？
+
+#世界の友だち #4コマ漫画 #ブラジル料理 #アボカド #異文化交流
+
+### 出典
+
+[Sabor Brasil「Creme de abacate」](https://www.saborbrasil.it/en/creme-de-abacate-sweet-avocado-cream/)
