@@ -7,10 +7,10 @@
 | ID | 題材 | 英語原稿 | PNG | 状態 | 公開日時（JST） | 投稿URL |
 |---|---|---|---|---|---|---|
 | EN-01 | Who Gets the First Slice? | [本文・タグ](episodes/01.md) | [01.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/01.png) | 投稿待ち | — | — |
-| EN-02 | 花束 | — | — | 翻訳待ち | — | — |
-| EN-03 | パン | — | — | 翻訳待ち | — | — |
-| EN-04 | そば | — | — | 翻訳待ち | — | — |
-| EN-05 | 年越しの波 | — | — | 翻訳待ち | — | — |
+| EN-02 | Two Flowers? Wait! | [本文・タグ](episodes/02.md) | [02.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/02.png) | 投稿待ち | — | — |
+| EN-03 | Bread for a Spoon? | [本文・タグ](episodes/03.md) | [03.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/03.png) | 投稿待ち | — | — |
+| EN-04 | To Slurp or Not to Slurp? | [本文・タグ](episodes/04.md) | [04.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/04.png) | 投稿待ち | — | — |
+| EN-05 | Seven Waves at Midnight? | [本文・タグ](episodes/05.md) | [05.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/05.png) | 投稿待ち | — | — |
 | EN-06 | お年玉 | — | — | 翻訳待ち | — | — |
 | EN-07 | 玄関で握手 | — | — | 翻訳待ち | — | — |
 | EN-08 | プレゼント | — | — | 翻訳待ち | — | — |
