@@ -480,3 +480,23 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 ### 出典
 
 [The Moscow Times, Bottles Be Gone](https://www.themoscowtimes.com/2016/03/21/moscow-lifehack-drinking-the-right-way-in-russia-bottles-be-gone-a52176)。水を注ぐくだりは創作。
+
+<a id="comic17"></a>
+
+## 第17話 ロシア「今、鏡見るの！？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/17.png) ｜ 日本語版 @monotike。第16話の枠は維持。日時未定。
+
+### 投稿文
+
+🇷🇺 タクシーが待ってるのに、今、鏡を見るの！？
+
+ロシアには、忘れ物を取りに家に戻ったら、もう一度出かける前に鏡を見て厄をよけるという言い伝えがあります。
+
+アリーナが何を忘れたか、何コマ目で気づいた？ 👀
+
+#世界の友だち #4コマ漫画 #ロシア文化 #世界の迷信 #忘れ物
+
+### 出典
+
+[バルナウル市の旅行者向け案内 p.15](https://barnaul.org/upload/medialibrary/46d/ryrui7rdtr333vz2beb00yzq1zkmjbq8/buklet_2020_soveti_turistam_v_barnaule.pdf#page=15) ・ [ロバチェフスキー大学の文化教材 p.56](https://www.unn.ru/books/met_files/Ruscult.pdf#page=56)。スマホのくだりは創作。
