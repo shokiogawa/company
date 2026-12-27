@@ -460,3 +460,23 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 <a id="en01"></a>
 
 [英語版の管理台帳](en/README.md) · [英語版第1話](en/episodes/01.md)
+
+<a id="comic16"></a>
+
+## 第16話 ロシア「空き瓶、置いちゃダメ？」（投稿待ち）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/16.png) ｜ 日本語版 @monotike 2026-12-28 08:22 JST Muse確認・リール投稿用。公開前に重複確認。海外版対象外。
+
+### 投稿文
+
+🇷🇺「空じゃなきゃいいのね？」アナ、そういうことじゃないよ😂
+
+ロシアには、飲み終えたお酒の瓶を食卓に置いたままにすると縁起が悪い、という迷信があります。気にするかどうかは人それぞれ。アリーナは片づけてほしかっただけなのに…！
+
+みんなの家にも、食卓で「それやっちゃダメ！」って言われること、ある？
+
+#世界の友だち #4コマ漫画 #ロシア文化 #世界の迷信 #海外雑学
+
+### 出典
+
+[The Moscow Times, Bottles Be Gone](https://www.themoscowtimes.com/2016/03/21/moscow-lifehack-drinking-the-right-way-in-russia-bottles-be-gone-a52176)。水を注ぐくだりは創作。
