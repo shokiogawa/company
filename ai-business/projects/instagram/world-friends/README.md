@@ -6,7 +6,7 @@
 
 候補順（事実確認後に採用）
 
-5 ブラジルの年越しの波、6 日本のお年玉、7 ロシアの玄関と握手、8 エジプトのプレゼント、9 ブラジルのピザ、10 ロシアの口笛、11 エジプトの道路横断、12 日本の電車での居眠り、13 ブラジルの待ち合わせ、14 ロシアの笑顔、15 エジプトの雪、16 日本の入浴、17 バレンタイン、18 告白、19 デート代、20 プロポーズ。
+5 ブラジルの年越しの波、6 日本のお年玉、7 ロシアの玄関と握手、8 エジプトのプレゼント、9 エジプトのおもてなし、10 ロシアの口笛、11 エジプトの道路横断、12 日本の電車での居眠り、13 ブラジルの待ち合わせ、14 ロシアの笑顔、15 エジプトの雪、16 日本の入浴、17 バレンタイン、18 告白、19 デート代、20 プロポーズ。
 
 ## 基本ルール（2026-12-26）
 
@@ -180,7 +180,7 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 [Cultural Atlas「Egyptian Culture — Etiquette」Gift Giving](https://theculturalatlas.org/egyptian-culture/egyptian-culture-etiquette)・[Egypt Country Handbook 贈り主の前での開封について](https://upload.wikimedia.org/wikipedia/commons/e/e8/MCIA-EgyptHandbook.pdf#page=53)（2026-12-27確認）。開封のタイミングには個人差がある。２時間待つ展開は創作。
 
 <a id="comic09"></a>
-## 第9話 ブラジル「ピザにケチャップ！？」（投稿待ちストック）
+## 第9話 ブラジル「ピザにケチャップ！？」（旧案・保留、重複投稿禁止）
 
 [原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/09.png)
 
@@ -336,3 +336,24 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 ### 制作メモ
 
 [エジプトのCDWS講習資料](https://www.cdws.travel/downloads/rulesAndRegulations/b6864-Module%202%20Snorkel%20Supervision%20and%20risk%20management%20outline%20V1%2015%20May%202020.pdf#page=6)に基づき、魚を追わず観察するマナーを紹介。花に魚が集まる場面は創作。単発制作。第16話の企画は変更なし。
+
+<a id="comic09-egypt"></a>
+
+## 第9話 エジプト「もうお腹いっぱい！」（投稿待ちストック・対比版）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/09-egypt.png)
+
+### 投稿文
+
+🇪🇬「もういいってば！」「遠慮しないで！」
+さくらは本当に満腹。でもライラには、遠慮してるように見えるみたい。
+
+エジプトでは、お客さんに何度も料理を勧めて歓迎の気持ちを伝える家庭もあります。助っ人のアリーナとアナ、最後のひと口まで食べたらどうなる？🍽️
+
+みんななら、もう一杯勧められたら何て答える？
+
+#世界の友だち #4コマ漫画 #エジプト料理 #おもてなし #異文化交流
+
+### 制作メモ
+
+[MCIA Egypt Culture Guide](https://info.publicintelligence.net/MCIA-EgyptCultureGuide.pdf#page=40)の飲食物を繰り返し勧める例を参照。山盛りのおかわりは創作。第7話の左右色分けと対立を再検証。旧案との二重投稿不可。
