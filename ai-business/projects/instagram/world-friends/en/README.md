@@ -28,6 +28,7 @@
 | EN-13 | 出発前に座る | — | — | 翻訳待ち | — | — |
 | EN-14 | 笑顔 | — | — | 翻訳待ち | — | — |
 | EN-15 | 雪 | — | — | 翻訳待ち | — | — |
+| EN-16 | Toilet Slippers?! | [本文・タグ](episodes/16.md) | [16.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/16.png) | 投稿待ち | — | — |
 | EN-extra-red-sea | 紅海 | — | — | 翻訳待ち | — | — |
 
 英語のタイトル・本文・タグ・出典は `episodes/NN.md`、英語画像は `ai-business/workspace/output/agent/20261226-designer-world-friends/en/NN.png` に保存。公開後はMuseがこの表とSupermemory shokiに英語版ID、公開日時、URLを記録する。日本版の公開記録は更新しない。
