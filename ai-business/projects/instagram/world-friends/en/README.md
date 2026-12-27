@@ -12,7 +12,7 @@
 
 ## 投稿台帳
 
-英語版は日本版と独立した連番で管理。次はEN-08。原作JP番号は翻訳候補で、英語版の話数は未定。
+英語版は日本版と独立した連番で管理。次はEN-09。原作JP番号は翻訳候補で、英語版の話数は未定。
 
 | ID | 題材 | 英語原稿 | PNG | 状態 | 公開日時（JST） | 投稿URL |
 |---|---|---|---|---|---|---|
@@ -23,6 +23,7 @@
 | EN-05 | Seven Waves at Midnight? | [本文・タグ](episodes/05.md) | [05.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/05.png) | 投稿待ち | — | — |
 | EN-06 | Too Old for Otoshidama? | [本文・タグ](episodes/06.md) | [06.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/06.png) | 投稿待ち | — | — |
 | EN-07 | Toilet Slippers?! | [本文・タグ](episodes/07.md) | [07.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/07.png) | 投稿待ち | — | — |
+| EN-08 | No Handshakes at the Door? (JP-07) | [本文・タグ](episodes/08.md) | [08.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/08.png) | 投稿待ち | — | — |
 | 原作JP-08 | プレゼント | — | — | 翻訳待ち | — | — |
 | 原作JP-09 | モロヘイヤ | — | — | 翻訳待ち | — | — |
 | 原作JP-10 | アボカド | — | — | 翻訳待ち | — | — |
@@ -30,7 +31,6 @@
 | 原作JP-13 | 出発前に座る | — | — | 翻訳待ち | — | — |
 | 原作JP-14 | 笑顔 | — | — | 翻訳待ち | — | — |
 | 原作JP-15 | 雪 | — | — | 翻訳待ち | — | — |
-| 原作JP-07 | 玄関で握手 | — | — | 翻訳待ち | — | — |
 | EN-extra-red-sea | 紅海 | — | — | 翻訳待ち | — | — |
 
 英語のタイトル・本文・タグ・出典は `episodes/NN.md`、英語画像は `ai-business/workspace/output/agent/20261226-designer-world-friends/en/NN.png` に保存。公開後はMuseがこの表とSupermemory shokiに英語版ID、公開日時、URLを記録する。日本版の公開記録は更新しない。
