@@ -6,6 +6,10 @@
 
 海外版は日本文化が主役の回や日本との比較回を多めにしたいというオーナー希望。第1話から開始し、投稿順を調整できる場合は、そば（04）、お年玉（06）、アボカド（10）などを優先候補に。固定比率・毎日必須にはせず、他国の回も全話対象。日本版の運用は変更なし。
 
+### 最新の投稿順
+
+海外版の次の2投稿は日本が主役。① EN-04 そば → ② EN-06 お年玉。従来の話数順よりこの2枠を優先。公開前に重複確認し、通常の別々の枠でMuseが投稿。即時・まとめ投稿なし。日本版は変更なし。
+
 ## 投稿台帳
 
 | ID | 題材 | 英語原稿 | PNG | 状態 | 公開日時（JST） | 投稿URL |
@@ -15,7 +19,7 @@
 | EN-03 | Bread for a Spoon? | [本文・タグ](episodes/03.md) | [03.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/03.png) | 投稿待ち | — | — |
 | EN-04 | To Slurp or Not to Slurp? | [本文・タグ](episodes/04.md) | [04.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/04.png) | 投稿待ち | — | — |
 | EN-05 | Seven Waves at Midnight? | [本文・タグ](episodes/05.md) | [05.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/05.png) | 投稿待ち | — | — |
-| EN-06 | お年玉 | — | — | 翻訳待ち | — | — |
+| EN-06 | Too Old for Otoshidama? | [本文・タグ](episodes/06.md) | [06.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/06.png) | 投稿待ち | — | — |
 | EN-07 | 玄関で握手 | — | — | 翻訳待ち | — | — |
 | EN-08 | プレゼント | — | — | 翻訳待ち | — | — |
 | EN-09 | モロヘイヤ | — | — | 翻訳待ち | — | — |
