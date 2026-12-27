@@ -10,21 +10,27 @@
 
 海外版の次の2投稿は日本が主役。① EN-04 そば → ② EN-06 お年玉。従来の話数順よりこの2枠を優先。公開前に重複確認し、通常の別々の枠でMuseが投稿。即時・まとめ投稿なし。日本版は変更なし。
 
+### 12/27 夜の公開実績照合（21:03 JST）
+
+- [当日の日報](../../../../reports/daily/2026-12-27.md)に EN-01/02 のリール公開報告あり。[国別分析](../../reports/world-friends-country-analysis-2026-12-27.md)に EN-07（602 Views、4 Likes）と EN-08（186 Views）の実測報告あり。URL・公開時刻は未照合。EN-08はJP-07の英訳で、アカウントと採番を混同しない。
+- EN-04・EN-06の優先候補メモは現在の未投稿を証明しない。EN-03/04/05/06/09も原稿準備済みという事実のみ。次回の公開指示前にMuseが @monotike_fo の公開一覧で照合し、英語ID、タイトル、実際の投稿URL、公開日時（JST）を表とSupermemoryへ記録。既公開・確認中は再投稿しない。
+- これまでの分析値は集計時点の報告値。経過時間が揃っていないため、投稿時間帯の最適化やフォロー率を断定しない。公開や投稿順の新規承認はこの記録に含まない。
+
 ## 投稿台帳
 
 英語版は日本版と独立した連番で管理。次はEN-10。原作JP番号は翻訳候補で、英語版の話数は未定。
 
 | ID | 題材 | 英語原稿 | PNG | 状態 | 公開日時（JST） | 投稿URL |
 |---|---|---|---|---|---|---|
-| EN-01 | Who Gets the First Slice? | [本文・タグ](episodes/01.md) | [01.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/01.png) | 投稿待ち | — | — |
-| EN-02 | Two Flowers? Wait! | [本文・タグ](episodes/02.md) | [02.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/02.png) | 投稿待ち | — | — |
-| EN-03 | Bread for a Spoon? | [本文・タグ](episodes/03.md) | [03.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/03.png) | 投稿待ち | — | — |
-| EN-04 | To Slurp or Not to Slurp? | [本文・タグ](episodes/04.md) | [04.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/04.png) | 投稿待ち | — | — |
-| EN-05 | Seven Waves at Midnight? | [本文・タグ](episodes/05.md) | [05.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/05.png) | 投稿待ち | — | — |
-| EN-06 | Too Old for Otoshidama? | [本文・タグ](episodes/06.md) | [06.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/06.png) | 投稿待ち | — | — |
-| EN-07 | Toilet Slippers?! | [本文・タグ](episodes/07.md) | [07.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/07.png) | 投稿待ち | — | — |
-| EN-08 | No Handshakes at the Door? (JP-07) | [本文・タグ](episodes/08.md) | [08.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/08.png) | 投稿待ち | — | — |
-| EN-09 | No Swimsuits?! | [本文・タグ](episodes/09.md) | [09.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/09.png) | 投稿待ち | — | — |
+| EN-01 | Who Gets the First Slice? | [本文・タグ](episodes/01.md) | [01.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/01.png) | 公開報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-02 | Two Flowers? Wait! | [本文・タグ](episodes/02.md) | [02.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/02.png) | 公開報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-03 | Bread for a Spoon? | [本文・タグ](episodes/03.md) | [03.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/03.png) | 原稿準備済み・公開状況未照合 | — | — |
+| EN-04 | To Slurp or Not to Slurp? | [本文・タグ](episodes/04.md) | [04.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/04.png) | 原稿準備済み・公開状況未照合 | — | — |
+| EN-05 | Seven Waves at Midnight? | [本文・タグ](episodes/05.md) | [05.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/05.png) | 原稿準備済み・公開状況未照合 | — | — |
+| EN-06 | Too Old for Otoshidama? | [本文・タグ](episodes/06.md) | [06.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/06.png) | 原稿準備済み・公開状況未照合 | — | — |
+| EN-07 | Toilet Slippers?! | [本文・タグ](episodes/07.md) | [07.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/07.png) | 公開報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-08 | No Handshakes at the Door? (JP-07) | [本文・タグ](episodes/08.md) | [08.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/08.png) | 公開報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-09 | No Swimsuits?! | [本文・タグ](episodes/09.md) | [09.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/09.png) | 原稿準備済み・公開状況未照合 | — | — |
 | 原作JP-08 | プレゼント | — | — | 翻訳待ち | — | — |
 | 原作JP-09 | モロヘイヤ | — | — | 翻訳待ち | — | — |
 | 原作JP-10 | アボカド | — | — | 翻訳待ち | — | — |
