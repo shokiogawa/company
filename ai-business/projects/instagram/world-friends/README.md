@@ -465,7 +465,7 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 
 ## 第16話 ロシア「空き瓶、置いちゃダメ？」（投稿待ち）
 
-[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/16.png) ｜ 日本語版 @monotike 2026-12-28 08:22 JST Muse確認・リール投稿用。公開前に重複確認。海外版対象外。
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/16.png)（確定版。1コマ目でアリーナが空き瓶の底に手を差し込む） ｜ 日本語版 @monotike 2026-12-28 08:22 JST Muse確認・リール投稿用。公開前に重複確認。海外版対象外。
 
 ### 投稿文
 
