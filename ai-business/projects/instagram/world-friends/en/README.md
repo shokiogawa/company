@@ -12,7 +12,7 @@
 
 ## 投稿台帳
 
-英語版は日本版と独立した連番で管理。次はEN-09。原作JP番号は翻訳候補で、英語版の話数は未定。
+英語版は日本版と独立した連番で管理。次はEN-10。原作JP番号は翻訳候補で、英語版の話数は未定。
 
 | ID | 題材 | 英語原稿 | PNG | 状態 | 公開日時（JST） | 投稿URL |
 |---|---|---|---|---|---|---|
@@ -24,6 +24,7 @@
 | EN-06 | Too Old for Otoshidama? | [本文・タグ](episodes/06.md) | [06.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/06.png) | 投稿待ち | — | — |
 | EN-07 | Toilet Slippers?! | [本文・タグ](episodes/07.md) | [07.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/07.png) | 投稿待ち | — | — |
 | EN-08 | No Handshakes at the Door? (JP-07) | [本文・タグ](episodes/08.md) | [08.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/08.png) | 投稿待ち | — | — |
+| EN-09 | No Swimsuits?! | [本文・タグ](episodes/09.md) | [09.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/09.png) | 投稿待ち | — | — |
 | 原作JP-08 | プレゼント | — | — | 翻訳待ち | — | — |
 | 原作JP-09 | モロヘイヤ | — | — | 翻訳待ち | — | — |
 | 原作JP-10 | アボカド | — | — | 翻訳待ち | — | — |
