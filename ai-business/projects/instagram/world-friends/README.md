@@ -562,3 +562,23 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 #世界の友だち #バリ島旅行 #インドネシア #海外旅行 #4コマ漫画
 
 出典 [インドネシア政府観光案内](https://www.indonesia.travel/in/en/destination/bali-nusa-tenggara/bali/bali---romantic-jimbaran-beach)
+
+<a id="comic18"></a>
+
+## 第18話 ブラジル「寿司、揚げるの！？」（投稿前チェック待ち）
+
+2026-12-28 12:30 JST 日本語版 @monotike 昼枠 ｜ [原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/18.png)
+
+### 投稿文
+
+🇧🇷「一口だけ」って言ったの、誰だっけ？🍣
+
+ブラジルで人気の「ホットロール」は、巻き寿司を揚げた一品。サーモンとクリームチーズを巻いて、パン粉をまとわせて揚げる「ホット・フィラデルフィア」が代表例です。
+
+さくらのように全部揚げてみたい？ それとも半分はそのまま残す？
+
+#世界の友だち #4コマ漫画 #ブラジル料理 #ホットロール #海外雑学
+
+### 出典
+
+[ミツカン すしラボ「ブラジルSUSHI探訪」](https://www.mizkan.co.jp/sushilab/kataru/world/c7.html)
