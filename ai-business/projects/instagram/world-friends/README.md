@@ -582,3 +582,27 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 ### 出典
 
 [ミツカン すしラボ「ブラジルSUSHI探訪」](https://www.mizkan.co.jp/sushilab/kataru/world/c7.html)
+
+<a id="comic19"></a>
+
+## 第19話 スペイン「鐘の数だけ！？」
+
+2026-12-28 21:00 JST 日本語版 @monotike 第19話「鐘の数だけ！？」投稿前チェック待ち・公開保留。日報に08:30第12話、08:45ロシア編②（昼の記録内、URL未確認）、12:35第14話の記載あり。3本到達の可能性があり実績照合まで投稿しない。第17話は本日承認なし公開不可。
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/19.png)
+
+### 投稿文
+
+🍇 12粒でよかったのに、さくらの計算だと大皿が必要に…！
+
+スペインには、大みそかの深夜0時に時計の鐘が鳴るたび、ぶどうを1粒ずつ、計12粒食べて新年の幸運を願う風習があります。
+
+日本の除夜の鐘に合わせると、なんと9倍。さくら、その山盛りは4人でゆっくり分けようね😂
+
+みんなの家では年越しに何を食べる？
+
+#世界の友だち #4コマ漫画 #スペイン #年越し #海外文化
+
+### 出典
+
+[スペイン政府観光局](https://www.spain.info/en/discover-spain/new-years-eve-spain/) ／ [日本政府観光局](https://www.japan.travel/it/ita1/bloggiapponenikki/2021/il-capodanno-in-giappone-riti-e-tradizioni/)
