@@ -100,3 +100,7 @@ Check the signs or ask the crew first. Leave the seats facing forward in S Work 
 
 - https://railway.jr-central.co.jp/nozomi/
 - https://www.j-cast.com/2019/08/18365195.html?p=all
+
+## 画像下部の豆知識（必須）
+
+今後の新作・改稿では画像下部（4コマ目の下、次回予告があればその上）に「豆知識」欄を必ず設ける。作品に関連する出典確認済みの知識を読みやすい太字で1〜2行にまとめ、画像内の表記・事実・見切れを制作時とMuseの投稿前チェックで確認する。 海外版は英語で「Fun Fact」とする。 バリ島編①にルピアの豆知識を追加。

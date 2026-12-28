@@ -507,7 +507,7 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 
 #世界の友だち #バリ島旅行 #インドネシア #海外旅行 #4コマ漫画
 
-出典 [インドネシア銀行](https://www.bi.go.id/id/publikasi/peraturan/Pages/PBI_240822.aspx)・[空港施設案内](https://mail.bali-airport.com/en/shop-dine-directory/index/service-directory)
+出典 [インドネシア政府観光案内・紙幣の額面](https://www.indonesia.travel/id/en/general-information/currency)・[インドネシア銀行](https://www.bi.go.id/id/publikasi/peraturan/Pages/PBI_240822.aspx)・[空港施設案内](https://mail.bali-airport.com/en/shop-dine-directory/index/service-directory)
 
 ### バリ島編② このプール、私たちだけ！？
 
@@ -608,3 +608,7 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 ### 出典
 
 [スペイン政府観光局](https://www.spain.info/en/discover-spain/new-years-eve-spain/) ／ [日本政府観光局](https://www.japan.travel/it/ita1/bloggiapponenikki/2021/il-capodanno-in-giappone-riti-e-tradizioni/)
+
+## 画像下部の豆知識（必須）
+
+今後の新作・改稿では画像下部（4コマ目の下、次回予告があればその上）に「豆知識」欄を必ず設ける。作品に関連する出典確認済みの知識を読みやすい太字で1〜2行にまとめ、画像内の表記・事実・見切れを制作時とMuseの投稿前チェックで確認する。 海外版は英語で「Fun Fact」とする。 バリ島編①にルピアの豆知識を追加。
