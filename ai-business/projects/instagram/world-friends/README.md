@@ -539,7 +539,23 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 
 出典 [インドネシア政府観光案内・ウブド市場](https://www.indonesia.travel/de/en/destination/bali-nusa-tenggara/bali/7-top-places-to-go-shopping-in-bali)・[ジョグジャカルタ国立大学・供物の研究](https://eprints.uny.ac.id/66499/6/BAB%20V.pdf#page=50)
 
-### バリ島編④ サングラスを狙う影！
+<a id="bali04"></a>
+
+### バリ島編④ テガラランの絶景ブランコ！
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/04-tegalalang.png) ｜ 投稿前チェック待ち・枠未指定
+
+「私、高いとこ平気！」と真っ先に乗ったアリーナ。写真を撮っておいてよかったね😂
+
+📍2日目の午後はウブド市場から北へ。テガラランには緑の棚田を見渡せるブランコがあります。みんなは目を開けていられそう？
+
+次回はレンボンガン島でシュノーケリング！
+
+#世界の友だち #バリ島旅行 #テガララン #棚田 #4コマ漫画
+
+出典 [インドネシア政府観光案内](https://www.indonesia.travel/gb/en/travel-ideas/adventure/enjoy-the-magnificent-view-in-bali-with-these-10-instagrammable-swings)
+
+### 旧バリ島編④ サングラスを狙う影！（保留）
 
 [原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/04.png)
 
