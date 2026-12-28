@@ -8,16 +8,18 @@
 
 主役の組み合わせと見守る二人の表情は固定せず、各話の状況やオチに合わせて選ぶ。
 
-### 12/28 朝の公開実績照合
+旅行者の勘違いを笑えるオチにし、現地の習慣は旅行に役立つ肯定的な説明にする。12/28にお通し案を見送り、新幹線の回転座席編を選択。金銭・マナー全般の禁止ではない。
 
-- [12/27日報](../../../../reports/daily/2026-12-27.md)に EN-01/02 のリール公開報告あり。[12/27国別分析](../../reports/world-friends-country-analysis-2026-12-27.md)に EN-07（602 Views、4 Likes）と EN-08（186 Views）の実測報告あり。URL・日時は未照合。四本は再投稿の候補にしない。
-- EN-03/04/05/06/09は原稿準備済み・公開状況未照合。EN-10は12/28日報の最新版（タクシー自動ドア、アリーナとさくら／アナとライラが笑う）を保持、Museの投稿前チェック待ち。旧EN-04→06の優先順は最新方針で上書き済み。
-- 原作JPの翻訳待ち行は旧全話翻訳案の候補履歴で、現行の投稿キューではない。新しい日本文化・日常マナー方針を優先する。日本語版JP-12は新しい空き瓶編に変更済みで旧電車編は公開不可。英語版とは別採番。
-- 次回公開前にMuseが @monotike_fo の公開一覧を確認し、実際の公開日時・URLを英語台帳とSupermemoryへ記録する。新規投稿や制作再開はこの修正の対象外。
+### 12/28 夜の公開実績照合
+
+- [12/27日報](../../../../reports/daily/2026-12-27.md)にEN-01/02の公開報告、[国別分析](../../reports/world-friends-country-analysis-2026-12-27.md)にEN-07/08の実績報告あり。12/28朝のMuse共有ではEN-07 1,779 Views、EN-09 1,347 Views・13 Likes。公開URL・日時・各投稿の経過時間は未照合。再投稿不可。
+- EN-11はオーナーからチップ回が伸びているとの報告あり。ただし英語版の該当リールURL、公開日時、数値が未照合のため再投稿保留。EN-03/04/05/06は公開状況未照合、EN-10/12は現行の投稿前チェック待ちを保持。
+- 原作JPの翻訳待ち行は旧全話翻訳案の候補履歴で、現行投稿キューではない。旧JP-12電車編は公開不可。英語版とは別採番。
+- Museが公開一覧でEN-ID・URL・公開日時（JST）・集計日時を照合し、既存台帳へ記録する。可能ならReach・保存・シェア・投稿経由フォローも比較する。新規投稿指示ではない。
 
 ## 投稿台帳
 
-英語版は日本版と独立した連番で管理。次はEN-11。原作JP番号は翻訳候補で、英語版の話数は未定。
+英語版は日本版と独立した連番で管理。次はEN-13。原作JP番号は翻訳候補で、英語版の話数は未定。
 
 | ID | 題材 | 英語原稿 | PNG | 状態 | 公開日時（JST） | 投稿URL |
 |---|---|---|---|---|---|---|
@@ -27,10 +29,12 @@
 | EN-04 | To Slurp or Not to Slurp? | [本文・タグ](episodes/04.md) | [04.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/04.png) | 原稿準備済み・公開状況未照合 | — | — |
 | EN-05 | Seven Waves at Midnight? | [本文・タグ](episodes/05.md) | [05.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/05.png) | 原稿準備済み・公開状況未照合 | — | — |
 | EN-06 | Too Old for Otoshidama? | [本文・タグ](episodes/06.md) | [06.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/06.png) | 原稿準備済み・公開状況未照合 | — | — |
-| EN-07 | Toilet Slippers?! | [本文・タグ](episodes/07.md) | [07.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/07.png) | 公開報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
-| EN-08 | No Handshakes at the Door? (JP-07) | [本文・タグ](episodes/08.md) | [08.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/08.png) | 公開報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
-| EN-09 | No Swimsuits?! | [本文・タグ](episodes/09.md) | [09.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/09.png) | 原稿準備済み・公開状況未照合 | — | — |
+| EN-07 | Toilet Slippers?! | [本文・タグ](episodes/07.md) | [07.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/07.png) | 実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-08 | No Handshakes at the Door? (JP-07) | [本文・タグ](episodes/08.md) | [08.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/08.png) | 実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-09 | No Swimsuits?! | [本文・タグ](episodes/09.md) | [09.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/09.png) | Muse実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
 | EN-10 | Hands Off the Door! | [本文・タグ](episodes/10.md) | [10.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/10.png) | 投稿前チェック待ち | — | — |
+| EN-11 | Keep the Change! | [本文・タグ](episodes/11.md) | [11.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/11.png) | オーナー反応報告あり・対象URL未照合（再投稿保留） | 照合待ち | 照合待ち |
+| EN-12 | Wait… These Seats SPIN?! | [本文・タグ](episodes/12.md) | [12.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/12.png) | 投稿前チェック待ち | — | — |
 | 原作JP-08 | プレゼント | — | — | 翻訳待ち | — | — |
 | 原作JP-09 | モロヘイヤ | — | — | 翻訳待ち | — | — |
 | 原作JP-10 | アボカド | — | — | 翻訳待ち | — | — |
@@ -72,3 +76,36 @@ What surprised you on your first ride in Japan?
 ### Source
 
 [Japan National Tourism Organization — Taxis in Japan](https://www.japan.travel/en/plan/getting-around/taxis/)
+
+## EN-11 Keep the Change!
+
+[PNG](../../../../workspace/output/agent/20261226-designer-world-friends/en/11.png)
+
+The chef ran down the street after Layla. She was already planning their first date. 🍜
+
+In Japan, you generally don’t need to tip at restaurants, even when the service is fantastic. A heartfelt “Gochisōsama deshita” (thank you for the meal) is a lovely way to show your appreciation.
+
+What did you think he was going to say? 👀
+
+#WorldFriends #JapanTravelTips #JapaneseCulture #Ramen #Manga
+
+### Source
+
+[Japan National Tourism Organization — Tipping in Japan](https://www.japan.travel/en/plan/tipping-in-japan/)
+
+## EN-12 Wait… These Seats SPIN?!
+
+[PNG](../../../../workspace/output/agent/20261226-designer-world-friends/en/12.png)
+
+Would you have turned both rows too? 😂
+
+On some Shinkansen trains in Japan, the seats swivel! If your group has all four seats in two consecutive pairs, turn just the front pair to face your friends. 🚄
+
+Check the signs or ask the crew first. Leave the seats facing forward in S Work cars, and make sure everyone’s bags and feet are clear.
+
+#WorldFriends #JapanTravel #Shinkansen #JapanTravelTips #TravelComic
+
+## 出典（投稿文外）
+
+- https://railway.jr-central.co.jp/nozomi/
+- https://www.j-cast.com/2019/08/18365195.html?p=all
