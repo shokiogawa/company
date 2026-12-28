@@ -543,17 +543,21 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 
 ### バリ島編④ テガラランの絶景ブランコ！
 
-[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/04-tegalalang.png) ｜ 投稿前チェック待ち・枠未指定
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/04-tegalalang.png) ｜ [2枚目・料金比較](../../../workspace/output/agent/20261226-designer-world-friends/bali/04-prices.png) ｜ 投稿前チェック待ち・枠未指定
 
 ウブド市場の戦利品を抱えたアナと、絶景ブランコに挑むアリーナ。さくらが撮った一枚、景色は満点です😂
 
 📍2日目の午後はウブド市場から北へ。テガラランには緑の棚田を見渡せるブランコがあります。みんなは目を開けていられそう？
+
+2枚目は周辺5施設の掲載料金の目安です。入場料・衣装代・体験内容は施設ごとに異なります。予約時に総額を確認してね！
 
 次回はレンボンガン島でシュノーケリング！
 
 #世界の友だち #バリ島旅行 #テガララン #棚田 #4コマ漫画
 
 出典 [インドネシア政府観光案内](https://www.indonesia.travel/gb/en/travel-ideas/adventure/enjoy-the-magnificent-view-in-bali-with-these-10-instagrammable-swings)
+
+料金参考（2026年12月29日調査） [Bali Holiday Secrets](https://www.baliholidaysecrets.com/tegalalang-rice-terraces/)・[Aloha Ubud Swing](https://alohaubudswing.com/)・[インドネシア銀行 12月28日](https://www.bi.go.id/id/statistik/informasi-kurs/kurs-acuan-non-usd-idr/Default.aspx)
 
 ### 旧バリ島編④ サングラスを狙う影！（保留）
 
