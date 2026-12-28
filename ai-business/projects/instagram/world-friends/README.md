@@ -501,13 +501,15 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 
 両替しただけで100万！ アナの太っ腹な宣言、何秒もつかな？💸
 
+💡100円＝約11,347ルピア（2026年12月28日時点、インドネシア銀行の参考レート）。実際の両替額は手数料などで変わります。
+
 📍旅メモ　ングラ・ライ国際空港の国際線到着エリアには両替所があります。赤い10万ルピア札10枚で100万ルピア。4人で一泊200万ルピアの部屋を割ると、ひとり50万ルピアです。作中の宿代は計算例です。
 
 次回、4人のヴィラにまさかの特典が！
 
 #世界の友だち #バリ島旅行 #インドネシア #海外旅行 #4コマ漫画
 
-出典 [インドネシア政府観光案内・紙幣の額面](https://www.indonesia.travel/id/en/general-information/currency)・[インドネシア銀行](https://www.bi.go.id/id/publikasi/peraturan/Pages/PBI_240822.aspx)・[空港施設案内](https://mail.bali-airport.com/en/shop-dine-directory/index/service-directory)
+出典 [インドネシア銀行・参考レート](https://www.bi.go.id/id/statistik/informasi-kurs/kurs-acuan-non-usd-idr/Default.aspx)・[インドネシア政府観光案内・紙幣の額面](https://www.indonesia.travel/id/en/general-information/currency)・[インドネシア銀行](https://www.bi.go.id/id/publikasi/peraturan/Pages/PBI_240822.aspx)・[空港施設案内](https://mail.bali-airport.com/en/shop-dine-directory/index/service-directory)
 
 ### バリ島編② このプール、私たちだけ！？
 
