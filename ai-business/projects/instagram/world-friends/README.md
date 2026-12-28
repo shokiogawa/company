@@ -559,6 +559,22 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 
 料金参考（2026年12月29日調査） [Bali Holiday Secrets](https://www.baliholidaysecrets.com/tegalalang-rice-terraces/)・[Aloha Ubud Swing](https://alohaubudswing.com/)・[インドネシア銀行 12月28日](https://www.bi.go.id/id/statistik/informasi-kurs/kurs-acuan-non-usd-idr/Default.aspx)
 
+<a id="bali05"></a>
+
+### バリ島編⑤ 海でも高所恐怖症！？
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/05-lembongan.png) ｜ 投稿前チェック待ち・枠未指定
+
+昨日は地上45m。今日は海面に浮いてるだけだから大丈夫！…のはずだったアリーナ🤿
+
+3日目はサヌール港からレンボンガン島へ。Rocky Fast Cruiseの島東部行きは片道約35〜45分。便や海況によって変わるので、予約時に到着港と所要時間を確認してね。
+
+次回はマングローブの森へ！
+
+#世界の友だち #バリ島旅行 #レンボンガン島 #シュノーケリング #4コマ漫画
+
+出典 [Rocky Fast Cruise](https://rockyfastcruise.com/time-table/)
+
 ### 旧バリ島編④ サングラスを狙う影！（保留）
 
 [原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/04.png)
@@ -573,7 +589,7 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 
 出典 [英国王立協会誌・ウルワツのマカクの研究](https://doi.org/10.1098/rstb.2019.0677)
 
-### バリ島編⑤ もう帰りたくない！
+### 旧バリ島編⑤ もう帰りたくない！（保留）
 
 [原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/05.png)
 
