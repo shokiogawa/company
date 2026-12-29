@@ -1,6 +1,6 @@
 # PARENTING-002 — スマホだけが悪者じゃなかった？
 作成日: 2026-12-29 JST / アカウント: @kosod_zatugaku
-状態: v3画像オーナー承認済み（2026-12-29 JST）。Museでリール化・既存運用ルールに従い投稿準備。公開日時未確認・投稿実績未確認。
+状態: v3画像オーナー承認・Museへの投稿依頼済み（2026-12-29 JST）。公開日時・投稿実績は未確認。既存投稿を確認して重複を避ける。
 
 ## 出典・事実
 Schneebeli, L. et al. (2026). Moments of disconnection. Computers in Human Behavior Reports, 22, 101129. チューリヒ応用科学大学（ZHAW）研究リポジトリ: https://digitalcollection.zhaw.ch/entities/publication/10473b94-52bf-4520-b46f-8541ff002527/full
@@ -42,3 +42,8 @@ Subtitle: 「2026年・親子194組の研究」.
 Middle: two equally wide side-by-side comparison cards, clearly separated with a central dividing line, NEVER show phone in right card. Left card heading: 「スマホで中断」. Illustration adult brown sea otter gazing at a smartphone while baby tries to soothe itself, small child visible with hands together and slightly concerned expression. Text below in left card: 「自分で気持ちを落ち着かせようとする行動が多かった」. Right heading 「スマホ以外で中断」. Illustration adult reading an open PAPER book, child reaching toward parent with concerned face. NO smartphone in right card. Text below: 「不快な表情や、親に触れて安心しようとする行動が多かった」. Above or below both cards clearly note 「2つの条件を比較した結果」. Make text equally weighted; do not visually label either as wins/worse. Under comparison cards, full width concise conclusion block in light cream: 「どちらでもストレス反応が見られた」 and smaller explanation 「反応の仕方は異なるが、どちらが長期的に悪いかは不明。」.
 Next section separate as found result: small label 「もう一つの発見」 and big readable text 「一貫して反応を返す親の子どもは、中断時のストレス反応が少なかった。」 Illustration adult actively making eye contact with baby, small and tasteful.
 Bottom practical takeaway is visually the most important block after title, large teal/green rounded panel with a small sea-otter cuddle illustration. Label 「育児に活かすなら（提案）」. Bold large text 「子どもの声やしぐさに、丁寧に反応を返す。」 followed by 「関わりが途切れたら、また向き合おう。」. Add at the bottom readable caveat and source: 「対象：平均20.37か月。短期の行動を観察した研究で、長期的な影響や実践提案の効果は未検証。」 「出典：Schneebeliら（2026）／チューリヒ応用科学大学（ZHAW）」 「doi:10.1016/j.chbr.2026.101129」. Layout should feel like refined Japanese parenting editorial, NOT a medical warning or a comic. No numbers or charts other than the provided numeric facts. Ensure all Japanese characters and DOI exact, clean contrast, source not cropped. Avoid thick outline or unnecessary badges. Illustrations are explanatory; maintain warm nonjudgmental tone. Make clear that cards are comparative, not an absolute assessment.
+
+## Museへの投稿依頼（2026-12-29 JST オーナー指示）
+- 投稿先は育児専用 @kosod_zatugaku。PARENTING-002 の v3画像のみ使用し、9:16に余白調整してリール化・投稿する。公式の既存承認／投稿ルールを順守し、他アカウントや投稿済み素材との重複を避ける。
+- アカウントの目的は「研究を、実生活で使える育児の知識に変える」。研究結果の紹介ではなく、結果の意味、日常でどう活かせるか、どこまで言えないかを伝える。実践が未検証なら提案と明記、無理に行動を勧めない。固定の10選ではなく研究に合う形式を採用。
+- 画像とキャプションの双方に研究年・機関・出典を記載。投稿後、URL・日時・尺と24h/72h/7dの指標を育児専用 reports/ に記録。取得できない値は未取得とし、前回の仮説と照合する。
