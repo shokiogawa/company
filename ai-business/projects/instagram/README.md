@@ -5,7 +5,14 @@
 - [投稿データ](posts/README.md)
 - [タスク](tasks/README.md)
 - [作業領域](workspace/README.md)
-- [レポート](reports/README.md)
+- [アカウント別レポート索引](reports/README.md)
 - [ナレッジ・運用手順](knowledge/README.md)
 
 companyは公開リポジトリ。投稿用フォルダに置く素材・文章は既に公開してよいものに限定する。未公開の個人情報や認証情報を置かない。Threadsの接続・投稿は後日。
+
+## アカウント別運用（2026-12-29）
+- 日本版: [世界の友だち](world-friends/README.md) / [日報・分析](world-friends/reports/README.md)
+- 国際版: [World Friends](world-friends/en/README.md) / [日報・分析](world-friends/en/reports/README.md)
+- 夏風景: [日報・分析](mukasino_fukei/reports/README.md)
+- 育児・妊娠雑学: [制作プロンプト](parenting/prompts/surprising-facts-reels.md) / [日報・分析](parenting/reports/README.md)
+日報・分析・仮説・制作資料は対象アカウント別に保存する。共有の承認フロー、投稿キューの変更なし。

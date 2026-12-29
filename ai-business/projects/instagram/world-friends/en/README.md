@@ -1,5 +1,7 @@
 # World Friends | English edition
 
+国際版 @monotike_fo の日報・計測・分析・仮説は [reports/](reports/README.md) を正本とし、日本版のレポートと混ぜない。
+
 英語版専用。日本版の投稿状況とは別に管理する。海外アカウントは作成済みで、オーナーからMuseへ連絡済み。
 
 ## 投稿方針（2026-12-28）
@@ -113,6 +115,6 @@ Check the signs or ask the crew first. Leave the seats facing forward in S Work 
 
 1. company の main でこの台帳と直近の英語版PNGを確認する。日本版とは別に次の EN-NN を採番し、同じ番号の画像と原稿が未登録か確認する。
 2. 完成した英語4コマのタイトル、吹き出し、オチ、下部の Fun Fact と出典を確認する。画像はPNGのまま [英語版画像フォルダ](../../../../workspace/output/agent/20261226-designer-world-friends/en/) に NN.png として保存する。フォルダ名の 20261226 は固定。例は [13.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/13.png)。
-3. [episodes](episodes/) に NN.md を作り、英語タイトル、投稿本文、タグ、投稿文に含めない出典を記載する。この台帳に原稿とPNGの相対リンクを追加し、状態を「投稿前チェック待ち」、公開日時とURLを「—」にする。次の番号を進め、ai-business/reports/daily/YYYY-MM-DD.md に日本時間の日付で作業を追記する。
+3. [episodes](episodes/) に NN.md を作り、英語タイトル、投稿本文、タグ、投稿文に含めない出典を記載する。この台帳に原稿とPNGの相対リンクを追加し、状態を「投稿前チェック待ち」、公開日時とURLを「—」にする。次の番号を進め、ai-business/projects/instagram/world-friends/en/reports/YYYY-MM-DD.md に日本時間の日付で作業を追記する。全社日報 ai-business/reports/daily/YYYY-MM-DD.md には概要と個別日報のリンクのみ記載する。
 4. GitHub連携ではPNGのバイト列をBase64で create_blob に渡し、返却SHAを git hash-object の結果と照合する。main の最新コミットを基に create_tree で画像のblobと原稿・台帳・日報をまとめ、create_commit と update_ref で main に反映する。競合時は最新版に差分を載せ直し、強制更新しない。main から画像と原稿を再取得し、SHAと台帳リンクを確認してオーナーに共有する。
 5. 登録だけでは公開しない。Muse は海外版の明示的な投稿指示と重複の有無を確認し、規約・文化と事実・差別表現・誤字脱字・オチを点検する。公開後はこの台帳と Supermemory の shoki に EN番号、公開日時（JST）、URLを記録する。日本版のキューは変更しない。

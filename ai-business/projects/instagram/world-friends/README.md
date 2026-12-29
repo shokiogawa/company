@@ -1,5 +1,7 @@
 # 世界の友だち｜Museへの引き継ぎ
 
+日本版 @monotike の日報・計測・分析・仮説の正本は [reports/](reports/README.md)。国際版は [en/reports/](en/reports/README.md) に分離する。全社日報は概要・リンクのみ。
+
 [Museへの依頼｜世界一周シリーズとフォロー獲得の分析](muse-world-tour.md)（2026年12月27日、回答待ち）
 
 対立を描く回は[第9話の画像生成プロンプト](prompts/natural-contrast.md)を参照。全4段で同じ空間に寒色と暖色の光を重ねる。

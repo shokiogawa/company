@@ -20,7 +20,7 @@ Museさん、旅行好きが次の話も読みたくなる連載に向けて、�
 
 ## 回答先
 
-分析表・優先して試す改善1点・企画案をcompanyの ai-business/projects/instagram/reports/ に置き、当日の日報とSupermemory shokiにリンクを共有してください。今回の依頼は分析と提案まで。投稿、固定、プロフィール変更、429の再試行、制作自動化の再開は含みません。
+分析表・優先して試す改善1点・企画案をcompanyの ai-business/projects/instagram/world-friends/reports/ に置き、日本版の日報とSupermemory shokiにリンクを共有してください。国際版の個別実績は world-friends/en/reports/ へ分離します。今回の依頼は分析と提案まで。投稿、固定、プロフィール変更、429の再試行、制作自動化の再開は含みません。
 
 <a id="international"></a>
 
