@@ -1,6 +1,6 @@
 # PARENTING-002 — スマホだけが悪者じゃなかった？
 作成日: 2026-12-29 JST / アカウント: @kosod_zatugaku
-状態: v3画像オーナー承認・Museへの投稿依頼済み（2026-12-29 JST）。公開日時・投稿実績は未確認。既存投稿を確認して重複を避ける。
+公開済み（2026-12-29 JST）。[照合記録・投稿一覧](../../facts-index.md)参照。再投稿しない。
 
 ## 出典・事実
 Schneebeli, L. et al. (2026). Moments of disconnection. Computers in Human Behavior Reports, 22, 101129. チューリヒ応用科学大学（ZHAW）研究リポジトリ: https://digitalcollection.zhaw.ch/entities/publication/10473b94-52bf-4520-b46f-8541ff002527/full
