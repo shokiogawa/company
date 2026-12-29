@@ -672,3 +672,25 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 ### 出典
 
 [オランダ王国大使館 日本語資料 p.20](https://www.netherlandsandyou.nl/documents/d/japan-en/maak-kennis-met-nl_2026?download=true#page=20)
+
+<a id="comic21"></a>
+
+## 第21話 フィンランド「ぬれたまま収納！？」
+
+日本語版 @monotike 第21話「ぬれたまま収納！？」2026-12-29 12:30 JST 昼枠・投稿前チェック待ち ｜ [原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/21.png)
+
+### 投稿文
+
+🇫🇮 洗いたてのお皿を、拭かずに戸棚へ。水はどこに行くの？💧
+
+フィンランドのキッチンで見かける水切り戸棚は、底が網状。食器を立てると、水滴がそのまま下のシンクに落ちます。
+
+皿拭き係のさくら、これで休めると思ったら…🧽
+
+みんなの家では、洗った食器をどこで乾かしてる？
+
+#世界の友だち #4コマ漫画 #フィンランド #北欧の暮らし #海外雑学
+
+### 出典
+
+[Finland Toolbox・フィンランドの生活の工夫](https://toolbox.finland.fi/wp-content/uploads/sites/2/TF-inventive-vL1_5.pdf#page=2) ／ [水切り戸棚の構造](https://en.wikipedia.org/wiki/Dish_drying_cabinet)
