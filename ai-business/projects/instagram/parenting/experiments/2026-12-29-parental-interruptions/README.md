@@ -1,6 +1,6 @@
 # PARENTING-002 — スマホだけが悪者じゃなかった？
 作成日: 2026-12-29 JST / アカウント: @kosod_zatugaku
-状態: v3比較形式で再制作・承認待ち（投稿指示ではない）
+状態: v3画像オーナー承認済み（2026-12-29 JST）。Museでリール化・既存運用ルールに従い投稿準備。公開日時未確認・投稿実績未確認。
 
 ## 出典・事実
 Schneebeli, L. et al. (2026). Moments of disconnection. Computers in Human Behavior Reports, 22, 101129. チューリヒ応用科学大学（ZHAW）研究リポジトリ: https://digitalcollection.zhaw.ch/entities/publication/10473b94-52bf-4520-b46f-8541ff002527/full
@@ -33,7 +33,7 @@ https://doi.org/10.1016/j.chbr.2026.101129
 Edit the immediately preceding generated Japanese infographic, strictly preserve warm Japanese parent-child sea otter illustrated style, mint/cream/terracotta palette, texture, title, full content hierarchy, readable typography. Make these targeted corrections: ① heading remains 「スマホ以外でも」 but replace the illustration of the adult holding smartphone with an adult sea otter absorbed in reading a PAPER book, looking away from the child, child visibly seeking attention. Absolutely no smartphone or other electronic device in the first row. ② keep adult smartphone illustration, replace text with 「スマホ以外での中断に比べ、自分で気持ちを落ち着かせようとする行動が多かった」. ③ keep non-digital activity illustration (cooking), text 「スマホでの中断に比べ、不快な表情や親に触れて安心しようとする行動が多かった」. ④ text 「再び関わり始めても、中断の影響が見られた」. ⑤ text 「一貫して反応を返す親の子どもは、ストレス反応が少なかった」. Bottom practical advice panel heading exactly 「今日からできる工夫（提案）」, replace entire advice with 「子どもの声やしぐさに、丁寧に反応を返す。関わりが途切れたら、また向き合おう。」 Do NOT mention notifications or banning phones. Keep the age and study caveat plus source at bottom unchanged exactly 「対象：平均20.37か月。短期の行動を調べた研究で、長期的な影響は未検証。」 「出典：Schneebeliら（2026）／チューリヒ応用科学大学（ZHAW）」 「doi:10.1016/j.chbr.2026.101129」. Keep title 「スマホだけが悪者じゃなかった？」 and 「親子194組を調べた2026年の研究」. Make text clean and well aligned, never crop; preserve warm, approachable positive tone, no new claims. Portrait infographic, ideally 9:16 with generous inset for reel UI and no cut-off. Keep central content cohesive. All Japanese text as written, no typographic errors.
 
 ## 現行v3の画像確認
-最新版は `parental-interruptions-v3.png`。共通制作プロンプトv1.3に基づく左右対比。比較対象、長期的な優劣不明、応答性との関連、実践提案・限界・出典を画像内で確認した。1024×1536（2:3）のためリール化時にクロップせず9:16の背景余白で調整し、UIとの重なりを確認する。承認前は投稿不可。旧版は保存するが使用しない。
+最新版は `parental-interruptions-v3.png`。共通制作プロンプトv1.3に基づく左右対比。比較対象、長期的な優劣不明、応答性との関連、実践提案・限界・出典を画像内で確認した。1024×1536（2:3）のためリール化時にクロップせず9:16の背景余白で調整し、UIとの重なりを確認する。v3画像はオーナー承認済み。旧版は保存するが使用しない。
 
 ## v3生成プロンプト（原文）
 Create a NEW Japanese vertical single-image Instagram Reels educational research infographic for @kosod_zatugaku. Design for a direct side-by-side comparison of study conditions, NOT numbered rows or a list of 10 facts. Use precisely the same originally designed warm, cute brown adult sea otter and small cream baby sea otter from earlier parenting posters, soft pencil/grain texture, cream/off-white background, mint teal and muted terracotta accents, fine or no outlines, warm dark brown type. Maximum clarity, strong Japanese typography, comfortable readable text, generous safe margins for Instagram UI, no clutter. Ideal 9:16 portrait. Build the following editorial hierarchy and use EXACT Japanese wording, with NO unintended text or added claims.
