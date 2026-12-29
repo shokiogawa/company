@@ -708,3 +708,17 @@ Duke’s WaikikiのマンゴーBBQベーコンバーガーの例。ポテト付�
 #世界の友だち #ハワイ旅行 #ワイキキ #海外旅行 #4コマ漫画
 
 [店舗メニュー](https://www.dukeswaikiki.com/wp-content/uploads/2026/02/26_TS_DW_Vinyl-Lunch_JAN20_11x16.pdf#page=2) ｜ [日本銀行 2026年12月28日17時の仲値換算 1ドル162.68円](https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261228.pdf)
+
+<a id="bali07"></a>
+
+## バリ島編⑦ 4人で40万ルピア！？（最終話）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/07.png) ｜ 投稿前チェック待ち・枠未指定
+
+「最後の夜は私のおごり！」バリ島で4人の晩ごはん。伝票に並んだ405,000の数字、円に直すといくらだと思う？🌴
+
+サヌールのSEJAの例。ナシゴレン75,000、鶏のグリル95,000、ナシチャンプル110,000、焼きエビ125,000ルピア。料理だけで約3,570円、1人平均約900円（税・サービス料・飲み物別）。次回はハワイへ✈️
+
+#世界の友だち #バリ島旅行 #サヌール #海外グルメ #4コマ漫画
+
+[SEJA](https://sejasanur.com/wp-content/uploads/2025/04/Dinner-Menu_3_compressed.pdf) ｜ [インドネシア銀行 2026年12月28日 100円＝11,346.90ルピア](https://www.bi.go.id/id/statistik/informasi-kurs/kurs-acuan-non-usd-idr/Default.aspx)
