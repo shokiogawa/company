@@ -699,17 +699,20 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 
 <a id="hawaii01"></a>
 
-## ハワイ編① 1万円で足りる！？
+## ハワイ編① ハワイで1万円！バーガー4人分、足りる？
 
-[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/hawaii/01.png) ｜ 保留・再開指示まで投稿対象外
+国内版 @monotike ｜ 2026-12-30 08:22 JST 朝枠・公開承認済み。Muse担当。保留解除。重複確認後に通常の12秒リールで1回のみ公開しURLを記録。旧01.pngは使用しない。
+[承認版PNG](../../../workspace/output/agent/20261226-designer-world-friends/hawaii/01-final.png)
 
-「今度こそ私のおごり！」予算は1万円。ワイキキでバーガーを4つ頼んだら、電卓を見た瞬間におごるものが変わりました🍟
+バリ島で「次も私のおごり！」と宣言したアナ。ワイキキで予算1万円、バーガー4人分は足りる？🍔
 
-Duke’s WaikikiのマンゴーBBQベーコンバーガーの例。ポテト付きで1人24.50ドル、4人で98ドル（約15,900円、税・チップ・飲み物別）。
+📍旅メモ｜Duke’s WaikikiのマンゴーBBQベーコンバーガーはポテト付きで1人24.50ドル。4人で98ドル、1ドル160円で試算すると15,680円。税・チップ・飲み物は別です。旅行前の予算メモに保存してね🌺
+
+みんななら4等分する？ それとも割り勘にする？ 次の旅もフォローして見てね！
 
 #世界の友だち #ハワイ旅行 #ワイキキ #海外旅行 #4コマ漫画
 
-[店舗メニュー](https://www.dukeswaikiki.com/wp-content/uploads/2026/02/26_TS_DW_Vinyl-Lunch_JAN20_11x16.pdf#page=2) ｜ [日本銀行 2026年12月28日17時の仲値換算 1ドル162.68円](https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261228.pdf)
+[店舗メニュー](https://www.dukeswaikiki.com/wp-content/uploads/2026/02/26_TS_DW_Vinyl-Lunch_JAN20_11x16.pdf#page=2)
 
 <a id="bali07"></a>
 
