@@ -1,4 +1,4 @@
-# 育児・妊娠雑学リール 制作プロンプト v1
+# 育児・妊娠雑学リール 制作プロンプト v1.1
 更新: 2026-12-29 JST / オーナー採用済みのデザイン方針
 
 ## 目的
@@ -22,7 +22,7 @@ Instagram Reels vertical 9:16 Japanese educational infographic, text-first, surp
 - Ten numbered rows in one column, each bold short headline plus compact explanation, subtle dividers, occasional small relevant pictograms. Avoid manga panels, speech balloons, oversized title or images.
 - Mobile-first legibility. Keep essential text clear of Instagram overlays, with enough safe margins, especially bottom and right. No logos, watermark, fake handles, irrelevant decoration, extra English text or sensationalized medical claims.
 - One still image, high contrast, warm editorial visual identity, information-rich but comfortably readable. Aim for a reader to want to read every item, not artificial delay or tiny text.
-After generation, inspect all Japanese text, numbers, units, wording, source credits and icon meanings against approved manuscript. Fix missing characters, cropping, inconsistencies, or misleading wording before posting.
+After generation, inspect all Japanese text, numbers, units, wording, source credits and icon meanings against approved manuscript. Each scene must directly match its corresponding statement (e.g. a non-smartphone distraction must not depict a smartphone). 比較研究では比較相手を明記する。実践提案は研究の本質に沿う原則を優先し、研究で検証していない具体的手段を結論として押し付けない。 Fix missing characters, cropping, inconsistencies, or misleading wording before posting.
 
 ## 採用した初回テーマ: お腹の中の赤ちゃん 意外な雑学10選
 1. 妊娠20週ごろ以降、羊水の主成分は胎児の尿。
