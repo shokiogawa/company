@@ -12,7 +12,7 @@
 
 ## 投稿台帳
 
-英語版は日本版と独立した連番で管理。次はEN-16。原作JP番号は翻訳候補で、英語版の話数は未定。
+英語版は日本版と独立した連番で管理。次はEN-17。原作JP番号は翻訳候補で、英語版の話数は未定。
 
 | ID | 題材 | 英語原稿 | PNG | 状態 | 公開日時（JST） | 投稿URL |
 |---|---|---|---|---|---|---|
@@ -31,6 +31,7 @@
 | EN-13 | 108 Times?! | [本文・タグ](episodes/13.md) | [13.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/13.png) | 投稿前チェック待ち | — | — |
 | EN-14 | Where Are All the Trash Cans?! | [本文・タグ](episodes/14.md) | [14.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/14.png) | 投稿前チェック待ち | — | — |
 | EN-15 | Why So Quiet on the Train? | [本文・タグ](episodes/15.md) | [15.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/15.png) | 投稿済み | 2026-12-29 22:27 JST | https://www.instagram.com/reel/DhiLw4oPWeo/ |
+| EN-16 | Why Two Flush Buttons? | [本文・タグ](episodes/16.md) | [16.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/16.png) | 投稿前チェック待ち | — | — |
 | 原作JP-08 | プレゼント | — | — | 翻訳待ち | — | — |
 | 原作JP-09 | モロヘイヤ | — | — | 翻訳待ち | — | — |
 | 原作JP-10 | アボカド | — | — | 翻訳待ち | — | — |
