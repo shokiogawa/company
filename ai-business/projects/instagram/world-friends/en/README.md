@@ -1,44 +1,46 @@
 # World Friends | English edition
 
+国際版 @monotike_fo の日報・計測・分析・仮説は [reports/](reports/README.md) を正本とし、日本版のレポートと混ぜない。
+
 英語版専用。日本版の投稿状況とは別に管理する。海外アカウントは作成済みで、オーナーからMuseへ連絡済み。
 
 ## 投稿方針（2026-12-28）
 
-海外版 @monotike_fo は日本文化・日常マナーを紹介する。旅行者が迷う場面を1コマ目で見せ、対比とオチで伝える。旧全話翻訳案より優先。Museが公開前に重複と投稿指示を確認。日本版に変更なし。
+海外版 @monotike_fo は日本文化・日常マナーを紹介する。旅行者が迷う場面を1コマ目で見せ、対比とオチで伝える。旧全話翻訳案より優先。Museが公開前に重複と投稿指示を確認。
 
 主役の組み合わせと見守る二人の表情は固定せず、各話の状況やオチに合わせて選ぶ。
 
-旅行者の勘違いを笑えるオチにし、現地の習慣は旅行に役立つ肯定的な説明にする。12/28にお通し案を見送り、新幹線の回転座席編を選択。金銭・マナー全般の禁止ではない。
+### 2026-12-29 最新運用・公開実績照合
 
-### 12/28 夜の公開実績照合
-
-- [12/27日報](../../../../reports/daily/2026-12-27.md)にEN-01/02の公開報告、[国別分析](../../reports/world-friends-country-analysis-2026-12-27.md)にEN-07/08の実績報告あり。12/28朝のMuse共有ではEN-07 1,779 Views、EN-09 1,347 Views・13 Likes。公開URL・日時・各投稿の経過時間は未照合。再投稿不可。
-- EN-11はオーナーからチップ回が伸びているとの報告あり。ただし英語版の該当リールURL、公開日時、数値が未照合のため再投稿保留。EN-03/04/05/06は公開状況未照合、EN-10/12は現行の投稿前チェック待ちを保持。
-- 原作JPの翻訳待ち行は旧全話翻訳案の候補履歴で、現行投稿キューではない。旧JP-12電車編は公開不可。英語版とは別採番。
-- Museが公開一覧でEN-ID・URL・公開日時（JST）・集計日時を照合し、既存台帳へ記録する。可能ならReach・保存・シェア・投稿経由フォローも比較する。新規投稿指示ではない。
+- 定期制作は国際版 @monotike_fo のみ。日本語版 @monotike の通常制作・投稿を停止。手動修正は再開を意味しない。ハワイ編は再開指示まで保留。
+- 12/30からChatGPTは毎日06:00・10:00・18:00 JSTに各1本の制作を開始する設定を確認。投稿時刻ではない。既存シリーズをEN-15以降の未使用番号から続け、Fun Fact、二択質問、次回予告を入れる。Muse用に原寸PNG、英語原稿・出典、対象枠、台帳・日報を登録し、shokiへ連携。Muse側のスケジュールの実稼働・日本版の残存枠は未確認。過ぎた枠の補填や重複制作なし。
+- [12/29国際版照合記録](reports/2026-12-29.md)：EN-01は公開報告、EN-02〜11はMuse実績報告あり。すべて投稿URL・日時を照合するまで再投稿しない。EN-12はオーナーがスキップ、EN-13は公開報告のみ、EN-14は15:51頃のReel URLを日報・Muse記録で確認。未照合を未投稿とみなさない。
+- 原作JPの翻訳候補は旧方針の履歴であり、現在の公開キューではない。旅行者の勘違いをオチにし、現地の文化を肯定的かつ役立つ説明にする。別アカウント（夏風景や育児）の運用は変更しない。
 
 ## 投稿台帳
 
-英語版は日本版と独立した連番で管理。次はEN-13。原作JP番号は翻訳候補で、英語版の話数は未定。
+英語版は日本版と独立した連番で管理。次はEN-15。原作JP番号は翻訳候補で、英語版の話数は未定。
 
 | ID | 題材 | 英語原稿 | PNG | 状態 | 公開日時（JST） | 投稿URL |
 |---|---|---|---|---|---|---|
 | EN-01 | Who Gets the First Slice? | [本文・タグ](episodes/01.md) | [01.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/01.png) | 公開報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
-| EN-02 | Two Flowers? Wait! | [本文・タグ](episodes/02.md) | [02.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/02.png) | 公開報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
-| EN-03 | Bread for a Spoon? | [本文・タグ](episodes/03.md) | [03.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/03.png) | 原稿準備済み・公開状況未照合 | — | — |
-| EN-04 | To Slurp or Not to Slurp? | [本文・タグ](episodes/04.md) | [04.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/04.png) | 原稿準備済み・公開状況未照合 | — | — |
-| EN-05 | Seven Waves at Midnight? | [本文・タグ](episodes/05.md) | [05.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/05.png) | 原稿準備済み・公開状況未照合 | — | — |
-| EN-06 | Too Old for Otoshidama? | [本文・タグ](episodes/06.md) | [06.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/06.png) | 原稿準備済み・公開状況未照合 | — | — |
-| EN-07 | Toilet Slippers?! | [本文・タグ](episodes/07.md) | [07.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/07.png) | 実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
-| EN-08 | No Handshakes at the Door? (JP-07) | [本文・タグ](episodes/08.md) | [08.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/08.png) | 実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-02 | Two Flowers? Wait! | [本文・タグ](episodes/02.md) | [02.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/02.png) | 実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-03 | Bread for a Spoon? | [本文・タグ](episodes/03.md) | [03.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/03.png) | Muse実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-04 | To Slurp or Not to Slurp? | [本文・タグ](episodes/04.md) | [04.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/04.png) | Muse実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-05 | Seven Waves at Midnight? | [本文・タグ](episodes/05.md) | [05.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/05.png) | Muse実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-06 | Too Old for Otoshidama? | [本文・タグ](episodes/06.md) | [06.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/06.png) | Muse実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-07 | Toilet Slippers?! | [本文・タグ](episodes/07.md) | [07.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/07.png) | Muse実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-08 | No Handshakes at the Door? (JP-07) | [本文・タグ](episodes/08.md) | [08.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/08.png) | Muse実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
 | EN-09 | No Swimsuits?! | [本文・タグ](episodes/09.md) | [09.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/09.png) | Muse実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
-| EN-10 | Hands Off the Door! | [本文・タグ](episodes/10.md) | [10.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/10.png) | 投稿前チェック待ち | — | — |
-| EN-11 | Keep the Change! | [本文・タグ](episodes/11.md) | [11.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/11.png) | オーナー反応報告あり・対象URL未照合（再投稿保留） | 照合待ち | 照合待ち |
-| EN-12 | Wait… These Seats SPIN?! | [本文・タグ](episodes/12.md) | [12.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/12.png) | 投稿前チェック待ち | — | — |
+| EN-10 | Hands Off the Door! | [本文・タグ](episodes/10.md) | [10.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/10.png) | Muse実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-11 | Keep the Change! | [本文・タグ](episodes/11.md) | [11.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/11.png) | Muse実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-12 | Wait… These Seats SPIN?! | [本文・タグ](episodes/12.md) | [12.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/12.png) | オーナー指示でスキップ（再開指示なし） | — | — |
+| EN-13 | 108 Times?! | [本文・タグ](episodes/13.md) | [13.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/13.png) | Muse公開報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-14 | Where Are All the Trash Cans?! | [本文・タグ](episodes/14.md) | [14.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/14.png) | Muse公開報告・URL記録あり（再投稿不可） | 2026-12-29 15:51頃 | [Reel](https://www.instagram.com/reel/DhhebLlzohP/) |
 | 原作JP-08 | プレゼント | — | — | 翻訳待ち | — | — |
 | 原作JP-09 | モロヘイヤ | — | — | 翻訳待ち | — | — |
 | 原作JP-10 | アボカド | — | — | 翻訳待ち | — | — |
-| 旧原作JP-12 | 電車（日本版は公開不可、旧候補履歴） | — | — | 保留 | — | — |
+| 旧原作JP-12 | 電車（旧候補履歴） | — | — | 保留 | — | — |
 | 原作JP-13 | 出発前に座る | — | — | 翻訳待ち | — | — |
 | 原作JP-14 | 笑顔 | — | — | 翻訳待ち | — | — |
 | 原作JP-15 | 雪 | — | — | 翻訳待ち | — | — |
@@ -109,3 +111,17 @@ Check the signs or ask the crew first. Leave the seats facing forward in S Work 
 
 - https://railway.jr-central.co.jp/nozomi/
 - https://www.j-cast.com/2019/08/18365195.html?p=all
+
+## 画像下部の豆知識（必須）
+
+今後の新作・改稿では画像下部（4コマ目の下、次回予告があればその上）に「豆知識」欄を必ず設ける。作品に関連する出典確認済みの知識を読みやすい太字で1〜2行にまとめ、画像内の表記・事実・見切れを制作時とMuseの投稿前チェックで確認する。 海外版は英語で「Fun Fact」とする。 バリ島編①にルピアの豆知識を追加。
+
+## 海外版の登録手順（ChatGPT → Muse）
+
+国際版は毎回、制作完了後にChatGPTが画像・原稿・台帳・日報をこのリポジトリに登録し、Museが投稿前チェックと投稿を担当する。
+
+1. company の main でこの台帳と直近の英語版PNGを確認する。日本版とは別に次の EN-NN を採番し、同じ番号の画像と原稿が未登録か確認する。
+2. 完成した英語4コマのタイトル、吹き出し、オチ、下部の Fun Fact と出典を確認する。画像はPNGのまま [英語版画像フォルダ](../../../../workspace/output/agent/20261226-designer-world-friends/en/) に NN.png として保存する。フォルダ名の 20261226 は固定。例は [13.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/13.png)。
+3. [episodes](episodes/) に NN.md を作り、英語タイトル、投稿本文、タグ、投稿文に含めない出典を記載する。この台帳に原稿とPNGの相対リンクを追加し、状態を「投稿前チェック待ち」、公開日時とURLを「—」にする。次の番号を進め、ai-business/projects/instagram/world-friends/en/reports/YYYY-MM-DD.md に日本時間の日付で作業を追記する。全社日報 ai-business/reports/daily/YYYY-MM-DD.md には概要と個別日報のリンクのみ記載する。
+4. GitHub連携ではPNGのバイト列をBase64で create_blob に渡し、返却SHAを git hash-object の結果と照合する。main の最新コミットを基に create_tree で画像のblobと原稿・台帳・日報をまとめ、create_commit と update_ref で main に反映する。競合時は最新版に差分を載せ直し、強制更新しない。main から画像と原稿を再取得し、SHAと台帳リンクを確認してオーナーに共有する。
+5. 登録だけでは公開しない。Muse は海外版の明示的な投稿指示と重複の有無を確認し、規約・文化と事実・差別表現・誤字脱字・オチを点検する。公開後はこの台帳と Supermemory の shoki に EN番号、公開日時（JST）、URLを記録する。日本版のキューは変更しない。

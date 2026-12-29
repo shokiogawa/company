@@ -1,5 +1,7 @@
 # 世界の友だち｜Museへの引き継ぎ
 
+日本版 @monotike の日報・計測・分析・仮説の正本は [reports/](reports/README.md)。国際版は [en/reports/](en/reports/README.md) に分離する。全社日報は概要・リンクのみ。
+
 [Museへの依頼｜世界一周シリーズとフォロー獲得の分析](muse-world-tour.md)（2026年12月27日、回答待ち）
 
 対立を描く回は[第9話の画像生成プロンプト](prompts/natural-contrast.md)を参照。全4段で同じ空間に寒色と暖色の光を重ねる。
@@ -489,15 +491,19 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 
 <a id="bali"></a>
 
-## バリ島編｜日本語版・全5話
+## バリ島編｜日本語版（構成更新中）
 
-@monotike 投稿前チェック待ち。通常話数と別管理。①から順に公開日時は未指定。各話の公開後にURL・日時を追記。キャプションは各画像の下からタグまで。価格・人物・旅程は創作。実在施設との提携なし。
+@monotike 投稿前チェック待ち。通常話数と別管理。①から順に公開日時は未指定。③の次はテガララン。旧④・⑤は再編まで公開保留。各話の公開後にURL・日時を追記。キャプションは各画像の下からタグまで。価格・人物・旅程は創作。実在施設との提携なし。
 
 ### バリ島編① いきなり大富豪！？
 
 [原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/01.png)
 
+4人でインドネシアのバリ島に到着！✈️
+
 両替しただけで100万！ アナの太っ腹な宣言、何秒もつかな？💸
+
+💡宿代200万ルピア＝約17,600円、4人で割ると1人約4,400円（2026年12月28日時点、インドネシア銀行の参考レート）。実際の両替額は手数料などで変わります。
 
 📍旅メモ　ングラ・ライ国際空港の国際線到着エリアには両替所があります。赤い10万ルピア札10枚で100万ルピア。4人で一泊200万ルピアの部屋を割ると、ひとり50万ルピアです。作中の宿代は計算例です。
 
@@ -505,15 +511,15 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 
 #世界の友だち #バリ島旅行 #インドネシア #海外旅行 #4コマ漫画
 
-出典 [インドネシア銀行](https://www.bi.go.id/id/publikasi/peraturan/Pages/PBI_240822.aspx)・[空港施設案内](https://mail.bali-airport.com/en/shop-dine-directory/index/service-directory)
+出典 [インドネシア銀行・参考レート](https://www.bi.go.id/id/statistik/informasi-kurs/kurs-acuan-non-usd-idr/Default.aspx)・[インドネシア政府観光案内・紙幣の額面](https://www.indonesia.travel/id/en/general-information/currency)・[インドネシア銀行](https://www.bi.go.id/id/publikasi/peraturan/Pages/PBI_240822.aspx)・[空港施設案内](https://mail.bali-airport.com/en/shop-dine-directory/index/service-directory)
 
 ### バリ島編② このプール、私たちだけ！？
 
 [原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/02.png)
 
-「あと5分」がいちばん信用できない場所、見つけました。🏝️
+バリ島初日、観光の予定はぎっしり。気づけばプールに夕日が映っていました。🌅
 
-📍旅メモ　ジンバランには専用プール付きのヴィラも。予約時は客室の説明で「Private Pool」の表記、4人で泊まれる定員、税・サービス料込みの総額をチェック。
+📍旅メモ　ヴィラとは別荘のような宿泊施設。ジンバランには専用プール付きのヴィラも。予約時は客室の説明で「Private Pool」の表記、4人で泊まれる定員、税・サービス料込みの総額をチェック。
 
 宿で一日のんびりする派？ 明日は街歩きへ！
 
@@ -525,17 +531,53 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 
 [原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/03.png)
 
-さくらが街角で見つけた、小さな花の器。🌼
+2日目はウブド市場へ。アナが足元に見つけたのは、小さな花の器。ところで、その両手いっぱいのバッグはいつの間に？🌼
 
 📍旅メモ　チャナン・サリは、バリのヒンドゥー教のお供え物です。街歩きで見かけたら、動かさずそっとよけて。足元と進行方向の両方に気をつけよう。
 
-次はウルワツ寺院。アナの頭の上にご注目。
+次はテガラランの絶景ブランコへ！
 
 #世界の友だち #バリ島旅行 #インドネシア #海外旅行 #4コマ漫画
 
-出典 [ジョグジャカルタ国立大学・供物の研究](https://eprints.uny.ac.id/66499/6/BAB%20V.pdf#page=50)
+出典 [インドネシア政府観光案内・ウブド市場](https://www.indonesia.travel/de/en/destination/bali-nusa-tenggara/bali/7-top-places-to-go-shopping-in-bali)・[ジョグジャカルタ国立大学・供物の研究](https://eprints.uny.ac.id/66499/6/BAB%20V.pdf#page=50)
 
-### バリ島編④ サングラスを狙う影！
+<a id="bali04"></a>
+
+### バリ島編④ 地上45mのブランコ！？
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/04-tegalalang.png) ｜ [2枚目・料金比較](../../../workspace/output/agent/20261226-designer-world-friends/bali/04-prices.png) ｜ 投稿前チェック待ち・枠未指定
+
+ウブド市場の戦利品を抱えたアナと、絶景ブランコに挑むアリーナ。さくらが撮った一枚、景色は満点です😂
+
+📍2日目の午後はウブド市場から北へ。テガラランのTerrace River Pool Swingには、インドネシア政府観光案内によると最大で地上45mの高さを体験できるブランコも！みんなは目を開けていられそう？
+
+2枚目は周辺の別の5施設の料金目安です。45mの施設は料金未確認のため表に含めていません。入場料・衣装代・体験内容は施設ごとに異なります。予約時に総額を確認してね！
+
+次回はレンボンガン島でシュノーケリング！
+
+#世界の友だち #バリ島旅行 #テガララン #棚田 #4コマ漫画
+
+出典 [インドネシア政府観光案内](https://www.indonesia.travel/gb/en/travel-ideas/adventure/enjoy-the-magnificent-view-in-bali-with-these-10-instagrammable-swings)
+
+料金参考（2026年12月29日調査） [Bali Holiday Secrets](https://www.baliholidaysecrets.com/tegalalang-rice-terraces/)・[Aloha Ubud Swing](https://alohaubudswing.com/)・[インドネシア銀行 12月28日](https://www.bi.go.id/id/statistik/informasi-kurs/kurs-acuan-non-usd-idr/Default.aspx)
+
+<a id="bali05"></a>
+
+### バリ島編⑤ たった40分でこの海！？
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/05-lembongan.png) ｜ 投稿前チェック待ち・枠未指定
+
+白い砂浜から、エメラルドグリーン、そして深い青へ。「ずっとここにいたい」とつぶやいたアナが、浜辺で調べ始めたものは…？🤿
+
+3日目はサヌール港からレンボンガン島へ。Rocky Fast Cruiseの島東部行きは片道約35〜45分。便や海況によって変わるので、予約時に到着港と所要時間を確認してね。
+
+次回はマングローブの森へ！
+
+#世界の友だち #バリ島旅行 #レンボンガン島 #シュノーケリング #4コマ漫画
+
+出典 [Rocky Fast Cruise](https://rockyfastcruise.com/time-table/)
+
+### 旧バリ島編④ サングラスを狙う影！（保留）
 
 [原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/04.png)
 
@@ -549,7 +591,7 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 
 出典 [英国王立協会誌・ウルワツのマカクの研究](https://doi.org/10.1098/rstb.2019.0677)
 
-### バリ島編⑤ もう帰りたくない！
+### 旧バリ島編⑤ もう帰りたくない！（保留）
 
 [原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/05.png)
 
@@ -606,3 +648,79 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 ### 出典
 
 [スペイン政府観光局](https://www.spain.info/en/discover-spain/new-years-eve-spain/) ／ [日本政府観光局](https://www.japan.travel/it/ita1/bloggiapponenikki/2021/il-capodanno-in-giappone-riti-e-tradizioni/)
+
+## 画像下部の豆知識（必須）
+
+今後の新作・改稿では画像下部（4コマ目の下、次回予告があればその上）に「豆知識」欄を必ず設ける。作品に関連する出典確認済みの知識を読みやすい太字で1〜2行にまとめ、画像内の表記・事実・見切れを制作時とMuseの投稿前チェックで確認する。 海外版は英語で「Fun Fact」とする。 バリ島編①にルピアの豆知識を追加。
+
+日本語版で外貨の金額が登場する回は、画像下部の豆知識に、オチや買い物に直結する作中の金額を「現地通貨の金額＝約○円（YYYY年M月D日時点）」と表示する。100円あたりの換算だけで済ませない。制作時に中央銀行等の最新公表レートで計算し、基準日・通貨単位・桁を確認する。投稿文には必要に応じて1人分も補足し、READMEに出典URLを記録する。金額がない回も文化の豆知識は必須。
+
+<a id="comic20"></a>
+
+## 第20話 オランダ「朝からチョコ！？」
+
+日本語版 @monotike 2026-12-29 08:22 JST 朝枠 第20話「朝からチョコ！？」投稿前チェック待ち ｜ [原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/20.png)
+
+### 投稿文
+
+🍞 ジャム派のさくらが、ひと口でチョコ派に。「もうちょっと」の量、合ってる？🍫
+
+オランダには、マーガリンを塗ったパンにハーゲルスラグ（Hagelslag）と呼ばれる粒チョコをのせる食べ方があります。マーガリンが粒をパンにくっつけてくれます。
+
+あなたならパンの上に何をのせる？
+
+#世界の友だち #4コマ漫画 #オランダ #世界の朝ごはん #ハーゲルスラグ
+
+### 出典
+
+[オランダ王国大使館 日本語資料 p.20](https://www.netherlandsandyou.nl/documents/d/japan-en/maak-kennis-met-nl_2026?download=true#page=20)
+
+<a id="comic21"></a>
+
+## 第21話 フィンランド「ぬれたまま収納！？」
+
+日本語版 @monotike 第21話「ぬれたまま収納！？」2026-12-29 12:30 JST 昼枠・投稿前チェック待ち ｜ [原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/21.png)
+
+### 投稿文
+
+🇫🇮 洗いたてのお皿を、拭かずに戸棚へ。水はどこに行くの？💧
+
+フィンランドのキッチンで見かける水切り戸棚は、底が網状。食器を立てると、水滴がそのまま下のシンクに落ちます。
+
+皿拭き係のさくら、これで休めると思ったら…🧽
+
+みんなの家では、洗った食器をどこで乾かしてる？
+
+#世界の友だち #4コマ漫画 #フィンランド #北欧の暮らし #海外雑学
+
+### 出典
+
+[Finland Toolbox・フィンランドの生活の工夫](https://toolbox.finland.fi/wp-content/uploads/sites/2/TF-inventive-vL1_5.pdf#page=2) ／ [水切り戸棚の構造](https://en.wikipedia.org/wiki/Dish_drying_cabinet)
+
+<a id="hawaii01"></a>
+
+## ハワイ編① 1万円で足りる！？
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/hawaii/01.png) ｜ 保留・再開指示まで投稿対象外
+
+「今度こそ私のおごり！」予算は1万円。ワイキキでバーガーを4つ頼んだら、電卓を見た瞬間におごるものが変わりました🍟
+
+Duke’s WaikikiのマンゴーBBQベーコンバーガーの例。ポテト付きで1人24.50ドル、4人で98ドル（約15,900円、税・チップ・飲み物別）。
+
+#世界の友だち #ハワイ旅行 #ワイキキ #海外旅行 #4コマ漫画
+
+[店舗メニュー](https://www.dukeswaikiki.com/wp-content/uploads/2026/02/26_TS_DW_Vinyl-Lunch_JAN20_11x16.pdf#page=2) ｜ [日本銀行 2026年12月28日17時の仲値換算 1ドル162.68円](https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261228.pdf)
+
+<a id="bali07"></a>
+
+## バリ島編⑦ 4人で40万ルピア！？（最終話）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/07.png) ｜ 投稿前チェック待ち・枠未指定（Museは「旅費も？」で終わる修正版を使用。旧版は使用しない）
+
+「最後の夜は私のおごり！」バリ島で4人の晩ごはん。伝票に並んだ405,000の数字、円に直すといくらだと思う？🌴
+
+サヌールのSEJAの例。ナシゴレン75,000、鶏のグリル95,000、ナシチャンプル110,000、焼きエビ125,000ルピア。料理だけで約3,570円、1人平均約900円（税・サービス料・飲み物別）。
+
+#世界の友だち #バリ島旅行 #サヌール #海外グルメ #4コマ漫画
+
+[SEJA](https://sejasanur.com/wp-content/uploads/2025/04/Dinner-Menu_3_compressed.pdf) ｜ [インドネシア銀行 2026年12月28日 100円＝11,346.90ルピア](https://www.bi.go.id/id/statistik/informasi-kurs/kurs-acuan-non-usd-idr/Default.aspx)
