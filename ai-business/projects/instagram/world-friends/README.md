@@ -694,3 +694,17 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 ### 出典
 
 [Finland Toolbox・フィンランドの生活の工夫](https://toolbox.finland.fi/wp-content/uploads/sites/2/TF-inventive-vL1_5.pdf#page=2) ／ [水切り戸棚の構造](https://en.wikipedia.org/wiki/Dish_drying_cabinet)
+
+<a id="hawaii01"></a>
+
+## ハワイ編① 1万円で足りる！？
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/hawaii/01.png) ｜ 試作・公開枠未指定
+
+「今度こそ私のおごり！」予算は1万円。ワイキキでバーガーを4つ頼んだら、電卓を見た瞬間におごるものが変わりました🍟
+
+Duke’s WaikikiのマンゴーBBQベーコンバーガーの例。ポテト付きで1人24.50ドル、4人で98ドル（約15,900円、税・チップ・飲み物別）。
+
+#世界の友だち #ハワイ旅行 #ワイキキ #海外旅行 #4コマ漫画
+
+[店舗メニュー](https://www.dukeswaikiki.com/wp-content/uploads/2026/02/26_TS_DW_Vinyl-Lunch_JAN20_11x16.pdf#page=2) ｜ [日本銀行 2026年12月28日17時の仲値換算 1ドル162.68円](https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261228.pdf)
