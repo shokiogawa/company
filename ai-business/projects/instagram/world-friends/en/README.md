@@ -10,32 +10,38 @@
 
 主役の組み合わせと見守る二人の表情は固定せず、各話の状況やオチに合わせて選ぶ。
 
+### 2026-12-30 制作と公開の照合
+
+- 定期制作は国際版のみ、06:00・10:00・18:00 JST各1本。初回06時枠は完了しEN-16を登録、次はEN-17。投稿時刻ではない。Museによる投稿は別工程。日本版の定期制作は停止のまま、個別承認は別扱い（12/30朝のハワイ編①は個別承認・Muse担当）。
+- EN-01〜11・13は公開/実績報告あり、公開日時・URLを照合するまで再投稿しない。EN-12はスキップ、EN-14/15はMuseの公開記録あり。EN-16は修正版をshokiで共有済み、Muse受領・公開は未確認。既存の運用・設定・画像は変更しない。
+- [12/29照合](reports/2026-12-29.md)／[12/30照合](reports/2026-12-30.md)。旧原作JP候補は現在の公開キューではない。未照合を未投稿とみなさない。
+
 ## 投稿台帳
 
 英語版は日本版と独立した連番で管理。次はEN-17。原作JP番号は翻訳候補で、英語版の話数は未定。
 
 | ID | 題材 | 英語原稿 | PNG | 状態 | 公開日時（JST） | 投稿URL |
 |---|---|---|---|---|---|---|
-| EN-01 | Who Gets the First Slice? | [本文・タグ](episodes/01.md) | [01.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/01.png) | 投稿待ち | — | — |
-| EN-02 | Two Flowers? Wait! | [本文・タグ](episodes/02.md) | [02.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/02.png) | 投稿待ち | — | — |
-| EN-03 | Bread for a Spoon? | [本文・タグ](episodes/03.md) | [03.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/03.png) | 投稿待ち | — | — |
-| EN-04 | To Slurp or Not to Slurp? | [本文・タグ](episodes/04.md) | [04.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/04.png) | 投稿待ち | — | — |
-| EN-05 | Seven Waves at Midnight? | [本文・タグ](episodes/05.md) | [05.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/05.png) | 投稿待ち | — | — |
-| EN-06 | Too Old for Otoshidama? | [本文・タグ](episodes/06.md) | [06.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/06.png) | 投稿待ち | — | — |
-| EN-07 | Toilet Slippers?! | [本文・タグ](episodes/07.md) | [07.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/07.png) | 投稿待ち | — | — |
-| EN-08 | No Handshakes at the Door? (JP-07) | [本文・タグ](episodes/08.md) | [08.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/08.png) | 投稿待ち | — | — |
-| EN-09 | No Swimsuits?! | [本文・タグ](episodes/09.md) | [09.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/09.png) | 投稿待ち | — | — |
-| EN-10 | Hands Off the Door! | [本文・タグ](episodes/10.md) | [10.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/10.png) | 投稿前チェック待ち | — | — |
-| EN-11 | Keep the Change! | [本文・タグ](episodes/11.md) | [11.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/11.png) | 投稿前チェック待ち | — | — |
-| EN-12 | Wait… These Seats SPIN?! | [本文・タグ](episodes/12.md) | [12.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/12.png) | 投稿前チェック待ち | — | — |
-| EN-13 | 108 Times?! | [本文・タグ](episodes/13.md) | [13.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/13.png) | 投稿前チェック待ち | — | — |
-| EN-14 | Where Are All the Trash Cans?! | [本文・タグ](episodes/14.md) | [14.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/14.png) | 投稿前チェック待ち | — | — |
+| EN-01 | Who Gets the First Slice? | [本文・タグ](episodes/01.md) | [01.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/01.png) | 公開報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-02 | Two Flowers? Wait! | [本文・タグ](episodes/02.md) | [02.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/02.png) | 実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-03 | Bread for a Spoon? | [本文・タグ](episodes/03.md) | [03.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/03.png) | Muse実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-04 | To Slurp or Not to Slurp? | [本文・タグ](episodes/04.md) | [04.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/04.png) | Muse実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-05 | Seven Waves at Midnight? | [本文・タグ](episodes/05.md) | [05.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/05.png) | Muse実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-06 | Too Old for Otoshidama? | [本文・タグ](episodes/06.md) | [06.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/06.png) | Muse実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-07 | Toilet Slippers?! | [本文・タグ](episodes/07.md) | [07.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/07.png) | Muse実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-08 | No Handshakes at the Door? (JP-07) | [本文・タグ](episodes/08.md) | [08.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/08.png) | Muse実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-09 | No Swimsuits?! | [本文・タグ](episodes/09.md) | [09.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/09.png) | Muse実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-10 | Hands Off the Door! | [本文・タグ](episodes/10.md) | [10.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/10.png) | Muse実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-11 | Keep the Change! | [本文・タグ](episodes/11.md) | [11.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/11.png) | Muse実績報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-12 | Wait… These Seats SPIN?! | [本文・タグ](episodes/12.md) | [12.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/12.png) | オーナー指示でスキップ（再開指示なし） | — | — |
+| EN-13 | 108 Times?! | [本文・タグ](episodes/13.md) | [13.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/13.png) | Muse公開報告あり・URL/日時未照合（再投稿不可） | 照合待ち | 照合待ち |
+| EN-14 | Where Are All the Trash Cans?! | [本文・タグ](episodes/14.md) | [14.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/14.png) | Muse公開報告・URL記録あり（再投稿不可） | 2026-12-29 15:51頃 | [Reel](https://www.instagram.com/reel/DhhebLlzohP/) |
 | EN-15 | Why So Quiet on the Train? | [本文・タグ](episodes/15.md) | [15.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/15.png) | 投稿済み | 2026-12-29 22:27 JST | https://www.instagram.com/reel/DhiLw4oPWeo/ |
 | EN-16 | Why Two Flush Buttons? | [本文・タグ](episodes/16.md) | [16.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/16.png) | 投稿前チェック待ち | — | — |
 | 原作JP-08 | プレゼント | — | — | 翻訳待ち | — | — |
 | 原作JP-09 | モロヘイヤ | — | — | 翻訳待ち | — | — |
 | 原作JP-10 | アボカド | — | — | 翻訳待ち | — | — |
-| 原作JP-12 | 電車 | — | — | 翻訳待ち | — | — |
+| 旧原作JP-12 | 電車（旧候補履歴） | — | — | 保留 | — | — |
 | 原作JP-13 | 出発前に座る | — | — | 翻訳待ち | — | — |
 | 原作JP-14 | 笑顔 | — | — | 翻訳待ち | — | — |
 | 原作JP-15 | 雪 | — | — | 翻訳待ち | — | — |
