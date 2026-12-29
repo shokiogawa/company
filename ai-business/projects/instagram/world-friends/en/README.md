@@ -10,7 +10,7 @@
 
 ## 投稿台帳
 
-英語版は日本版と独立した連番で管理。次はEN-14。原作JP番号は翻訳候補で、英語版の話数は未定。
+英語版は日本版と独立した連番で管理。次はEN-15。原作JP番号は翻訳候補で、英語版の話数は未定。
 
 | ID | 題材 | 英語原稿 | PNG | 状態 | 公開日時（JST） | 投稿URL |
 |---|---|---|---|---|---|---|
@@ -27,6 +27,7 @@
 | EN-11 | Keep the Change! | [本文・タグ](episodes/11.md) | [11.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/11.png) | 投稿前チェック待ち | — | — |
 | EN-12 | Wait… These Seats SPIN?! | [本文・タグ](episodes/12.md) | [12.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/12.png) | 投稿前チェック待ち | — | — |
 | EN-13 | 108 Times?! | [本文・タグ](episodes/13.md) | [13.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/13.png) | 投稿前チェック待ち | — | — |
+| EN-14 | Where Are All the Trash Cans?! | [本文・タグ](episodes/14.md) | [14.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/14.png) | 投稿前チェック待ち | — | — |
 | 原作JP-08 | プレゼント | — | — | 翻訳待ち | — | — |
 | 原作JP-09 | モロヘイヤ | — | — | 翻訳待ち | — | — |
 | 原作JP-10 | アボカド | — | — | 翻訳待ち | — | — |
@@ -107,6 +108,8 @@ Check the signs or ask the crew first. Leave the seats facing forward in S Work 
 今後の新作・改稿では画像下部（4コマ目の下、次回予告があればその上）に「豆知識」欄を必ず設ける。作品に関連する出典確認済みの知識を読みやすい太字で1〜2行にまとめ、画像内の表記・事実・見切れを制作時とMuseの投稿前チェックで確認する。 海外版は英語で「Fun Fact」とする。 バリ島編①にルピアの豆知識を追加。
 
 ## 海外版の登録手順（ChatGPT → Muse）
+
+国際版は毎回、制作完了後にChatGPTが画像・原稿・台帳・日報をこのリポジトリに登録し、Museが投稿前チェックと投稿を担当する。
 
 1. company の main でこの台帳と直近の英語版PNGを確認する。日本版とは別に次の EN-NN を採番し、同じ番号の画像と原稿が未登録か確認する。
 2. 完成した英語4コマのタイトル、吹き出し、オチ、下部の Fun Fact と出典を確認する。画像はPNGのまま [英語版画像フォルダ](../../../../workspace/output/agent/20261226-designer-world-friends/en/) に NN.png として保存する。フォルダ名の 20261226 は固定。例は [13.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/13.png)。
