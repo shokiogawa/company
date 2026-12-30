@@ -42,3 +42,4 @@
 
 ### 着手記録
 - 12/30 23:34 JST J1 1本目：[JP-SWISS-001 スイス編](../world-friends/posts/JP-SWISS-001/post.json)を制作、画像確認用。公開承認待ち。3本すべて制作済みではない。
+- 12/30 23:55 JST J1 2本目：[JP-SWISS-002 チーズフォンデュ](../world-friends/posts/JP-SWISS-002/post.json)を制作。合計金額フックとp.P.表記の旅知識をオチにした。公開未承認。

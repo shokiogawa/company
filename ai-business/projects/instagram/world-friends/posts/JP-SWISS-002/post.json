@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "post_id": "JP-SWISS-002",
+  "account": "@monotike",
+  "language": "ja",
+  "country": "スイス",
+  "title": "鍋1つで約2万4千円！？ 何を食べたの？",
+  "status": "draft_pending_owner_approval",
+  "approved_at_jst": null,
+  "asset": {
+    "path": "ai-business/workspace/output/agent/20261226-designer-world-friends/switzerland/04-cheese-fondue-ana-draft.png",
+    "git_blob_sha": "5bc3a309941e84396f1d56b88d445b17dfd940cf"
+  },
+  "prompt": {
+    "file": "ai-business/projects/instagram/world-friends/posts/JP-SWISS-002/prompt.md",
+    "template_path": "ai-business/projects/instagram/world-friends/prompts/domestic-price-hook.md",
+    "template_git_blob_sha": "06ae0b95baaf5e3495055ca07bb5a68e50078872",
+    "reference_asset_path": "ai-business/workspace/output/agent/20261226-designer-world-friends/switzerland/03-bigmac-sakura-punchline-draft.png",
+    "reference_git_blob_sha": "3ff170399c8414911fa5988bd491a89249440caa",
+    "variant": "J1 2本目、アナ左固定・冒頭青ざめと4人総額→フォンデュとp.P.表記→1人あたりの料金→旅の実践的豆知識。単体完結。"
+  },
+  "caption": "🇨🇭 スイスで鍋1つを4人で囲んだら約2万4千円！？ チーズフォンデュのメニューにある「p.P.」は pro Person（1人あたり）という意味です🧀\n\n📍旅メモ｜チューリヒの老舗Le Dézaley公式メニューでは伝統チーズフォンデュが1人31.90CHF（税込、ハウスブレッド付き）。4人分127.60CHF。東京・神楽坂フロマティック公式メニューのスイス風フォンデュは1人税込2,750円、4人11,000円（野菜・パン・じゃがいも付き、サービス料なし）。料理の量、付け合わせ、店舗条件は異なります。2026-12-29 ECB EUR/JPY 173.57、EUR/CHF 0.9242より1CHF約187.81円。スイス1人約5,991円、4人約23,964円。画像では一人を約5,990円に丸めて×4＝約23,960円と表記。飲み物・追加料理・決済手数料別、国平均ではありません。\n\nメニューの「p.P.」を見つけたら人数分を確認してね。保存して旅先で思い出そう。\n\n#世界の友だち #スイス旅行 #チーズフォンデュ #チューリヒ #海外旅行\n\n出典：[Le Dézaley 公式メニュー](https://le-dezaley.ch/english/menu-en)・[フロマティック 公式メニュー](https://www.fromatique.jp/menu/)・[ECB 2026-12-29](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261229.pdf)。12/30価格確認。登場人物・会話・店内描写は創作、提携なし。",
+  "publication": {
+    "platform": "instagram",
+    "account": "@monotike",
+    "planned_format": "reel",
+    "planned_duration_seconds": 12,
+    "published_url": null,
+    "published_at_jst": null,
+    "actual_duration_seconds": null,
+    "video_asset": null
+  },
+  "metrics_file": "ai-business/projects/instagram/world-friends/reports/post-metrics.csv"
+}
