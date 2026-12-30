@@ -783,3 +783,23 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 #世界の友だち #ハワイ旅行 #ハワイ土産 #コナコーヒー #4コマ漫画
 
 出典：[ABC Storesコナコーヒー](https://abcstores.com/kona-nightingale-100-kona-coffee-ground/)・[ABC Storesチョコ](https://abcstores.com/hawaiian-host-island-macs-choco)・[ハワイ州税務局](https://tax.hawaii.gov/get/faq/)・[日銀12/29](https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261229.pdf)。人物・台詞・店舗描写は創作、提携なし。
+
+<a id="venice-price-hook"></a>
+
+## ヴェネツィア｜30分で約15,600円！？（確認用・投稿対象外）
+国内版 @monotike。2026-12-30 18:35–18:39 JST オーナーの感情×金額・左右固定仮説に基づく試作。アリーナを全4コマ左に固定。1コマ目で青ざめた顔＋大きな金額、対象は2コマ目で明かす。画像をオーナーへ確認用に共有。公開未承認、Museは投稿しない。
+
+[確認用PNG](../../../workspace/output/agent/20261226-designer-world-friends/venice/01-left-fixed-draft.png) ｜ [制作プロンプト](prompts/domestic-price-hook.md)
+
+### キャプション案
+🇮🇹 ヴェネツィアで30分、約15,600円！？ 4人で見た料金にアリーナがびっくり。
+
+📍旅メモ｜日中の観光用ゴンドラは30分で1隻90ユーロ（約15,600円、最大5人。4人なら1人約3,900円）。大運河を渡る一般客向けの渡し舟（トラゲット）は1人2ユーロ（約350円）。観光周遊とは異なる横断のみのサービスです。料金・運行区間・時間を現地で確認してください。
+
+2026年12月29日の日銀17時EUR/JPY中間値173.49円で概算。料金は12/30確認。登場人物と会話は創作。提携なし。
+
+あなたなら30分の観光派？ それとも渡し舟派？
+
+#世界の友だち #イタリア旅行 #ヴェネツィア #海外旅行 #4コマ漫画
+
+出典：[ヴェネツィア市 観光ゴンドラ](https://www.comune.venezia.it/it/content/servizio-gondola)・[ヴェネツィア市 渡し舟](https://www.comune.venezia.it/it/content/traghetti-parada)・[日本銀行 12月29日](https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261229.pdf)。
