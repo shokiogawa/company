@@ -803,3 +803,12 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 #世界の友だち #イタリア旅行 #ヴェネツィア #海外旅行 #4コマ漫画
 
 出典：[ヴェネツィア市 観光ゴンドラ](https://www.comune.venezia.it/it/content/servizio-gondola)・[ヴェネツィア市 渡し舟](https://www.comune.venezia.it/it/content/traghetti-parada)・[日本銀行 12月29日](https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261229.pdf)。
+
+<a id="venice-layout-b"></a>
+
+## ヴェネツィア｜1万円！ ゴンドラ4人分、足りる？（構図B・確認用）
+19:32 JST オーナー提示のハワイ編①構図に合わせた修正版。左アナ固定、中央の対象・換算額、右の3人、同一舞台・自然な上半身、1予算→2対象→3青ざめた顔＋15,600円→4渡し舟とツッコミ。旧構図Aは履歴として保存し両方とも公開未承認。投稿せず確認待ち。
+
+[確認用PNG](../../../workspace/output/agent/20261226-designer-world-friends/venice/02-hawaii-layout-draft.png) ｜ [構図B付き制作プロンプト](prompts/domestic-price-hook.md)
+
+キャプション・出典は[構図Aの案](#venice-price-hook)と同じ（冒頭を「ヴェネツィアで予算1万円！ ゴンドラ4人分、足りる？」に更新）。人物・会話は創作、料金条件・日銀基準日・別サービスの区分は同一。公開承認を得るまでMuseへの投稿依頼は行わない。
