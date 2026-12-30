@@ -1,8 +1,8 @@
 # PARENTING-007 生後1〜4か月の赤ちゃん 意外な雑学10選
 
-状態：画像制作済み・確認用。2026-12-30 14時台 JST、オーナーの指示によりMuseへ素材連携。公開・予約済みではない。最終素材承認と既存公開条件の確認を経て公開すること。Part2ではなく新規の単体完結型。
+状態：v2修正版画像制作済み・確認用。旧版draftは使用禁止。2026-12-30 14時台 JST、オーナーの指示によりMuseへ素材連携。公開・予約済みではない。最終素材承認と既存公開条件の確認を経て公開すること。Part2ではなく新規の単体完結型。
 
-画像：[infant-facts-10-draft.png](infant-facts-10-draft.png)（ImageGen、10項目・出典番号・読みやすさを目視確認。元画像2:3、リール化時には切り取らず9:16安全領域に収める）。
+最新版画像：[infant-facts-10-v2.png](infant-facts-10-v2.png)（ImageGen、10項目・出典番号・読みやすさを目視確認。元画像2:3、リール化時には切り取らず9:16安全領域に収める）。
 
 ## キャプション案
 生後1〜4か月、赤ちゃんはどんな世界を見ているのでしょう？ 🦦
@@ -10,7 +10,7 @@
 どの発見が一番意外でしたか？ 家族と見返せるように保存してね。
 
 ### 出典（画像掲載順・2026-12-30確認）
-1. 3〜4か月児が犬と猫の輪郭を区別した実験：https://pubmed.ncbi.nlm.nih.gov/11292312/
+1. Quinn, Eimas, Tarr (2001), J Exp Child Psychol. 3〜4か月児は犬と猫のシルエットを分類し、頭部の輪郭情報だけでも区別した（胴体のみでは区別の証拠なし）。DOI 10.1006/jecp.2000.2609：https://pubmed.ncbi.nlm.nih.gov/11292312/
 2. 3か月児が足の動きと結果を結びつけた実験（家庭でひもを使わない）：https://pubmed.ncbi.nlm.nih.gov/7375924/
 3. 3〜4か月児46人の実験で言葉群はカテゴリー化の証拠、音列群では見られなかった：https://pubmed.ncbi.nlm.nih.gov/20438453/
 4. 3か月児が点の位置関係を区別した実験：https://pubmed.ncbi.nlm.nih.gov/8131654/
@@ -52,4 +52,12 @@ Use case: scientific-educational; create new Japanese Instagram educational info
 2か月ごろ、人の動きに目を向ける。⑩
 Footer readable: "出典（PMID）：①11292312 ②7375924 ③20438453 ④8131654 ⑤7748507 ⑥32693495 ⑧26388790\n⑦⑨米国小児科学会（AAP） ⑩米国CDC\n※研究は参加した乳児の観察結果。発達時期には個人差があります。\n詳しい出典はキャプションへ　@kosod_zatugaku"
 Render all text verbatim and visually legible, high contrast. All text inside generous safe margins. Avoid any cords/tethers, portray only free kicking legs in row 02, no experimental devices attached to baby; keep other tiny illustrations clearly corresponding. Do not use scary medical imagery, no fake extra claims, no unwanted logos. Exactly ten rows, no repeated numbers, consistent typography. No cropped footer. Preserve reference's distinctive palette and parent otter hugging child mascot header.
+```
+
+## 14:24 JST オーナー修正指示
+①が疑問形で結果が伝わりにくいため、画像v2では「犬と猫の輪郭を見分けた」／「3〜4か月児の実験。頭の形だけでも区別。①」に修正、他項目・レイアウト維持。旧版 infant-facts-10-draft.png は使用禁止。共通プロンプトv1.13に結論明記ルール追加。新画像の投稿前チェック・オーナー最終承認を経ること。
+
+### 修正プロンプト（ImageGen）
+```
+精密な文字修正。添付の完成済み日本語インフォグラフィックをそのまま使用し、01の2行だけを変更。他の全て（タイトル、01の番号、犬猫イラスト、位置、配色、紙の質感、02〜10の文字・イラスト・番号、出典と脚注、アカウント、余白、縦横比）は完全に維持。01の太字見出しを「犬と猫の輪郭を見分けた」、下の説明文を「3〜4か月児の実験。頭の形だけでも区別。①」に、正確に置き換える。見出しの疑問符は完全に取り除きます。「見分けた」が結果であると一目で分かる。従来と同じ太い濃茶の日本語書体とミント下線、同じ位置と文字サイズ感。画像全体は元画像と一致し、他行の文字を変えない。切れや誤字なし。文字をこの指定の通りに生成して。
 ```
