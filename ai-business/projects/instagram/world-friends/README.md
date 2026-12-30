@@ -727,3 +727,22 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 #世界の友だち #バリ島旅行 #サヌール #海外グルメ #4コマ漫画
 
 [SEJA](https://sejasanur.com/wp-content/uploads/2025/04/Dinner-Menu_3_compressed.pdf) ｜ [インドネシア銀行 2026年12月28日 100円＝11,346.90ルピア](https://www.bi.go.id/id/statistik/informasi-kurs/kurs-acuan-non-usd-idr/Default.aspx)
+
+<a id="hawaii02"></a>
+
+## ハワイ編② 1日1,220円で乗り放題！？
+
+国内版 @monotike ｜ 2026-12-30 14:30 JST オーナー公開承認済み。Muse担当。重複・投稿間隔・上限・投稿前5項目を確認して本日1回のみ公開。公開未確認。旧02-draft.pngは投稿対象外。
+[承認版PNG](../../../workspace/output/agent/20261226-designer-world-friends/hawaii/02-final.png)
+
+次回、ハワイのお土産、1万円で何個買える？🌺 フォローして4人の旅の続きを見てね。
+
+高いバーガー代にびっくりしたアナ。でも、ハワイの移動は工夫できる！🚌
+
+📍旅メモ｜オアフ島のTheBusは大人用HOLOカードで1日の運賃上限7.50ドル（約1,220円／人）。新規カード代2ドル（約325円）は別。現金払いは乗車ごと3.25ドル（お釣りなし・乗継なし）。4人なら1日の上限計30ドル（約4,880円）、カード代を除く。換算は2026-12-29日銀17時ドル円162.68〜69円の中間値による概算。運賃は2026-07-01適用の公式表を12/30確認。旅の予算メモに保存してね。
+
+みんななら、節約バス派？ それともタクシー派？
+
+#世界の友だち #ハワイ旅行 #ワイキキ #海外旅行 #4コマ漫画
+
+出典：[TheBus公式](https://www.thebus.org/Fare/FareAndPasses.asp)・[日本銀行12月29日](https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261229.pdf)。会話・旅程は創作、提携なし。
