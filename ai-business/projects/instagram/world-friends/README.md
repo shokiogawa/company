@@ -866,3 +866,6 @@ Muse取得の[全社日報](../../../reports/daily/2026-12-30.md)を出典に照
 #世界の友だち #スイス旅行 #チューリヒ #海外の物価 #4コマ漫画
 
 出典：[現地メニュー記録（Enge店・PDF4ページ）](https://www.newlyswissed.com/wp-content/uploads/2026/12/McDonalds_Switzerland_Menu_Prices_Winter_2026-27.pdf#page=4) ・ [日本マクドナルド公式](https://www.mcdonalds.co.jp/products/800000/) ・ [ECB 2026-12-29](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261229.pdf)。登場人物・会話は創作、提携なし。
+
+## 23:41〜23:42 JST 数値とオチの修正
+オーナー「10880円じゃない？」「奢るまでの動線が不自然です、なぜ奢るのかよくわからない」。単価を約2,720円に丸めているので4人合計は約10,880円で統一（元の為替換算実額は約10,893円、キャプションで丸め方を説明）。v2は数値のみ、v3はさらに第4コマを「ポテト1本も残せない…！」「味わって食べよ！」に変更し、唐突なおごる展開を削除。最初の青ざめた表情、サクラ左固定、1人分の価格・比較・旅メモは維持。最新[確認用v3](../../../workspace/output/agent/20261226-designer-world-friends/switzerland/03-bigmac-sakura-punchline-draft.png)のみ。旧v1/v2保留。公開未承認・Muse未依頼。

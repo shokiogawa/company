@@ -8,18 +8,18 @@
   "status": "draft_pending_owner_approval",
   "approved_at_jst": null,
   "asset": {
-    "path": "ai-business/workspace/output/agent/20261226-designer-world-friends/switzerland/01-bigmac-sakura-draft.png",
-    "git_blob_sha": "230396dc4821adddf7b26f7e08cc6488122acce5"
+    "path": "ai-business/workspace/output/agent/20261226-designer-world-friends/switzerland/03-bigmac-sakura-punchline-draft.png",
+    "git_blob_sha": "3ff170399c8414911fa5988bd491a89249440caa"
   },
   "prompt": {
-    "file": "ai-business/projects/instagram/world-friends/posts/JP-SWISS-001/prompt.md",
+    "file": "ai-business/projects/instagram/world-friends/posts/JP-SWISS-001/prompt-v3.md",
     "template_path": "ai-business/projects/instagram/world-friends/prompts/domestic-price-hook.md",
     "template_git_blob_sha": "06ae0b95baaf5e3495055ca07bb5a68e50078872",
-    "reference_asset_path": "ai-business/workspace/output/agent/20261226-designer-world-friends/italy/02-pizza-one-person-final.png",
-    "reference_git_blob_sha": "2dc1c9d70d7d90383a8239e85972efcb34c9dc2c",
-    "variant": "J1：価格×冒頭青ざめた表情＋左固定。サクラ主役。第1段で4人合計のみ、2段でビッグマックを開示、3段で1人額、4段で価格差オチ。"
+    "reference_asset_path": "ai-business/workspace/output/agent/20261226-designer-world-friends/switzerland/02-bigmac-sakura-rounded-draft.png",
+    "reference_git_blob_sha": "9d77ddc9e81d957ee4e35694a9df216c8a4f864c",
+    "variant": "J1 v3：冒頭の青ざめた表情＋4人10,880円（丸めた単価2,720円×4）、左固定、身近な商品、4コマ目はポテト1本も残さず味わう自然なオチ。"
   },
-  "caption": "🇨🇭 スイスで4人分のランチが1万円超！？ 実は身近なビッグマックセットでした🍔\n\n📍旅メモ｜2026-12-22時点の現地店内メニュー実測（Newly Swissed、チューリヒ・エンゲ店）ではビッグマックのMセットは14.50CHF。日本マクドナルド公式のバリューセットは770円〜（店舗・配達で異なる）。ECB 12/29のEUR/JPY 173.57、EUR/CHF 0.9242より1CHF約187.806円。スイス1人約2,723円、4人約10,893円（画像は約2,720円・約10,890円）。日本770円の例なら3人で2,310円。店舗や為替、決済手数料により異なる、国全体の平均価格ではありません。\n\nみんなならこの値段で注文する？\n\n#世界の友だち #スイス旅行 #チューリヒ #海外の物価 #4コマ漫画\n\n出典：[現地メニュー記録（Enge店・PDF4ページ）](https://www.newlyswissed.com/wp-content/uploads/2026/12/McDonalds_Switzerland_Menu_Prices_Winter_2026-27.pdf#page=4) ・ [日本マクドナルド公式](https://www.mcdonalds.co.jp/products/800000/) ・ [ECB 2026-12-29](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261229.pdf)。登場人物・会話は創作、提携なし。",
+  "caption": "🇨🇭 スイスで4人分のランチが1万円超！？ 実は身近なビッグマックセットでした🍔\n\n📍旅メモ｜2026-12-22時点の現地店内メニュー実測（Newly Swissed、チューリヒ・エンゲ店）ではビッグマックのMセットは14.50CHF。日本マクドナルド公式のバリューセットは770円〜（店舗・配達で異なる）。ECB 12/29のEUR/JPY 173.57、EUR/CHF 0.9242より1CHF約187.806円。スイス1人約2,723円、4人約10,893円（漫画では1人約2,720円と丸め、×4＝約10,880円で統一）。日本770円の例なら3人で2,310円。店舗や為替、決済手数料により異なる、国全体の平均価格ではありません。\n\nみんなならこの値段で注文する？\n\n#世界の友だち #スイス旅行 #チューリヒ #海外の物価 #4コマ漫画\n\n出典：[現地メニュー記録（Enge店・PDF4ページ）](https://www.newlyswissed.com/wp-content/uploads/2026/12/McDonalds_Switzerland_Menu_Prices_Winter_2026-27.pdf#page=4) ・ [日本マクドナルド公式](https://www.mcdonalds.co.jp/products/800000/) ・ [ECB 2026-12-29](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261229.pdf)。登場人物・会話は創作、提携なし。",
   "publication": {
     "platform": "instagram",
     "account": "@monotike",
@@ -30,5 +30,19 @@
     "actual_duration_seconds": null,
     "video_asset": null
   },
-  "metrics_file": "ai-business/projects/instagram/world-friends/reports/post-metrics.csv"
+  "metrics_file": "ai-business/projects/instagram/world-friends/reports/post-metrics.csv",
+  "previous_versions": [
+    {
+      "path": "ai-business/workspace/output/agent/20261226-designer-world-friends/switzerland/01-bigmac-sakura-draft.png",
+      "git_blob_sha": "230396dc4821adddf7b26f7e08cc6488122acce5",
+      "prompt": "ai-business/projects/instagram/world-friends/posts/JP-SWISS-001/prompt.md",
+      "status": "held"
+    },
+    {
+      "path": "ai-business/workspace/output/agent/20261226-designer-world-friends/switzerland/02-bigmac-sakura-rounded-draft.png",
+      "git_blob_sha": "9d77ddc9e81d957ee4e35694a9df216c8a4f864c",
+      "prompt": "ai-business/projects/instagram/world-friends/posts/JP-SWISS-001/prompt-v2.md",
+      "status": "held"
+    }
+  ]
 }
