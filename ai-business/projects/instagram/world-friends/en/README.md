@@ -1,4 +1,4 @@
-| EN-17 | Why Is Everyone Lining Up? | [本文・タグ](episodes/17.md) | [17.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/17.png) | 投稿前チェック待ち | — | — |\n# World Friends | English edition
+| EN-17 | Why Is Everyone Lining Up? | [本文・タグ](episodes/17.md) | [17.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/17.png) | 投稿済み | 2026-12-30 14:26 JST | https://www.instagram.com/reel/Dhj5ajmzA55/ |\n# World Friends | English edition
 
 国際版 @monotike_fo の日報・計測・分析・仮説は [reports/](reports/README.md) を正本とし、日本版のレポートと混ぜない。
 
