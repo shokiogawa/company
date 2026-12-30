@@ -764,3 +764,20 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 #世界の友だち #ハワイ旅行 #ハワイ土産 #海外旅行 #4コマ漫画
 
 出典：[ABC Stores商品ページ](https://abcstores.com/hawaiian-host-island-macs-choco)（12/30確認）、[ハワイ州税務局GET](https://tax.hawaii.gov/get/faq/)、[日銀12/29](https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261229.pdf)。会話・店舗描写は創作。提携なし。
+
+<a id="hawaii03-kona"></a>
+
+## ハワイ編 完結・改稿｜お土産3点で1万円！？
+2026-12-30 17:14 JST オーナーがコナコーヒー＋チョコ案の画像制作を依頼。国内 @monotike 専用、現行確認用素材。旧チョコのみ案は引き続き投稿対象外。公開は未承認。
+[現行確認用PNG](../../../workspace/output/agent/20261226-designer-world-friends/hawaii/03-kona-finale-v2.png)
+
+### 投稿文案
+🌺 ハワイでお土産に1万円！ 100%コナコーヒーとチョコを買うと…？
+
+📍旅メモ｜ABC Stores通販表示のKona Nightingale 100% Kona Coffee（粉、8oz≒227g）は42.99ドル（約6,994円）。Hawaiian Host Island Macs 4.3ozは1箱7.89ドル（約1,284円、12粒）。コーヒー1袋＋チョコ2箱＝58.77ドル、税別約9,561円。ホノルルのGET転嫁上限4.712%を想定すると約10,012円（画像では10円単位の約10,010円）。チョコ1箱なら合計約8,667円。2026-12-29 日銀17時USD/JPYの中間値162.685円で計算、価格は12/30確認。店頭価格・税の転嫁・為替・決済手数料・送料は異なるため実購入額ではない。100%コナコーヒーとブレンドは別商品。
+
+ハワイ編完結！ あなたなら何をお土産に選ぶ？
+
+#世界の友だち #ハワイ旅行 #ハワイ土産 #コナコーヒー #4コマ漫画
+
+出典：[ABC Storesコナコーヒー](https://abcstores.com/kona-nightingale-100-kona-coffee-ground/)・[ABC Storesチョコ](https://abcstores.com/hawaiian-host-island-macs-choco)・[ハワイ州税務局](https://tax.hawaii.gov/get/faq/)・[日銀12/29](https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261229.pdf)。人物・台詞・店舗描写は創作、提携なし。
