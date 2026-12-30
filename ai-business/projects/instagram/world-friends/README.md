@@ -746,3 +746,21 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 #世界の友だち #ハワイ旅行 #ワイキキ #海外旅行 #4コマ漫画
 
 出典：[TheBus公式](https://www.thebus.org/Fare/FareAndPasses.asp)・[日本銀行12月29日](https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261229.pdf)。会話・旅程は創作、提携なし。
+
+<a id="hawaii03"></a>
+
+## ハワイ編 完結｜お土産1万円で何箱買える！？
+
+国内版 @monotike 限定。2026-12-30 17:03 JST オーナーの完結回制作依頼。下記画像を確認用に制作（公開は未承認、Museによる投稿は承認後のみ）。①②の続きだがこの話だけでも完結。今後は単体完結の新題材。
+[確認用PNG](../../../workspace/output/agent/20261226-designer-world-friends/hawaii/03-finale-draft.png)
+
+### 投稿文案
+🌺 ハワイでお土産予算1万円！ マカダミアナッツチョコなら何箱買える？
+
+📍旅メモ｜ABC Storesの通販に掲載されている Hawaiian Host Island Macs 4.3oz は1箱12粒、7.89ドル（約1,284円）。7箱で84粒。ホノルルのGET転嫁上限4.712%を仮定すると合計約9,410円。8箱だと税別でも約10,270円。レートは2026-12-29 17時日銀公表のUSD/JPY 162.68–69の中間値162.685円。通販の掲載価格を使った計算例で、実店舗の価格・在庫、為替、決済手数料や送料は異なります。
+
+ハワイ編はこれで完結！ みんななら、何をお土産に買って帰る？
+
+#世界の友だち #ハワイ旅行 #ハワイ土産 #海外旅行 #4コマ漫画
+
+出典：[ABC Stores商品ページ](https://abcstores.com/hawaiian-host-island-macs-choco)（12/30確認）、[ハワイ州税務局GET](https://tax.hawaii.gov/get/faq/)、[日銀12/29](https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261229.pdf)。会話・店舗描写は創作。提携なし。
