@@ -849,3 +849,20 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 
 ## 23:17〜23:19 JST 公開実績照合
 Muse取得の[全社日報](../../../reports/daily/2026-12-30.md)を出典に照合済み。ハワイ② [公開](https://www.instagram.com/reel/Dhj6DkBTkLD/) 12/30 14:31 JST、完結コナ版 [公開](https://www.instagram.com/reel/DhkNo9TOtTO/) 17:22 JST、JP-ITALY-001 [公開](https://www.instagram.com/reel/Dhkh3p8vHmI/) 20:19 JST。再投稿不要。イタリアの日時/URL/初動測定を[投稿ID](posts/JP-ITALY-001/post.json)と[CSV](reports/post-metrics.csv)へ紐付け。実尺未確認。個別分析は[日報](reports/2026-12-30.md)参照。
+
+<a id="swiss-bigmac-sakura"></a>
+## スイス編｜4人で1万円超！？ 何を食べたの？（確認用）
+12/30 23:34 JST オーナー「国内漫画の続きをそれベースでつくって」。[改善実験リスト](../reports/2026-12-30-next-experiments.md) J1：数字フック、青ざめた顔、左固定を引き継ぎ、サクラを主役に変更。初コマで4人約10,890円のみ見せ、二コマ目で身近なビッグマックセット、三コマ目で一人約2,720円、四コマ目で日本の3人分をおごれるオチ。題材・主役・冒頭構図が異なるためイタリア比較だけでは因果を断定しない。
+
+[確認用画像](../../../workspace/output/agent/20261226-designer-world-friends/switzerland/01-bigmac-sakura-draft.png) ｜ [投稿ID・キャプション・実使用プロンプト](posts/JP-SWISS-001/post.json)。未承認、未公開、Muse投稿依頼なし。公開承認後に12秒リール、余白で9:16化、UI安全領域と金額・誤字・重複・上限・間隔を確認。
+
+### キャプション案
+🇨🇭 スイスで4人分のランチが1万円超！？ 実は身近なビッグマックセットでした🍔
+
+📍旅メモ｜2026-12-22時点の現地店内メニュー実測（Newly Swissed、チューリヒ・エンゲ店）ではビッグマックのMセットは14.50CHF。日本マクドナルド公式のバリューセットは770円〜（店舗・配達で異なる）。ECB 12/29のEUR/JPY 173.57、EUR/CHF 0.9242より1CHF約187.806円。スイス1人約2,723円、4人約10,893円（画像は約2,720円・約10,890円）。日本770円の例なら3人で2,310円。店舗や為替、決済手数料により異なる、国全体の平均価格ではありません。
+
+みんなならこの値段で注文する？
+
+#世界の友だち #スイス旅行 #チューリヒ #海外の物価 #4コマ漫画
+
+出典：[現地メニュー記録（Enge店・PDF4ページ）](https://www.newlyswissed.com/wp-content/uploads/2026/12/McDonalds_Switzerland_Menu_Prices_Winter_2026-27.pdf#page=4) ・ [日本マクドナルド公式](https://www.mcdonalds.co.jp/products/800000/) ・ [ECB 2026-12-29](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261229.pdf)。登場人物・会話は創作、提携なし。
