@@ -5,8 +5,8 @@
   "language": "ja",
   "country": "スイス",
   "title": "4人で1万円超！？ 何を食べたの？",
-  "status": "draft_pending_owner_approval",
-  "approved_at_jst": null,
+  "status": "approved_pending_publication",
+  "approved_at_jst": "2026-12-30T23:51:43+09:00",
   "asset": {
     "path": "ai-business/workspace/output/agent/20261226-designer-world-friends/switzerland/03-bigmac-sakura-punchline-draft.png",
     "git_blob_sha": "3ff170399c8414911fa5988bd491a89249440caa"
