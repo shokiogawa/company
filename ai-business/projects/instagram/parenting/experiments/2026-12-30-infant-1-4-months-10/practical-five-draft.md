@@ -1,5 +1,5 @@
-# PARENTING-007 実用版5選（実用版画像完成・確認待ち・公開不可）
-2026-12-30 14:40 JST オーナー依頼「雑学10選を並べて実用的に使う方法とその効果を記載…5選とかにしてもいい」。既存v3の別構成案。同じ内容の別投稿として無断で出さない。14:42 JST オーナーが画像制作と実践的タイトルを希望。画像制作済み。最終画像承認は別途確認。
+# PARENTING-007 実用版5選（実用版公開承認済み・Muse投稿前チェック待ち）
+2026-12-30 14:40 JST オーナー依頼「雑学10選を並べて実用的に使う方法とその効果を記載…5選とかにしてもいい」。既存v3の別構成案。同じ内容の別投稿として無断で出さない。14:42 JST オーナーが画像制作と実践的タイトルを希望。画像制作済み。2026-12-30 14:53 JST オーナー「いいねそれを投稿しよう」で実用版5選の公開を明示承認。Muse担当。承認画像 practical-five-final.png のみ。旧10選draft/v2/v3、旧実用版v1の再投稿禁止。前回09:54 JSTから2時間以上、既公開・予約・当日上限・出典・視認性を確認し、本日1回のみ。20秒リール、原寸2:3を切らず9:16に余白補完。公開URL/日時は未確認、Museが台帳とアカウント別日報に記録。
 
 ## 生後1〜4か月 赤ちゃんの発達を支える パパママができること5選
 1. 笑顔の人の顔は覚えやすい
@@ -22,7 +22,7 @@
 [CDC 2か月](https://www.cdc.gov/act-early/milestones/2-months.html)、[CDC 4か月](https://www.cdc.gov/act-early/milestones/4-months.html)、[WHO育児指針](https://www.ncbi.nlm.nih.gov/books/NBK555069/)。親子の応答・遊びを勧めるが、発達時期には個人差があり、能力アップの保証はしない。実験結果、別月齢の実証、公的推奨、考察を区別し、画像の各項目内に出典・対象時期・効果の種別を明示する。親は性別で役割を固定しない。赤ちゃんの様子を見ながら短時間で楽しむ。
 
 ## 画像（最新版候補）
-[practical-five-v1.png](practical-five-v1.png)（原寸2:3 PNG、実践・効果色分け、出典・月齢・根拠種別・5項目を目視確認。9:16に余白補完し、UIから安全領域を確保）。既存10選draft/v2/v3は保留・同時公開しない。画像の最終確認待ち。
+[practical-five-final.png](practical-five-final.png)（原寸2:3 PNG、実践・効果色分け、出典・月齢・根拠種別・5項目を目視確認。9:16に余白補完し、UIから安全領域を確保）。既存10選draft/v2/v3は保留・同時公開しない。オーナー承認済み、投稿完了未確認。
 
 ## キャプション案
 パパもママも今日からできる、赤ちゃんとの関わり方5選🦦。遊びのなかで、赤ちゃんの反応に応える機会をつくろう。①③は実験結果、②は生後6か月以降に実施した別月齢の介入研究。④⑤はCDCが推奨する遊びから紹介。発達には個人差があり、家庭での実践が同じ結果を保証する内容ではありません。出典は上記の各資料。家族と一緒に見返してね。 #育児雑学 #育児 #赤ちゃんのいる生活 #パパ育児 #ママ育児
@@ -62,3 +62,20 @@ Footer exact text in readable clean type:
 「@kosod_zatugaku」
 Ensure ALL text complete, correct exact age and numbers, generous safe margins. Do not show a cord, tether, unmonitored infant, unsafe objects, or a baby sitting unsupported; hold infant safely with head support. For 05 depict happy infant on back on flat mat with adult nearby. For 01/02/03 show alternating dads and moms with infants (no gender stereotype). No fear, no promise of faster development, no extra claims. Use 5 only, readable distinct content labels, polished friendly visuals not overly busy.
 ```
+
+## 承認済みキャプション
+パパママが今日からできる、赤ちゃんとの関わり方5選🦦
+
+生後1〜4か月の赤ちゃんとの遊び方のヒント。笑顔で話しかける、声に返事をする、絵本を見る、玩具をゆっくり動かす、安全な場所で自由に手足を動かして遊ぶ。親子で楽しめる範囲から始めてみてね。
+
+①③は乳児を対象とした実験結果で、家庭での実践による長期効果を直接検証したものではありません。②の介入研究は6か月以降が対象です。④⑤は公的機関が勧めている遊びです。発達時期には個人差があります。
+
+出典：
+① Turati et al., Infancy (2011) https://pubmed.ncbi.nlm.nih.gov/32693495/
+② Ferjan Ramírez et al., PNAS (2020) https://pubmed.ncbi.nlm.nih.gov/32015127/ ／生後早期の会話観察 Hilbrink et al. (2015) https://pubmed.ncbi.nlm.nih.gov/26388790/
+③ Ferry et al., Child Development (2010) https://pubmed.ncbi.nlm.nih.gov/20438453/
+④⑤ 米国CDC 2・4か月の推奨 https://www.cdc.gov/act-early/milestones/2-months.html https://www.cdc.gov/act-early/milestones/4-months.html
+⑤学習実験 Rovee-Collier et al. (1980) https://pubmed.ncbi.nlm.nih.gov/7375924/
+
+どれからやってみたい？ 家族と見返せるように保存してね。
+#育児雑学 #育児 #赤ちゃんのいる生活 #パパ育児 #ママ育児
