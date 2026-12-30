@@ -79,3 +79,6 @@ Ensure ALL text complete, correct exact age and numbers, generous safe margins. 
 
 どれからやってみたい？ 家族と見返せるように保存してね。
 #育児雑学 #育児 #赤ちゃんのいる生活 #パパ育児 #ママ育児
+
+## 15:00 JST プロンプト分離
+オーナー指示で10選の従来プロンプトは v1.14 のまま復元・保全。実践型5選は[専用制作プロンプト](../../prompts/practical-parenting-reels.md)へ分離。投稿承認・承認版素材・キャプションは変更しない。
