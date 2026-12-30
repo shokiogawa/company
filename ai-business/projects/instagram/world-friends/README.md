@@ -830,3 +830,19 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 #世界の友だち #イタリア旅行 #ナポリ #ピザ #海外旅行
 
 出典：[ナポリ本店公式メニュー](https://www.damichele.net/menu/sede_napoli/menu%20Napoli.pdf)・[恵比寿店公式メニュー](https://damichele.jp/menu.pdf#page=2)・[日本銀行12月29日](https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261229.pdf)。人物・会話・店舗描写は創作、提携なし。
+
+<a id="italy-pizza-one-person"></a>
+
+## イタリア編｜日本で1枚2,650円！ 本場のピザ1人前いくら？（確認用・投稿対象外）
+19:49 JST オーナー「一人前何円？で話始めて最後にじゃあ4人前奢るよてきな話にして」。アリーナを全コマ左固定、同じナポリ店の背景、1人前の疑問→日本価格と本場価格→席料込み1人約1,300円に驚く→4人分おごるオチ。従来の4枚・追加注文案は保留。最新確認用画像のみ、公開未承認。
+
+[確認用PNG](../../../workspace/output/agent/20261226-designer-world-friends/italy/02-pizza-one-person-draft.png)
+
+### キャプション案
+🇮🇹 本場のマルゲリータ、1人前いくらだと思う？ アリーナはあまりの値段にびっくり！🍕
+
+📍旅メモ｜同じダ・ミケーレの恵比寿店ではマルゲリータ1枚税込2,650円（サービス料5%別、1人約2,783円）。ナポリ本店では1枚6.50ユーロ、席料1ユーロ/人＝計7.50ユーロ（約1,301円、画像では約1,300円）。4人で1枚ずつ＝30ユーロ（約5,205円、画像約5,200円）。飲み物・任意のチップ・決済手数料は別。12/29の日銀17時EUR/JPY中間値173.49円で試算、12/30公式メニュー確認。同系列2店の価格例で、国平均ではありません。
+
+#世界の友だち #イタリア旅行 #ナポリ #ピザ #海外旅行
+
+出典：[ナポリ本店メニュー](https://www.damichele.net/menu/sede_napoli/menu%20Napoli.pdf)・[恵比寿店メニュー](https://damichele.jp/menu.pdf#page=2)・[日本銀行12月29日](https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261229.pdf)。会話・店舗描写は創作、提携なし。
