@@ -24,7 +24,14 @@ https://doi.org/10.1016/j.chbr.2026.101129
 - 目標方向は前回比。実績がなく任意の数値目標は設けない。投稿時間、尺、露出条件も記録し、単発比較で因果は断定しない。
 
 ## 計測
-公開後24h・72h・7d：投稿URL、日時、動画尺、Views、リーチ、スキップ率（取得可能な場合）、平均視聴時間、平均視聴時間/尺、保存、シェア、フォロー。未測定。
+公開後24h・72h・7d：投稿URL、日時、動画尺、Views、リーチ、スキップ率（取得可能な場合）、平均視聴時間、平均視聴時間/尺、保存、シェア、フォロー。
+
+### 24h実測（2026-12-30 18:18 JST取得、insights-media lifetime）
+- URL https://www.instagram.com/reel/DhhvQMbskMg/ ／2026-12-29 18:18 JST頃公開／20秒
+- Views 222／Viewers 182（推定）／Accounts reached 未取得（media insights未提供）／Reels skip rate 54.6%／Average watch time 7s（尺比35%）／Watch time 23m 34s
+- Saves 0／Shares 未取得（Not available、0ではない）／Follows 0／Likes 0／Comments 0／Reposts 0
+- 仮説照合（事実）: PARENTING-001 24h（Skip 39.5%・平均17s）比でSkipは下がらず、平均視聴も伸びず、保存は0。単発比較で因果は断定しない。詳細は reports/2026-12-30.md。
+- 72h・7dは未測定。
 
 ## 過去版の画像確認（履歴のみ・投稿不可）
 `parental-interruptions-draft.png` は旧版（投稿不可）。v2の旧版は `parental-interruptions-v2.png`。ユーザー指摘を反映し①を紙の本に変更、②③の比較条件を明記、④の時間表現を調整。実践提案は通知設定ではなく、子どもの働きかけに応答し再び向き合うことを中心に変更。修正版は1024×1536（2:3）。リール化時は拡大・クロップせず9:16の余白とUIセーフゾーンを確認する。承認前は投稿不可。
