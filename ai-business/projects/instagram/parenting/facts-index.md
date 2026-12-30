@@ -13,8 +13,8 @@
 |[005 新生児10選](experiments/2026-12-29-newborn-facts-10/README.md)|公開済み・URL未記録|2026-12-29|
 |[006 胎児10選 Part 2 v4](experiments/2026-12-29-fetal-facts-10-part2/README.md)|[公開済み](https://www.instagram.com/reel/DhjaVTYupDh/)|2026-12-30 09:54 JST|
  
-|[007 生後1〜4か月 実践5選](experiments/2026-12-30-infant-1-4-months-10/README.md)|実用版5選承認済み・Muse投稿前チェック待ち・未公開|—|
-|[008 生後6〜9か月 雑学10選](experiments/2026-12-30-infant-6-9-months-10/README.md)|短文画像v3確認用・旧v2保留・未承認・未公開|—|
+|[007 生後1〜4か月 実践5選](experiments/2026-12-30-infant-1-4-months-10/README.md)|Muse集計で公開報告あり・URL/日時照合待ち（再投稿禁止）|—|
+|[008 生後6〜9か月 雑学10選](experiments/2026-12-30-infant-6-9-months-10/README.md)|短文v3公開承認済み・Muse投稿前チェック待ち・未公開（旧v2保留）|—|
 |[009 生後6〜9か月 実践5選](experiments/2026-12-30-infant-6-9-months-practical-5/README.md)|画像v1確認用・未承認・未公開|—|
 
 初回照合は[日報](reports/2026-12-29.md)とMuseの2026-12-29 23:12 JST集計（胎児10選・スマホ・新生児10選・抱き歩きの4本）。旧版の企画書より公開実績を優先。下の番号は台帳内の識別子。文言は要約。
