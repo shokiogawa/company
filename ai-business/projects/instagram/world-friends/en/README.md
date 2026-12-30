@@ -1,4 +1,4 @@
-# World Friends | English edition
+| EN-17 | Why Is Everyone Lining Up? | [本文・タグ](episodes/17.md) | [17.png](../../../../workspace/output/agent/20261226-designer-world-friends/en/17.png) | 投稿前チェック待ち | — | — |\n# World Friends | English edition
 
 国際版 @monotike_fo の日報・計測・分析・仮説は [reports/](reports/README.md) を正本とし、日本版のレポートと混ぜない。
 
@@ -12,7 +12,7 @@
 
 ## 投稿台帳
 
-英語版は日本版と独立した連番で管理。次はEN-17。原作JP番号は翻訳候補で、英語版の話数は未定。
+英語版は日本版と独立した連番で管理。次はEN-18。原作JP番号は翻訳候補で、英語版の話数は未定。
 
 | ID | 題材 | 英語原稿 | PNG | 状態 | 公開日時（JST） | 投稿URL |
 |---|---|---|---|---|---|---|
