@@ -1,0 +1,729 @@
+# 世界の友だち｜Museへの引き継ぎ
+
+日本版 @monotike の日報・計測・分析・仮説の正本は [reports/](reports/README.md)。国際版は [en/reports/](en/reports/README.md) に分離する。全社日報は概要・リンクのみ。
+
+[Museへの依頼｜世界一周シリーズとフォロー獲得の分析](muse-world-tour.md)（2026年12月27日、回答待ち）
+
+対立を描く回は[第9話の画像生成プロンプト](prompts/natural-contrast.md)を参照。全4段で同じ空間に寒色と暖色の光を重ねる。
+
+## 毎時制作とMuseへの投稿依頼
+
+2026-12-27 オーナー更新。投稿は等間隔を優先する（直近投稿から2時間以上あける。朝・昼・夜の定期チェックで未投稿作品を企画順に投稿。オーナーの明示指示による即時投稿は可）。Instagramの1日上限（429）に当たったらその日は再試行しない。
+
+投稿前チェック（2026-12-27決定）: Muse側で投稿する前に、①Instagram規約違反がないか ②文化・事実が間違っていないか（出典確認）③差別的表現になっていないか ④誤字脱字がないか ⑤最後のコマがオチになっているか、を確認し、全項目OKの場合のみ投稿する。NGなら投稿せず報告する。
+
+方向性（2026-12-27決定）: 日本人向けには海外の雑学が主役。日本だけの雑学は不要で、日本の文化は海外との対比・ツッコミ役として出す。最終的には旅行会社とのタイアップを目指し、文化・観光情報の正確さで信頼を勝ち取る。キャプション説明欄には観光メモと文化の説明をしっかり書く。
+
+英語版 @monotike_fo は定期投稿の対象外で、オーナーの明示指示がある場合のみ投稿する。海外版では日本の文化をより紹介する。
+
+試作動画・保留ドラフトは除外。重複を確認し、投稿後はURLと日時をcompanyとSupermemory shokiへ記録。
+
+候補順（事実確認後に採用）
+
+5 ブラジルの年越しの波、6 日本のお年玉、7 ロシアの玄関と握手、8 エジプトのプレゼント、9 エジプトのモロヘイヤスープ、10 ブラジルと日本のアボカド、11 未定、12 日本の電車での居眠り、13 ロシアの出発前の習慣、14 ロシアの笑顔、15 エジプトの雪、16 日本の入浴、17 バレンタイン、18 告白、19 デート代、20 プロポーズ。
+
+## 基本ルール（2026-12-26）
+
+「世界の友だち」@monotike の投稿は原則Museが担当。毎回ChatGPTはcompanyに画像・投稿文案・出典と日報を保存し、Supermemoryのshokiにも話数・タイトル・GitHubリンク・投稿状況を記録する。承認後にMuseが投稿し、両方に投稿URLと日時を記録する。
+
+[第1話の原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/01.png) · [制作票](../../../workspace/tickets/WAITING/20261226-designer-world-friends.md)
+
+![最初のひと切れ、誰にあげる？](../../../workspace/output/agent/20261226-designer-world-friends/01.png)
+
+Instagram用に同じ4人の友達が登場する縦長4コマを連載する企画。毎回ひとりが自分の身近な習慣を紹介し、ほかの3人の反応で笑いを作る。国ごとの個人差や地域差を尊重する。第1話の投稿先は [@monotike](https://www.instagram.com/p/DhaZpyCj2Ie/)。既存の夏風景の予約投稿には含めない。
+
+## 登場人物（名前と性格は案）
+
+- ブラジルのアナ。陽気で人懐っこい。長い茶髪、黄色い花、サングラス、緑と黄色の花柄。
+- エジプトのライラ。ミステリアスで博識。黒髪ボブ、金の額飾り、白と金の衣装。
+- 日本のさくら。真面目なツッコミ役。黒髪のまとめ髪、桜のかんざし、紅白の和装。
+- ロシアのアリーナ。クールで天然。金髪の三つ編み、白い帽子、青と白のコート。
+
+## 第1話と続編案
+
+誕生日のアナが大切な人にケーキの最初のひと切れを贈る。期待する3人を前に、アナはひと切れを3等分。3等分は創作。[習慣の参考資料](https://birthdays.life/magazine/2015/11/01/saishonohitokire/)（2026-12-26確認）。
+
+次回候補は第5話各国のバレンタイン。制作時に習慣を確認し、縦4対5、横長4段、大きな日本語の吹き出しで統一する。投稿は承認後。
+
+## 第2話 花束、2本じゃダメ？（Muse確認用・未投稿）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/02.png)
+
+![ロシアの花束](../../../workspace/output/agent/20261226-designer-world-friends/02.png)
+
+### 投稿文案
+
+🌷「私が1本足す！」「私も！」  
+気が合いすぎたふたり。さて、花束は何本に？
+
+ロシアでは、お祝いに奇数の花を贈り、偶数はお葬式に使う習慣があります。みんなの家では、贈り物を選ぶときに気をつけていること、ある？
+
+#世界の友だち #4コマ漫画 #ロシア文化 #海外雑学 #チューリップ
+
+### 制作メモ
+
+[参考資料 Passport Magazine 2010年3月号](https://www.passportmagazine.ru/workdir/pdf/Passport_March_09.pdf#page=41)（2026-12-26確認）。掛け合いは創作。@monotike への投稿は承認後。
+
+## 第3話 パンがスプーン？（未投稿）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/03.png)
+
+![パンがスプーン？](../../../workspace/output/agent/20261226-designer-world-friends/03.png)
+
+### 投稿文案
+
+🇪🇬 スプーンをお願いしたら、パンが出てきた！
+
+エジプトの朝ごはんの定番「フール」は、そら豆をやわらかく煮込んだ料理。ライラのお気に入りは、平たいパンをちぎって豆をすくう食べ方。
+
+焼きたてのパンが目の前にあったら、あなたは豆までたどり着けそう？🫓
+
+#世界の友だち #4コマ漫画 #エジプト料理 #世界の朝ごはん #海外雑学
+
+[朝食とフールの参考資料 CultureShock! Egypt](https://www.egyptarch.gov.eg/sites/default/files/pdf/Books/Culture%20Shock_Egypt.pdf#page=217)（2026-12-26確認）。会話は創作。
+
+## 第4話 そばって、すすらなきゃダメ？（未投稿）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/04.png)
+
+![そば屋での4人](../../../workspace/output/agent/20261226-designer-world-friends/04.png)
+
+### 投稿文案
+
+🇯🇵 さくらの「ズズッ」をまねしたいアナ。音は完璧だったけど…？
+
+日本のそば屋さんでは、音を立てて麺をすするのは一般的。もちろん、静かに食べても大丈夫です。
+
+みんなは年越しそば、すする派？ 静かに食べる派？
+
+#世界の友だち #4コマ漫画 #年越しそば #日本文化 #食文化
+
+[参考資料 日本政府観光局](https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/)（2026-12-26確認）。会話は創作。
+
+### 第4話 [リール版](../../../workspace/output/agent/20261226-designer-world-friends/WorldFriends04.mp4)
+
+15秒、1080×1920、BGM・効果音付き。上記の投稿文案を使用。Museは公開承認と重複の有無を確認してから投稿。
+
+## 第5話 ブラジルの年越し（未投稿）
+
+[15秒のミニキャラアニメ](../../../workspace/output/agent/20261226-designer-world-friends/SevenWaves.mp4)
+
+### 投稿文案
+
+🇧🇷 年越しの海で、波を7回ジャンプ！  
+ブラジルでは、新年の幸運を願って7つの波を飛び越える人がいます。白い服で海に集まった4人。最後の波を見た瞬間、願いごとが変わったみたいです🌊
+
+みんななら何をお願いする？
+
+#世界の友だち #ブラジル #年越し #海外文化 #ショートアニメ
+
+[波の習慣](https://www.goiania.go.gov.br/wp-content/uploads/2024/12/RELATO%CC%81RIO-Reveillon-2025.pdf#page=1)・[白い服](https://www.visitbrasil.com/en/location/rio-de-janeiro-en/)（2026-12-26確認）。大波と会話は創作。
+
+### [第5話 アニメ試作720p](../../../workspace/output/agent/20261226-designer-world-friends/SevenWavesAnime720.mp4)
+
+第5話は旧ミニキャラ版を投稿せず、漫画の絵柄を引き継ぐ。Kling 3 Proで5秒の無音試作を1本生成。ジャンプ1回の確認用、未承認。
+
+<a id="comic05"></a>
+## 第5話 漫画「年越しに波を７回！？」（投稿待ち）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/05.png) ｜ @monotike 用。動画は対象外。
+
+### 投稿文
+
+🇧🇷 あと１回！ そのとき、アナの願いごとが変わった。🌊
+
+ブラジルでは、新年の幸運を願って海で波を７回跳び越える人がいます。４人そろって６回目までは順調だったのに…！
+
+みんななら、最後の波に何を願う？
+
+#世界の友だち #4コマ漫画 #ブラジル #年越し #世界の文化
+
+[ゴイアニア市の年越し資料](https://www.goiania.go.gov.br/wp-content/uploads/2024/12/RELATO%CC%81RIO-Reveillon-2025.pdf#page=1)（2026-12-26確認）。大波と会話は創作。
+
+<a id="comic06"></a>
+## 第6話 日本「お年玉、何歳まで？」（[投稿済み](https://www.instagram.com/reel/DhakXxZOjC1/)）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/06.png) ｜ お年玉を前倒しで制作済み。次はロシアの玄関と握手。
+
+### 投稿文
+
+🇯🇵 お年玉、最後にもらったのは何歳のとき？
+
+お正月に大人から子どもへ、小さなポチ袋にお金を入れて贈るお年玉。さくらの家は「学生の間まで」。それを聞いた３人が、急に勉強を始めました📚
+
+みんなの家は「高校まで」「学生の間」「初めてのお給料まで」？ おうちのルールを教えてね。
+
+#世界の友だち #4コマ漫画 #お年玉 #日本のお正月 #日本文化
+
+[Japan Up Close お年玉の習慣](https://japanupclose.web-japan.org/techculture/c20221223_1.html)（2026-12-26確認）。年齢はさくらの家庭の架空の設定。
+
+<a id="comic07"></a>
+## 第7話 ロシア「玄関で握手はダメ？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/07.png)
+
+### 投稿文
+
+🇷🇺 久しぶりに会えたのに、握手はちょっと待って！
+
+ロシアには「敷居を挟んで握手するとケンカになる」という言い伝えがあります。気にするかどうかは人それぞれ。アリーナとアナは、どちらかが一歩動けば解決するはずが…🚪
+
+あなたなら中に入る？ それとも外に出て迎える？
+
+#世界の友だち #4コマ漫画 #ロシア文化 #世界の迷信 #海外雑学
+
+[清華大学出版社『Cross-cultural Business Etiquette』ロシアの民間伝承](https://www.tup.tsinghua.edu.cn/upload/books/yz/074363-01.pdf#page=189)（2026-12-27確認）。会話は創作。
+
+<a id="comic08"></a>
+## 第8話 エジプト「プレゼント、開けないの？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/08.png)
+
+### 投稿文
+
+🇪🇬 ３人で選んだプレゼント。開けた瞬間の顔が見たくて、気づけばお茶もすっかり冷めていました。🎁
+
+エジプトでは、贈り物を受け取ってすぐには開けず、渡してくれた人が帰ってから開けることもあります。ライラの「あとで」と、３人の「今見たい」。先に折れるのはどっち？
+
+あなたはプレゼントを渡したら、その場で開けてほしい派？
+
+#世界の友だち #4コマ漫画 #エジプト文化 #贈り物 #海外雑学
+
+### 制作メモ
+
+[Cultural Atlas「Egyptian Culture — Etiquette」Gift Giving](https://theculturalatlas.org/egyptian-culture/egyptian-culture-etiquette)・[Egypt Country Handbook 贈り主の前での開封について](https://upload.wikimedia.org/wikipedia/commons/e/e8/MCIA-EgyptHandbook.pdf#page=53)（2026-12-27確認）。開封のタイミングには個人差がある。２時間待つ展開は創作。
+
+<a id="comic09"></a>
+## 第9話 ブラジル「ピザにケチャップ！？」（旧案・保留、重複投稿禁止）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/09.png)
+
+### 投稿文
+
+🇧🇷 「じゃあ、ひと口だけ…」と言ったさくら。５分後、手を伸ばした先には何が？🍕
+
+リオデジャネイロでは、焼きたてのピザにケチャップをかけて食べる人もいます。ブラジルでも好みが分かれるこの組み合わせ、あなたなら試してみる？
+
+#世界の友だち #4コマ漫画 #ブラジル #リオデジャネイロ #世界の食文化
+
+### 制作メモ
+
+[Seu Dinheiro のリオとサンパウロのピザ職人への取材](https://www.seudinheiro.com/2026/lifestyle/pizza-do-rio-ou-pizza-de-sao-paulo-qual-a-melhor-chefs-respondem-lefp/)・[Folha de S.Paulo の食文化コラム](https://cozinhabruta.blogfolha.uol.com.br/2018/12/07/triste-e-o-pais-que-adora-pizza-com-ketchup/)（2026-12-27確認）。地域や個人による好みの違いを紹介。会話は創作。
+
+<a id="comic10"></a>
+<a id="extra-avocado"></a>
+
+## 第10話 ブラジルと日本「アボカドに砂糖！？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/10-avocado.png)
+
+### 投稿文
+
+🥑 アボカドに砂糖をかけるアナと、醤油を持って固まるさくら。驚いたのは、お互いさま！
+
+🇧🇷 ブラジルには、アボカドに砂糖やライムを加えて甘いクリームにする食べ方があります。さくらの推しはわさび醤油。ひと口交換したら、ふたりの好みはどうなる？
+
+あなたは甘い派？ わさび醤油派？
+
+#世界の友だち #4コマ漫画 #ブラジル料理 #アボカド #異文化交流
+
+### 出典
+
+[Sabor Brasil「Creme de abacate」](https://www.saborbrasil.it/en/creme-de-abacate-sweet-avocado-cream/)
+
+<a id="whistle"></a>
+## 保留 ロシア「口笛でお金が飛んでく？」（旧10話・投稿対象外）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/10.png)
+
+### 投稿文
+
+🇷🇺 口笛をひと吹き。財布を開けたら、もう空っぽ！？👛
+
+ロシアには「家の中で口笛を吹くと、お金が逃げる」という言い伝えがあります。アナは真っ青。でも、さくらには思い当たることがあるようで…。
+
+みんなの家では、口笛を吹くと何が起きるって言われてた？
+
+#世界の友だち #4コマ漫画 #ロシア文化 #世界の迷信 #口笛
+
+### 制作メモ
+
+[南カリフォルニア大学 USC Digital Folklore Archives「Russian Superstitions」](https://folklore.usc.edu/russian-superstitions/)（2017年4月30日掲載、2026年12月27日確認）。室内の口笛と金運に関する伝承を紹介。アナの買い物と会話は創作。
+
+<a id="pyramid"></a>
+
+## 保留 エジプト「ピラミッドまで歩けるの？」（旧11話・投稿対象外）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/11.png)
+
+### 投稿文
+
+🇪🇬 指でつまめるくらい近いのに、歩いたら何分？📸
+
+大エジプト博物館とギザのピラミッドがある台地を結ぶ遊歩道は、なんと1キロ以上。アナの指先では、ほんの数センチなのに…！
+
+みんななら、ピラミッドをつまんで撮る？ 手のひらにのせて撮る？
+
+#世界の友だち #4コマ漫画 #エジプト旅行 #ギザのピラミッド #大エジプト博物館
+
+### 制作メモ
+
+[エジプト政府広報局](https://sis.gov.eg/en/media-center/news/pm-tours-tourist-walkway-ahead-of-gem-opening/)で遊歩道の経路、[Ahram Online](https://english.ahram.org.eg/NewsContentP/64/555769/GEM-opening/Connecting-the-GEM-and-the-Pyramids.aspx)で全長1.27kmとの報道を確認（2026年12月27日）。道路横断の企画を、ギザの遊歩道と遠近法を使った記念写真の話に変更。風景と会話は創作。
+
+<a id="comic12"></a>
+
+## 第12話 ロシア「空き瓶、置いちゃダメ？」（投稿待ち）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/12.png)（確定版。1コマ目でアリーナが空き瓶の底に手を差し込む） ｜ 日本語版 @monotike 2026-12-28 08:22 JST Muse確認・リール投稿用。公開前に重複確認。海外版対象外。
+
+### 投稿文
+
+🇷🇺「空じゃなきゃいいのね？」アナ、そういうことじゃないよ😂
+
+ロシアには、飲み終えたお酒の瓶を食卓に置いたままにすると縁起が悪い、という迷信があります。気にするかどうかは人それぞれ。アリーナは片づけてほしかっただけなのに…！
+
+みんなの家にも、食卓で「それやっちゃダメ！」って言われること、ある？
+
+#世界の友だち #4コマ漫画 #ロシア文化 #世界の迷信 #海外雑学
+
+### 出典
+
+[The Moscow Times, Bottles Be Gone](https://www.themoscowtimes.com/2016/03/21/moscow-lifehack-drinking-the-right-way-in-russia-bottles-be-gone-a52176)。水を注ぐくだりは創作。
+
+<a id="comic13"></a>
+
+## 第13話 ロシア「出発前に座るの！？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/13-trip.png)
+
+### 投稿文
+
+🇷🇺 飛行機に遅れそうなのに「全員座って！」って、どういうこと？🧳
+
+ロシアには、旅の無事を願って出発前に少しの間、静かに座る習慣があります。慌ただしい朝にひと息つくと、忘れ物に気づくことも。
+
+4人が座った瞬間、アリーナの視線の先には…👀
+
+みんなが出発前に必ずチェックするものは何？
+
+#世界の友だち #4コマ漫画 #ロシア文化 #旅の準備 #旅行あるある
+
+### 出典
+
+[The Moscow Times（2016年5月23日）](https://www.themoscowtimes.com/2016/05/23/moscow-lifehack-my-russian-girlfriend-makes-me-sit-down-for-a-moment-before-we-leave-the-house-on-trips-why-a52917/pdf)。パスポートの場面は創作。
+
+<a id="posto9"></a>
+
+## 保留 ブラジル「９って何時？」（旧13話・投稿対象外）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/13.png)
+
+### 投稿文
+
+🇧🇷「明日はビーチの９で集合ね！」って言われたら、何時に行く？🏖️
+
+リオのイパネマ海岸では、番号のついた監視所が待ち合わせの目印に。アナが言っていた「９」は、海辺のポスト・ノーヴィ（Posto 9）のこと。じゃあ、集合時間は…？
+
+みんなの街の定番の待ち合わせ場所も教えてね！
+
+#世界の友だち #4コマ漫画 #ブラジル #リオデジャネイロ #イパネマ海岸
+
+### 制作メモ
+
+[リオ市観光局 Riotur「Posto 9」](https://www.riotur.rio/o-que-fazer/posto)で所在地、[Ipanema Inn の現地案内](https://blog.ipanemainn.com.br/conhecendo-cada-posto-de-ipanema/)で番号付きの施設が待ち合わせ場所になることを確認（2026年12月27日）。時間感覚を国籍で決めつけず、場所と時刻の聞き違いを描いた。会話と建物の描写は創作。
+
+<a id="comic14"></a>
+
+## 第14話 ロシア「怒ってたの？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/14.png)
+
+### 投稿文
+
+🇷🇺「初めて会った時、怒ってた？」ずっと気になっていたことを、アナがついに聞いてみた。
+
+ロシアで暮らしたデンマーク出身者の中には、街で知らない人と笑顔を交わす機会が少なく、最初は戸惑った人も。表情だけで気持ちを読むのって難しいよね。
+
+今のアリーナは、アナを見るだけで笑っちゃう。視線の先をよく見てね🐦
+
+みんなも、仲良くなってから第一印象が変わった友だち、いる？
+
+#世界の友だち #4コマ漫画 #ロシア文化 #異文化交流 #第一印象
+
+### 制作メモ
+
+[Journal of Intercultural Communication 掲載研究](https://immi.se/index.php/intercultural/article/view/954-Chudnovskaya-59-5)の公開検索抜粋で、ロシアの公共の場での笑顔に関する一部の参加者の体験を確認（2026年12月27日）。国全体の性格として一般化せず、会話と小鳥の場面は創作。
+
+<a id="comic15"></a>
+
+## 第15話 エジプト「エジプトで雪！？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/15.png)
+
+### 投稿文
+
+🇪🇬 エジプトで雪だるま、作れると思う？⛄
+
+シナイ半島南部の山あいにあるセント・カトリーナでは、冬に雪が積もることがあります。
+
+アリーナがせっせと転がした、まん丸の雪玉。仕上げをライラに任せたら、にんじんの鼻が似合う、ちょっと角ばった子ができました🥕
+
+みんななら雪で何を作る？
+
+#世界の友だち #4コマ漫画 #エジプト #シナイ半島 #雪だるま
+
+### 制作メモ
+
+[Ahram Online のセント・カトリーナ積雪写真報道](https://english.ahram.org.eg/NewsContent/1/64/321719/Index.aspx)（2026年12月27日確認）。過去の積雪例を紹介。雪ピラミッドは4人の創作で、現地の風習ではない。
+
+<a id="extra-red-sea"></a>
+
+## 番外編 エジプト「魚にモテすぎ！？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/extra-red-sea.png)
+
+### 投稿文
+
+🇪🇬 紅海でいちばんモテたのは、アナ…のどこ？🌺
+
+ライラのアドバイスどおり、魚を追いかけずにじっと浮かんでみたら、オレンジ色の魚が次々と。さくらが気づいた視線の先に注目！🐠
+
+#世界の友だち #4コマ漫画 #エジプト #紅海 #シュノーケリング
+
+### 制作メモ
+
+[エジプトのCDWS講習資料](https://www.cdws.travel/downloads/rulesAndRegulations/b6864-Module%202%20Snorkel%20Supervision%20and%20risk%20management%20outline%20V1%2015%20May%202020.pdf#page=6)に基づき、魚を追わず観察するマナーを紹介。花に魚が集まる場面は創作。単発制作。
+
+<a id="comic09-egypt"></a>
+
+## 第9話 エジプト「もうお腹いっぱい！」（旧案・保留、重複投稿禁止）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/09-egypt.png)
+
+### 投稿文
+
+🇪🇬「もういいってば！」「遠慮しないで！」
+さくらは本当に満腹。でもライラには、遠慮してるように見えるみたい。
+
+エジプトでは、お客さんに何度も料理を勧めて歓迎の気持ちを伝える家庭もあります。助っ人のアリーナとアナ、最後のひと口まで食べたらどうなる？🍽️
+
+みんななら、もう一杯勧められたら何て答える？
+
+#世界の友だち #4コマ漫画 #エジプト料理 #おもてなし #異文化交流
+
+### 制作メモ
+
+[MCIA Egypt Culture Guide](https://info.publicintelligence.net/MCIA-EgyptCultureGuide.pdf#page=40)の飲食物を繰り返し勧める例を参照。山盛りのおかわりは創作。第7話の左右色分けと対立を再検証。旧案との二重投稿不可。
+
+<a id="comic09-soup"></a>
+
+## 第9話 エジプト「叫ばないと完成しない！？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/09-molokhiya.png)
+
+### 投稿文
+
+🇪🇬 スープの隠し味は、まさかの「ハッ！」？
+
+エジプトには、炒めたニンニクとコリアンダーをモロヘイヤスープに加える瞬間、声を出して息をのむ習慣があります。そうするとおいしくなるという言い伝えも。
+
+「もっと驚かせたら？」と考えたふたり。ライラの絶叫は漫画の演出です😂
+
+#世界の友だち #4コマ漫画 #エジプト料理 #モロヘイヤ #世界の食文化
+
+### 出典
+
+[Egyptian Streets（2022年11月7日）](https://egyptianstreets.com/2022/11/07/why-do-egyptians-gasp-while-preparing-molokhiya/) 。第9話の旧2案は保留。
+
+
+<a id="characters"></a>
+
+## 固定投稿候補「世界の友だち」キャラクター紹介（確認待ち・通常投稿枠の対象外）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/characters.png)
+
+### 投稿文
+
+🌏 はじめまして、「世界の友だち」です！
+
+同じアボカドを見て、砂糖を持ってくる子と、わさび醤油を持ってくる子。そんな4人の日常を描く、世界の文化がちょっとわかる4コマ漫画です。
+
+🇯🇵 さくら　真面目なツッコミ役。みんなの「えっ？」を代弁します。
+🇧🇷 アナ　陽気なムードメーカー。気になったらまず試す派！
+🇪🇬 ライラ　ミステリアスな物知り。料理の仕上げにも秘密が…？
+🇷🇺 アリーナ　クールでちょっぴり天然。旅の前は全員座って！
+
+あなたの推しは誰？ コメントで名前を教えてね。
+
+#世界の友だち #4コマ漫画 #キャラクター紹介 #異文化交流 #世界の文化
+
+設定資料は本READMEの登場人物欄と第4話。公開・固定は別途承認後。
+
+<a id="en01"></a>
+
+[英語版の管理台帳](en/README.md) · [英語版第1話](en/episodes/01.md)
+
+<a id="comic17"></a>
+
+## 第17話 ロシア「今、鏡見るの！？」（投稿待ちストック）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/17.png) ｜ 日本語版 @monotike。第12話の枠は維持。日時未定。
+
+### 投稿文
+
+🇷🇺 タクシーが待ってるのに、今、鏡を見るの！？
+
+ロシアには、忘れ物を取りに家に戻ったら、もう一度出かける前に鏡を見て厄をよけるという言い伝えがあります。
+
+アリーナが何を忘れたか、何コマ目で気づいた？ 👀
+
+#世界の友だち #4コマ漫画 #ロシア文化 #世界の迷信 #忘れ物
+
+### 出典
+
+[バルナウル市の旅行者向け案内 p.15](https://barnaul.org/upload/medialibrary/46d/ryrui7rdtr333vz2beb00yzq1zkmjbq8/buklet_2020_soveti_turistam_v_barnaule.pdf#page=15) ・ [ロバチェフスキー大学の文化教材 p.56](https://www.unn.ru/books/met_files/Ruscult.pdf#page=56)。スマホのくだりは創作。
+
+## 投稿対象外の履歴
+
+日本語版 @monotike オーナー確定。12/28 08:22 JST は新第12話「空き瓶、置いちゃダメ？」のみ。旧第12話「肩、貸していい？」は投稿禁止。旧16番の空き瓶も別投稿しない。第17話は変更なし。
+
+[旧第12話の記録（公開不可）](https://github.com/shokiogawa/company/blob/6d2b52c5ff084e15fc4696668479fdf17ac6f319/ai-business/projects/instagram/world-friends/README.md#comic12)
+
+<a id="bali"></a>
+
+## バリ島編｜日本語版（構成更新中）
+
+@monotike 投稿前チェック待ち。通常話数と別管理。①から順に公開日時は未指定。③の次はテガララン。旧④・⑤は再編まで公開保留。各話の公開後にURL・日時を追記。キャプションは各画像の下からタグまで。価格・人物・旅程は創作。実在施設との提携なし。
+
+### バリ島編① いきなり大富豪！？
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/01.png)
+
+4人でインドネシアのバリ島に到着！✈️
+
+両替しただけで100万！ アナの太っ腹な宣言、何秒もつかな？💸
+
+💡宿代200万ルピア＝約17,600円、4人で割ると1人約4,400円（2026年12月28日時点、インドネシア銀行の参考レート）。実際の両替額は手数料などで変わります。
+
+📍旅メモ　ングラ・ライ国際空港の国際線到着エリアには両替所があります。赤い10万ルピア札10枚で100万ルピア。4人で一泊200万ルピアの部屋を割ると、ひとり50万ルピアです。作中の宿代は計算例です。
+
+次回、4人のヴィラにまさかの特典が！
+
+#世界の友だち #バリ島旅行 #インドネシア #海外旅行 #4コマ漫画
+
+出典 [インドネシア銀行・参考レート](https://www.bi.go.id/id/statistik/informasi-kurs/kurs-acuan-non-usd-idr/Default.aspx)・[インドネシア政府観光案内・紙幣の額面](https://www.indonesia.travel/id/en/general-information/currency)・[インドネシア銀行](https://www.bi.go.id/id/publikasi/peraturan/Pages/PBI_240822.aspx)・[空港施設案内](https://mail.bali-airport.com/en/shop-dine-directory/index/service-directory)
+
+### バリ島編② このプール、私たちだけ！？
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/02.png)
+
+バリ島初日、観光の予定はぎっしり。気づけばプールに夕日が映っていました。🌅
+
+📍旅メモ　ヴィラとは別荘のような宿泊施設。ジンバランには専用プール付きのヴィラも。予約時は客室の説明で「Private Pool」の表記、4人で泊まれる定員、税・サービス料込みの総額をチェック。
+
+宿で一日のんびりする派？ 明日は街歩きへ！
+
+#世界の友だち #バリ島旅行 #インドネシア #海外旅行 #4コマ漫画
+
+出典 [ジンバランの宿泊施設の例・AYANA](https://www.ayana.com/bali/ayana-villas/)
+
+### バリ島編③ 足元のお花は何？
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/03.png)
+
+2日目はウブド市場へ。アナが足元に見つけたのは、小さな花の器。ところで、その両手いっぱいのバッグはいつの間に？🌼
+
+📍旅メモ　チャナン・サリは、バリのヒンドゥー教のお供え物です。街歩きで見かけたら、動かさずそっとよけて。足元と進行方向の両方に気をつけよう。
+
+次はテガラランの絶景ブランコへ！
+
+#世界の友だち #バリ島旅行 #インドネシア #海外旅行 #4コマ漫画
+
+出典 [インドネシア政府観光案内・ウブド市場](https://www.indonesia.travel/de/en/destination/bali-nusa-tenggara/bali/7-top-places-to-go-shopping-in-bali)・[ジョグジャカルタ国立大学・供物の研究](https://eprints.uny.ac.id/66499/6/BAB%20V.pdf#page=50)
+
+<a id="bali04"></a>
+
+### バリ島編④ 地上45mのブランコ！？
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/04-tegalalang.png) ｜ [2枚目・料金比較](../../../workspace/output/agent/20261226-designer-world-friends/bali/04-prices.png) ｜ 投稿前チェック待ち・枠未指定
+
+ウブド市場の戦利品を抱えたアナと、絶景ブランコに挑むアリーナ。さくらが撮った一枚、景色は満点です😂
+
+📍2日目の午後はウブド市場から北へ。テガラランのTerrace River Pool Swingには、インドネシア政府観光案内によると最大で地上45mの高さを体験できるブランコも！みんなは目を開けていられそう？
+
+2枚目は周辺の別の5施設の料金目安です。45mの施設は料金未確認のため表に含めていません。入場料・衣装代・体験内容は施設ごとに異なります。予約時に総額を確認してね！
+
+次回はレンボンガン島でシュノーケリング！
+
+#世界の友だち #バリ島旅行 #テガララン #棚田 #4コマ漫画
+
+出典 [インドネシア政府観光案内](https://www.indonesia.travel/gb/en/travel-ideas/adventure/enjoy-the-magnificent-view-in-bali-with-these-10-instagrammable-swings)
+
+料金参考（2026年12月29日調査） [Bali Holiday Secrets](https://www.baliholidaysecrets.com/tegalalang-rice-terraces/)・[Aloha Ubud Swing](https://alohaubudswing.com/)・[インドネシア銀行 12月28日](https://www.bi.go.id/id/statistik/informasi-kurs/kurs-acuan-non-usd-idr/Default.aspx)
+
+<a id="bali05"></a>
+
+### バリ島編⑤ たった40分でこの海！？
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/05-lembongan.png) ｜ 投稿前チェック待ち・枠未指定
+
+白い砂浜から、エメラルドグリーン、そして深い青へ。「ずっとここにいたい」とつぶやいたアナが、浜辺で調べ始めたものは…？🤿
+
+3日目はサヌール港からレンボンガン島へ。Rocky Fast Cruiseの島東部行きは片道約35〜45分。便や海況によって変わるので、予約時に到着港と所要時間を確認してね。
+
+次回はマングローブの森へ！
+
+#世界の友だち #バリ島旅行 #レンボンガン島 #シュノーケリング #4コマ漫画
+
+出典 [Rocky Fast Cruise](https://rockyfastcruise.com/time-table/)
+
+### 旧バリ島編④ サングラスを狙う影！（保留）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/04.png)
+
+アナのサングラス、まさかのモデル交代。🕶️
+
+📍旅メモ　ウルワツ寺院ではサルが眼鏡などを持ち去る行動が研究されています。外せる小物は先にファスナー付きのバッグへ。取られた時は追いかけず係の人に相談を。
+
+旅の締めくくりは、夕日が映る砂浜へ。
+
+#世界の友だち #バリ島旅行 #インドネシア #海外旅行 #4コマ漫画
+
+出典 [英国王立協会誌・ウルワツのマカクの研究](https://doi.org/10.1098/rstb.2019.0677)
+
+### 旧バリ島編⑤ もう帰りたくない！（保留）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/05.png)
+
+旅の最後に決まったのは、帰りの予定より次の旅先でした。🌅
+
+📍旅メモ　ジンバラン湾はングラ・ライ国際空港から南へ車で約15分が目安。渋滞も考えて余裕を持って出発を。夕暮れの浜辺で魚介のグリルを楽しめます。
+
+4人に次に旅してほしい場所、コメントで教えてね！
+
+#世界の友だち #バリ島旅行 #インドネシア #海外旅行 #4コマ漫画
+
+出典 [インドネシア政府観光案内](https://www.indonesia.travel/in/en/destination/bali-nusa-tenggara/bali/bali---romantic-jimbaran-beach)
+
+<a id="comic18"></a>
+
+## 第18話 ブラジル「寿司、揚げるの！？」（投稿前チェック待ち）
+
+2026-12-28 12:30 JST 日本語版 @monotike 昼枠 ｜ [原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/18.png)
+
+### 投稿文
+
+🇧🇷「一口だけ」って言ったの、誰だっけ？🍣
+
+ブラジルで人気の「ホットロール」は、巻き寿司を揚げた一品。サーモンとクリームチーズを巻いて、パン粉をまとわせて揚げる「ホット・フィラデルフィア」が代表例です。
+
+さくらのように全部揚げてみたい？ それとも半分はそのまま残す？
+
+#世界の友だち #4コマ漫画 #ブラジル料理 #ホットロール #海外雑学
+
+### 出典
+
+[ミツカン すしラボ「ブラジルSUSHI探訪」](https://www.mizkan.co.jp/sushilab/kataru/world/c7.html)
+
+<a id="comic19"></a>
+
+## 第19話 スペイン「鐘の数だけ！？」
+
+2026-12-28 21:00 JST 日本語版 @monotike 第19話「鐘の数だけ！？」投稿前チェック待ち・公開保留。日報に08:30第12話、08:45ロシア編②（昼の記録内、URL未確認）、12:35第14話の記載あり。3本到達の可能性があり実績照合まで投稿しない。第17話は本日承認なし公開不可。
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/19.png)
+
+### 投稿文
+
+🍇 12粒でよかったのに、さくらの計算だと大皿が必要に…！
+
+スペインには、大みそかの深夜0時に時計の鐘が鳴るたび、ぶどうを1粒ずつ、計12粒食べて新年の幸運を願う風習があります。
+
+日本の除夜の鐘に合わせると、なんと9倍。さくら、その山盛りは4人でゆっくり分けようね😂
+
+みんなの家では年越しに何を食べる？
+
+#世界の友だち #4コマ漫画 #スペイン #年越し #海外文化
+
+### 出典
+
+[スペイン政府観光局](https://www.spain.info/en/discover-spain/new-years-eve-spain/) ／ [日本政府観光局](https://www.japan.travel/it/ita1/bloggiapponenikki/2021/il-capodanno-in-giappone-riti-e-tradizioni/)
+
+## 画像下部の豆知識（必須）
+
+今後の新作・改稿では画像下部（4コマ目の下、次回予告があればその上）に「豆知識」欄を必ず設ける。作品に関連する出典確認済みの知識を読みやすい太字で1〜2行にまとめ、画像内の表記・事実・見切れを制作時とMuseの投稿前チェックで確認する。 海外版は英語で「Fun Fact」とする。 バリ島編①にルピアの豆知識を追加。
+
+日本語版で外貨の金額が登場する回は、画像下部の豆知識に、オチや買い物に直結する作中の金額を「現地通貨の金額＝約○円（YYYY年M月D日時点）」と表示する。100円あたりの換算だけで済ませない。制作時に中央銀行等の最新公表レートで計算し、基準日・通貨単位・桁を確認する。投稿文には必要に応じて1人分も補足し、READMEに出典URLを記録する。金額がない回も文化の豆知識は必須。
+
+<a id="comic20"></a>
+
+## 第20話 オランダ「朝からチョコ！？」
+
+日本語版 @monotike 2026-12-29 08:22 JST 朝枠 第20話「朝からチョコ！？」投稿前チェック待ち ｜ [原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/20.png)
+
+### 投稿文
+
+🍞 ジャム派のさくらが、ひと口でチョコ派に。「もうちょっと」の量、合ってる？🍫
+
+オランダには、マーガリンを塗ったパンにハーゲルスラグ（Hagelslag）と呼ばれる粒チョコをのせる食べ方があります。マーガリンが粒をパンにくっつけてくれます。
+
+あなたならパンの上に何をのせる？
+
+#世界の友だち #4コマ漫画 #オランダ #世界の朝ごはん #ハーゲルスラグ
+
+### 出典
+
+[オランダ王国大使館 日本語資料 p.20](https://www.netherlandsandyou.nl/documents/d/japan-en/maak-kennis-met-nl_2026?download=true#page=20)
+
+<a id="comic21"></a>
+
+## 第21話 フィンランド「ぬれたまま収納！？」
+
+日本語版 @monotike 第21話「ぬれたまま収納！？」2026-12-29 12:30 JST 昼枠・投稿前チェック待ち ｜ [原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/21.png)
+
+### 投稿文
+
+🇫🇮 洗いたてのお皿を、拭かずに戸棚へ。水はどこに行くの？💧
+
+フィンランドのキッチンで見かける水切り戸棚は、底が網状。食器を立てると、水滴がそのまま下のシンクに落ちます。
+
+皿拭き係のさくら、これで休めると思ったら…🧽
+
+みんなの家では、洗った食器をどこで乾かしてる？
+
+#世界の友だち #4コマ漫画 #フィンランド #北欧の暮らし #海外雑学
+
+### 出典
+
+[Finland Toolbox・フィンランドの生活の工夫](https://toolbox.finland.fi/wp-content/uploads/sites/2/TF-inventive-vL1_5.pdf#page=2) ／ [水切り戸棚の構造](https://en.wikipedia.org/wiki/Dish_drying_cabinet)
+
+<a id="hawaii01"></a>
+
+## ハワイ編① ハワイで1万円！バーガー4人分、足りる？
+
+国内版 @monotike ｜ 2026-12-30 08:22 JST 朝枠・公開承認済み。Muse担当。保留解除。重複確認後に通常の12秒リールで1回のみ公開しURLを記録。旧01.pngは使用しない。
+[承認版PNG](../../../workspace/output/agent/20261226-designer-world-friends/hawaii/01-final.png)
+
+バリ島で「次も私のおごり！」と宣言したアナ。ワイキキで予算1万円、バーガー4人分は足りる？🍔
+
+📍旅メモ｜Duke’s WaikikiのマンゴーBBQベーコンバーガーはポテト付きで1人24.50ドル。4人で98ドル、1ドル160円で試算すると15,680円。税・チップ・飲み物は別です。旅行前の予算メモに保存してね🌺
+
+みんななら4等分する？ それとも割り勘にする？ 次の旅もフォローして見てね！
+
+#世界の友だち #ハワイ旅行 #ワイキキ #海外旅行 #4コマ漫画
+
+[店舗メニュー](https://www.dukeswaikiki.com/wp-content/uploads/2026/02/26_TS_DW_Vinyl-Lunch_JAN20_11x16.pdf#page=2)
+
+<a id="bali07"></a>
+
+## バリ島編⑦ 4人で40万ルピア！？（最終話）
+
+[原寸PNG](../../../workspace/output/agent/20261226-designer-world-friends/bali/07.png) ｜ 投稿前チェック待ち・枠未指定（Museは「旅費も？」で終わる修正版を使用。旧版は使用しない）
+
+「最後の夜は私のおごり！」バリ島で4人の晩ごはん。伝票に並んだ405,000の数字、円に直すといくらだと思う？🌴
+
+サヌールのSEJAの例。ナシゴレン75,000、鶏のグリル95,000、ナシチャンプル110,000、焼きエビ125,000ルピア。料理だけで約3,570円、1人平均約900円（税・サービス料・飲み物別）。
+
+#世界の友だち #バリ島旅行 #サヌール #海外グルメ #4コマ漫画
+
+[SEJA](https://sejasanur.com/wp-content/uploads/2025/04/Dinner-Menu_3_compressed.pdf) ｜ [インドネシア銀行 2026年12月28日 100円＝11,346.90ルピア](https://www.bi.go.id/id/statistik/informasi-kurs/kurs-acuan-non-usd-idr/Default.aspx)
