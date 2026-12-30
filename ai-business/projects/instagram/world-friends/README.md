@@ -846,3 +846,6 @@ Instagram用に同じ4人の友達が登場する縦長4コマを連載する企
 #世界の友だち #イタリア旅行 #ナポリ #ピザ #海外旅行
 
 出典：[ナポリ本店メニュー](https://www.damichele.net/menu/sede_napoli/menu%20Napoli.pdf)・[恵比寿店メニュー](https://damichele.jp/menu.pdf#page=2)・[日本銀行12月29日](https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261229.pdf)。会話・店舗描写は創作、提携なし。
+
+## 23:17〜23:19 JST 公開実績照合
+Muse取得の[全社日報](../../../reports/daily/2026-12-30.md)を出典に照合済み。ハワイ② [公開](https://www.instagram.com/reel/Dhj6DkBTkLD/) 12/30 14:31 JST、完結コナ版 [公開](https://www.instagram.com/reel/DhkNo9TOtTO/) 17:22 JST、JP-ITALY-001 [公開](https://www.instagram.com/reel/Dhkh3p8vHmI/) 20:19 JST。再投稿不要。イタリアの日時/URL/初動測定を[投稿ID](posts/JP-ITALY-001/post.json)と[CSV](reports/post-metrics.csv)へ紐付け。実尺未確認。個別分析は[日報](reports/2026-12-30.md)参照。

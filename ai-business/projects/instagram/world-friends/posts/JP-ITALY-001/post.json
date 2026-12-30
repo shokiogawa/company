@@ -5,7 +5,7 @@
   "language": "ja",
   "country": "イタリア",
   "title": "日本で1枚2,650円！ 本場のピザ1人前いくら？",
-  "status": "approved_pending_publication",
+  "status": "published",
   "approved_at_jst": "2026-12-30T19:59:07+09:00",
   "asset": {
     "path": "ai-business/workspace/output/agent/20261226-designer-world-friends/italy/02-pizza-one-person-final.png",
@@ -25,10 +25,11 @@
     "account": "@monotike",
     "planned_format": "reel",
     "planned_duration_seconds": 12,
-    "published_url": null,
-    "published_at_jst": null,
+    "published_url": "https://www.instagram.com/reel/Dhkh3p8vHmI/",
+    "published_at_jst": "2026-12-30T20:19:00+09:00",
     "actual_duration_seconds": null,
-    "video_asset": null
+    "video_asset": null,
+    "receipt_source": "ai-business/reports/daily/2026-12-30.md#2026-12-30-2317時点-全データ一覧 (Muse reports instagram-cli posts/insights-media; timestamp minute precision)"
   },
   "metrics_file": "ai-business/projects/instagram/world-friends/reports/post-metrics.csv"
 }

@@ -6,16 +6,16 @@
 
 |PARENTING ID・資料|状態|公開日 JST|
 |---|---|---|
-|[001 胎児10選](experiments/2026-12-29-fetal-facts-10/README.md)|公開済み・URL未記録|2026-12-29|
+|[001 胎児10選](experiments/2026-12-29-fetal-facts-10/README.md)|[公開済み](https://www.instagram.com/reel/DhhlbwtM8ig/)|2026-12-29 16:52 JST|
 |[002 スマホと親子の中断](experiments/2026-12-29-parental-interruptions/README.md)|[公開済み](https://www.instagram.com/reel/DhhvQMbskMg/)|2026-12-29|
 |[003 抱き歩き](experiments/2026-12-29-infant-cry-carrying/README.md)|[公開済み](https://www.instagram.com/reel/DhiLx3ePa-a/)|2026-12-29|
 |[004 いつもの歌](experiments/2026-12-29-familiar-songs/README.md)|未承認|—|
-|[005 新生児10選](experiments/2026-12-29-newborn-facts-10/README.md)|公開済み・URL未記録|2026-12-29|
+|[005 新生児10選](experiments/2026-12-29-newborn-facts-10/README.md)|[公開済み](https://www.instagram.com/reel/Dhh_ahcuKE4/)|2026-12-29 20:39 JST|
 |[006 胎児10選 Part 2 v4](experiments/2026-12-29-fetal-facts-10-part2/README.md)|[公開済み](https://www.instagram.com/reel/DhjaVTYupDh/)|2026-12-30 09:54 JST|
  
-|[007 生後1〜4か月 実践5選](experiments/2026-12-30-infant-1-4-months-10/README.md)|Muse集計で公開報告あり・URL/日時照合待ち（再投稿禁止）|—|
-|[008 生後6〜9か月 雑学10選](experiments/2026-12-30-infant-6-9-months-10/README.md)|短文v3公開承認済み・Muse投稿前チェック待ち・未公開（旧v2保留）|—|
-|[009 生後6〜9か月 実践5選](experiments/2026-12-30-infant-6-9-months-practical-5/README.md)|実践5選v1公開承認済み・23時枠依頼・公開未確認|—|
+|[007 生後1〜4か月 実践5選](experiments/2026-12-30-infant-1-4-months-10/README.md)|[公開済み](https://www.instagram.com/reel/Dhj9zPcMvSO/)|2026-12-30 15:04 JST|
+|[008 生後6〜9か月 雑学10選](experiments/2026-12-30-infant-6-9-months-10/README.md)|[公開済み](https://www.instagram.com/reel/DhkwkvXsl_3/)（旧v2保留）|2026-12-30 22:28 JST|
+|[009 生後6〜9か月 実践5選](experiments/2026-12-30-infant-6-9-months-practical-5/README.md)|23時枠保留・次時刻承認待ち・未公開|—|
 
 初回照合は[日報](reports/2026-12-29.md)とMuseの2026-12-29 23:12 JST集計（胎児10選・スマホ・新生児10選・抱き歩きの4本）。旧版の企画書より公開実績を優先。下の番号は台帳内の識別子。文言は要約。
 
