@@ -1,7 +1,7 @@
-# PARENTING-007 実用版5選（原稿候補・画像未生成・公開不可）
-2026-12-30 14:40 JST オーナー依頼「雑学10選を並べて実用的に使う方法とその効果を記載…5選とかにしてもいい」。既存v3の別構成案。同じ内容の別投稿として無断で出さない。原稿確認後に画像を生成し、最終承認を経る。
+# PARENTING-007 実用版5選（実用版画像完成・確認待ち・公開不可）
+2026-12-30 14:40 JST オーナー依頼「雑学10選を並べて実用的に使う方法とその効果を記載…5選とかにしてもいい」。既存v3の別構成案。同じ内容の別投稿として無断で出さない。14:42 JST オーナーが画像制作と実践的タイトルを希望。画像制作済み。最終画像承認は別途確認。
 
-## 生後1〜4か月｜赤ちゃんの成長を支える5つの関わり方
+## 生後1〜4か月 赤ちゃんの発達を支える パパママができること5選
 1. 笑顔の人の顔は覚えやすい
    - 実践：抱っこしながら笑顔で話しかける。
    - 効果：3か月児の実験では無表情より笑顔の顔をよく認識できた。[Turati et al. (2011)](https://pubmed.ncbi.nlm.nih.gov/32693495/)。**研究内の結果**。笑顔で話す家庭での効果を直接検証したものではない。
@@ -20,3 +20,45 @@
 
 ## 全体の出典と表現
 [CDC 2か月](https://www.cdc.gov/act-early/milestones/2-months.html)、[CDC 4か月](https://www.cdc.gov/act-early/milestones/4-months.html)、[WHO育児指針](https://www.ncbi.nlm.nih.gov/books/NBK555069/)。親子の応答・遊びを勧めるが、発達時期には個人差があり、能力アップの保証はしない。実験結果、別月齢の実証、公的推奨、考察を区別し、画像の各項目内に出典・対象時期・効果の種別を明示する。親は性別で役割を固定しない。赤ちゃんの様子を見ながら短時間で楽しむ。
+
+## 画像（最新版候補）
+[practical-five-v1.png](practical-five-v1.png)（原寸2:3 PNG、実践・効果色分け、出典・月齢・根拠種別・5項目を目視確認。9:16に余白補完し、UIから安全領域を確保）。既存10選draft/v2/v3は保留・同時公開しない。画像の最終確認待ち。
+
+## キャプション案
+パパもママも今日からできる、赤ちゃんとの関わり方5選🦦。遊びのなかで、赤ちゃんの反応に応える機会をつくろう。①③は実験結果、②は生後6か月以降に実施した別月齢の介入研究。④⑤はCDCが推奨する遊びから紹介。発達には個人差があり、家庭での実践が同じ結果を保証する内容ではありません。出典は上記の各資料。家族と一緒に見返してね。 #育児雑学 #育児 #赤ちゃんのいる生活 #パパ育児 #ママ育児
+
+## 生成プロンプト
+```
+Japanese polished Instagram educational infographic in portrait. Use the attached approved 10-fact poster as brand STYLE reference only, not content. Same warm ivory lightly textured paper, dark chocolate brown very legible Japanese, mint and terracotta, parent/child otter brand illustration in header, 5 vertically separated generous rows (not 10). Larger font, clear hierarchy: each row has terracotta circle 01-05, bold conclusion headline, two distinct color-labeled lines "実践" (mint) and "効果" (peach) with text exactly as below, and one small simple relevant illustration of a father or mother and baby at right. Use the practical title exactly:
+「生後1〜4か月」
+「赤ちゃんの発達を支える」
+「パパママができること5選」
+Text (verbatim; do not invent):
+01 笑顔の人の顔は覚えやすい
+実践　抱っこしながら笑顔で話しかける
+効果　3か月児は無表情より笑顔の顔をよく認識（実験①）
+
+02 赤ちゃんも声で会話する
+実践　「あー」に返事をして次の声を待つ
+効果　6か月以降の会話介入で18か月時の言語発達が改善（研究②）
+
+03 言葉は物の分類を助ける
+実践　絵本を見ながら物の名前を伝える
+効果　3〜4か月児は言葉を聞くと物を分類しやすくなった（実験③）
+
+04 色や物の動きに気づく
+実践　月齢に合った色のある玩具をゆっくり動かす
+効果　物を目で追う経験になる（CDC推奨）
+
+05 足の動きと結果を結びつけられる
+実践　安全な場所で見守りながら自由に手足を動かす
+効果　自分の体や周囲を探索する機会になる（CDC推奨）
+
+Footer exact text in readable clean type:
+「①Turatiら（2011）PMID 32693495　②Ferjan Ramírezら（2020）PMID 32015127」
+「③Ferryら（2010）PMID 20438453　④⑤米国CDC（2・4か月）」
+「①③は実験結果、②は別月齢の介入研究、④⑤は公的な推奨。」
+「発達には個人差があります。無理なく遊びとして楽しもう。」
+「@kosod_zatugaku」
+Ensure ALL text complete, correct exact age and numbers, generous safe margins. Do not show a cord, tether, unmonitored infant, unsafe objects, or a baby sitting unsupported; hold infant safely with head support. For 05 depict happy infant on back on flat mat with adult nearby. For 01/02/03 show alternating dads and moms with infants (no gender stereotype). No fear, no promise of faster development, no extra claims. Use 5 only, readable distinct content labels, polished friendly visuals not overly busy.
+```

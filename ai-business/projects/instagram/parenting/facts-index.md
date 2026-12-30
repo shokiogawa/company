@@ -13,7 +13,7 @@
 |[005 新生児10選](experiments/2026-12-29-newborn-facts-10/README.md)|公開済み・URL未記録|2026-12-29|
 |[006 胎児10選 Part 2 v4](experiments/2026-12-29-fetal-facts-10-part2/README.md)|[公開済み](https://www.instagram.com/reel/DhjaVTYupDh/)|2026-12-30 09:54 JST|
  
-|[007 生後1〜4か月10選](experiments/2026-12-30-infant-1-4-months-10/README.md)|v3全項目修正済み・draft/v2利用禁止・Muse共有対象・未公開|—|
+|[007 生後1〜4か月10選](experiments/2026-12-30-infant-1-4-months-10/README.md)|実用版5選画像確認待ち・10選v3保留・未公開|—|
 
 初回照合は[日報](reports/2026-12-29.md)とMuseの2026-12-29 23:12 JST集計（胎児10選・スマホ・新生児10選・抱き歩きの4本）。旧版の企画書より公開実績を優先。下の番号は台帳内の識別子。文言は要約。
 
