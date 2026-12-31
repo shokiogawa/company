@@ -1,6 +1,6 @@
 # PARENTING-010 生後0〜3か月 泣く前に気づきたい 赤ちゃんの5つのサイン
 
-- 2026-12-31 11:06 JST オーナー「オケ日本はそれで、育児つくって」画像制作承認。公開承認・Museへの依頼なし。
+- 2026-12-31 11:06 JST オーナー「オケ日本はそれで、育児つくって」画像制作承認。この時点では公開未承認。
 - [v2画像](infant-cues-five-v2.png)（1024×1536、blob 048de29a43eb9e95b1249e1e953c07d63c37f6a9）、[実使用プロンプト](image-prompt-v2.md)。旧10選/実践5選共通プロンプトは上書きしない。公開前は9:16へ余白を追加し、文字・注記・UI安全領域を確認。
 - 12/31朝のデータ：実用5選007 16.9hで14,124 Views・平均23秒、008 9.5hで1,721・平均12秒。早期月齢×応答的な日常実践の保存・フォロー転換を仮説として検証。同じ経過（24h/72h/7d）でViews/Skip/平均視聴/実尺/Saves/Follows/Reposts/Reachを記録、因果は断定しない。009比較も別IDで継続。
 
@@ -20,3 +20,6 @@
 出典（公的な目安）：米国CDC（①②） https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html ／米国小児科学会（③） https://www.healthychildren.org/english/ages-stages/baby/pages/states-of-consciousness-in-newborns.aspx ／英国NHS（④⑤） https://www.nhs.uk/best-start-in-life/baby/baby-basics/bonding-with-your-baby/understanding-your-baby/ ／こども家庭庁（安全な睡眠） https://www.cfa.go.jp/policies/boshihoken/kenkou/sids/ 
 ※個人差があり、単独のサインで断定せず、実践で同じ効果を保証するものではありません。
 #育児雑学 #新生児 #赤ちゃん #生後0ヶ月 #子育て
+
+## 11:37 JST 昼枠の公開承認
+オーナー「おけ、昼に投稿しよう」「museに伝えて」。2026-12-31昼枠（12:00 JST以降）、@kosod_zatugaku に v2 を20秒リールで1回だけ、Museが投稿。前回009は09:57 JST。最低2時間間隔、当日枠・投稿済み確認など既存制限を守る。公開URLと実績未確認。

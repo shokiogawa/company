@@ -5,8 +5,8 @@
   "language": "ja",
   "country": "イギリス",
   "title": "いつものランチ、4人で約1万4千円！？ 何を食べたの？",
-  "status": "draft_pending_owner_approval",
-  "approved_at_jst": null,
+  "status": "approved_pending_muse_publication",
+  "approved_at_jst": "2026-12-31T11:37:34+09:00",
   "asset": {
     "path": "ai-business/workspace/output/agent/20261226-designer-world-friends/uk/02-curry-layla-debranded-v2-draft.png",
     "git_blob_sha": "856e0456af8f145031095d7082feef2781b0b8cf"
@@ -28,7 +28,10 @@
     "published_url": null,
     "published_at_jst": null,
     "actual_duration_seconds": null,
-    "video_asset": null
+    "video_asset": null,
+    "requested_slot_jst": "2026-12-31T12:00:00+09:00",
+    "publisher": "Muse",
+    "approval": "オーナー「おけ、昼に投稿しよう」「museに伝えて」(11:37 JST)。昼枠各1回。公開確認前に公開済みへ変更しない。"
   },
   "metrics_file": "ai-business/projects/instagram/world-friends/reports/post-metrics.csv",
   "superseded_assets": [
