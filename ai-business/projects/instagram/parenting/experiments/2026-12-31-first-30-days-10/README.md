@@ -1,5 +1,5 @@
 # PARENTING-011 生まれて最初の30日 赤ちゃんの体の変化10選
-18:08 JST オーナー制作承認。画像v1、PNG1024×1536 [画像](first-30-days-ten-v1.png) blob 0f3f04f407863c2a48e756648626cdee5bfa9bad。 [実験](experiment.md) [実使用プロンプト](image-prompt-v1.md)。公開・予約・Muse依頼未承認。台帳既出事実との重複を照合。動画は20秒を候補、9:16余白追加・クロップしない、字幕と安全注記を残す。
+18:08 JST オーナー制作承認。画像v1、PNG1024×1536 [画像](first-30-days-ten-v1.png) blob 0f3f04f407863c2a48e756648626cdee5bfa9bad。 [実験](experiment.md) [実使用プロンプト](image-prompt-v1.md)。18:39 JST オーナーがこのv1のMuse投稿を承認（公開未確認）。台帳既出事実との重複を照合。動画は20秒を候補、9:16余白追加・クロップしない、字幕と安全注記を残す。
 
 ## 本文
 生まれて最初の30日
@@ -44,3 +44,7 @@
 ⑤ AAP: https://www.healthychildren.org/English/ages-stages/baby/Pages/How-Active-is-Your-Baby.aspx （09）
 安全注記: https://www.cfa.go.jp/policies/boshihoken/kenkou/sids/
 12/31確認。AAP身長3.8〜5cmは範囲で、数学的平均とせず目安に修正。
+
+## 公開承認
+2026-12-31 18:39 JST オーナー「おけ、museに投稿させよう」：直前に提示したJP-VN-001・PARENTING-011の各v1のみ、今夜Museによる公開を承認。
+公開前に対象アカウント・画像SHA・キャプションと出典・既存公開/予約の重複なし・直前投稿から2時間以上・当日各3本以内を確認。条件未達なら保留し報告。公開後URL、公開JST、実尺、キャプション確認と24h/72h/7d計測。

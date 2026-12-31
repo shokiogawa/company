@@ -5,8 +5,8 @@
   "language": "ja",
   "country": "ベトナム",
   "title": "4人で24万ドン！？ ランチ代、足りる？",
-  "status": "draft_pending_owner_approval",
-  "approved_at_jst": null,
+  "status": "approved_for_muse_publication",
+  "approved_at_jst": "2026-12-31T18:39:39+09:00",
   "asset": {
     "path": "ai-business/workspace/output/agent/20261226-designer-world-friends/vietnam/01-pho-ana.png",
     "git_blob_sha": "253d962ed9891d87e7dc9ba61d813733f6e926bf"
@@ -29,5 +29,6 @@
     "actual_duration_seconds": null,
     "video_asset": null
   },
-  "metrics_file": "ai-business/projects/instagram/world-friends/reports/post-metrics.csv"
+  "metrics_file": "ai-business/projects/instagram/world-friends/reports/post-metrics.csv",
+  "approval_scope": "JP-VN-001 v1 only; Muse publisher; preflight required"
 }
