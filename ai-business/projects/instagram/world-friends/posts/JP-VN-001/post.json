@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "post_id": "JP-VN-001",
+  "account": "@monotike",
+  "language": "ja",
+  "country": "ベトナム",
+  "title": "4人で24万ドン！？ ランチ代、足りる？",
+  "status": "draft_pending_owner_approval",
+  "approved_at_jst": null,
+  "asset": {
+    "path": "ai-business/workspace/output/agent/20261226-designer-world-friends/vietnam/01-pho-ana.png",
+    "git_blob_sha": "253d962ed9891d87e7dc9ba61d813733f6e926bf"
+  },
+  "prompt": {
+    "file": "ai-business/projects/instagram/world-friends/posts/JP-VN-001/prompt-v1.md",
+    "template_path": "ai-business/projects/instagram/world-friends/prompts/domestic-price-hook-rotation.md",
+    "reference_git_blob_sha": "856e0456af8f145031095d7082feef2781b0b8cf",
+    "variant": "H-JP-04 アナ左固定・3コマ目のみ青ざめ・大額VND→円安値"
+  },
+  "experiment": "ai-business/projects/instagram/world-friends/posts/JP-VN-001/experiment.md",
+  "caption": "🇻🇳 ハノイの牛肉フォー、4人で24万ドン！？ 額面の大きさに驚いたアナ。日本円にすると4人で約1,500円🍜。\n\n📍旅メモ：ハノイ観光案内の夜フォー紹介にある5〜6万VNDの上限6万VNDを1人分の例に設定。4人24万VND、12/24〜30ベトナム中央銀行参考クロスで1円≒159.10VNDとして計算すると1人約377円、4人約1,508円。店舗・注文・時期・為替・手数料によって異なる価格例であり、国平均ではありません。会話・店内描写は創作、提携なし。\n#世界の友だち #ベトナム旅行 #ハノイ #フォー #4コマ漫画\n出典（12/31確認）：https://visithanoi.hanoi.gov.vn/kham-pha/mon-ngon/hang-chieu-night-pho と https://sbv.gov.vn/vi/t%E1%BB%B7-gi%C3%A1",
+  "publication": {
+    "platform": "instagram",
+    "account": "@monotike",
+    "planned_format": "reel",
+    "planned_duration_seconds": 12,
+    "published_url": null,
+    "published_at_jst": null,
+    "actual_duration_seconds": null,
+    "video_asset": null
+  },
+  "metrics_file": "ai-business/projects/instagram/world-friends/reports/post-metrics.csv"
+}
