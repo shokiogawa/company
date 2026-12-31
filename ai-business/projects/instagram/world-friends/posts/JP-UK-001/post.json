@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "post_id": "JP-UK-001",
+  "account": "@monotike",
+  "language": "ja",
+  "country": "イギリス",
+  "title": "いつものランチ、4人で約1万4千円！？ 何を食べたの？",
+  "status": "draft_pending_owner_approval",
+  "approved_at_jst": null,
+  "asset": {
+    "path": "ai-business/workspace/output/agent/20261226-designer-world-friends/uk/01-coco-curry-layla-draft.png",
+    "git_blob_sha": "801f2d27cf1ed2a7cbd523fa618fa96c3b512941"
+  },
+  "prompt": {
+    "file": "ai-business/projects/instagram/world-friends/posts/JP-UK-001/prompt.md",
+    "template_path": "ai-business/projects/instagram/world-friends/prompts/domestic-price-hook-rotation.md",
+    "template_git_blob_sha": "f4645cd7b5f3c0d5e2d168ddfad170979740fe7e",
+    "reference_asset_path": "ai-business/workspace/output/agent/20261226-designer-world-friends/switzerland/05-cheese-fondue-alina-v3-draft.png",
+    "reference_git_blob_sha": "73e7796e66a315eb20c75547ee6df8a2d68d1426",
+    "variant": "J1 3本目、エジプトのライラ左固定、自然な冒頭→価格比較→3コマ目のみ青ざめ→辛さと値段のオチ。単体完結。"
+  },
+  "caption": "🇬🇧 ロンドンで日本の味が恋しくなった4人。いつものカツカレーが4人で約1万4千円！？ 🍛\n\n📍旅メモ｜英国ココイチ公式メニューのPork Katsu Curryは£16.90、標準ライス250g。日本公式のロースカツカレーは税込1,055円（標準ライス300g、東京・神奈川・大阪等の表示価格）。ECB 2026/12/29のEUR/JPY 173.57とEUR/GBP 0.83415から£1≒208.08円。英国1人約3,517円、4人約14,066円を、漫画では単価約3,520円×4＝約14,080円と丸めて表示。日本4人4,220円。両店の量・条件は異なり、店舗ごとの価格差あり。メニュー価格のみで、別途サービス料・飲み物・決済手数料は含まない。国平均ではありません。\n\nみんなならロンドンで注文する？\n#世界の友だち #イギリス旅行 #ロンドン #海外の物価 #4コマ漫画\n\n出典（12/31確認）：https://ichibanya.uk/menu/ https://ichibanya.uk/how-to-order/ https://www.ichibanya.co.jp/menu/detail.html?id=1946 https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261229.pdf 登場人物・会話・店内描写は創作、提携なし。",
+  "publication": {
+    "platform": "instagram",
+    "account": "@monotike",
+    "planned_format": "reel",
+    "planned_duration_seconds": 12,
+    "published_url": null,
+    "published_at_jst": null,
+    "actual_duration_seconds": null,
+    "video_asset": null
+  },
+  "metrics_file": "ai-business/projects/instagram/world-friends/reports/post-metrics.csv"
+}
