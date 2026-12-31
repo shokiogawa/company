@@ -1,0 +1,1050 @@
+{
+  "meta": {
+    "retrieved_at": "2026-12-31T20:57+09:00/2026-12-31T21:00+09:00",
+    "window": "2026-12-01..2026-12-31",
+    "source": "instagram-cli account-search/profile/posts/analytics-competitors/analytics-metric-cards/analytics-follower-count-delta/analytics-top-post",
+    "own_account": "monotike_fo",
+    "analytics_competitors_result": "0 candidates",
+    "rate_limit_429": false,
+    "notes": [
+      "views = reel play_count; carousel views not retrieved",
+      "saves/shares/per-post follows/audience demographics for other accounts: not retrieved",
+      "post times are as returned; analytics-top-post displays PT, so interpret with care",
+      "faceless confirmed only where format is stated in bio/caption; otherwise unverified"
+    ]
+  },
+  "accounts": [
+    {
+      "rank": 1,
+      "username": "japanesemanners101",
+      "name": "Japanese Manners 101 🇯🇵",
+      "url": "https://www.instagram.com/japanesemanners101/",
+      "followers": 253,
+      "post_count": 8,
+      "profile_summary": "Satire etiquette lessons, bilingual JP/EN captions, no link",
+      "format": "voxel/3D animation comedy reels 55-92s",
+      "faceless": "confirmed by stated format",
+      "follower_delta_30d": 90,
+      "growth_display": "Follower count is up 55.2% over the past 30 days",
+      "metric_cards": {
+        "posts_30d": 8,
+        "avg_likes": 1881.8,
+        "avg_comments": 17.6,
+        "posts_per_week": 1.9
+      },
+      "recent_30d_totals_retrieved": {
+        "posts": 8,
+        "views": 835423,
+        "likes": 15054,
+        "comments": 141
+      },
+      "hook_pattern": "everyday scene + absurd etiquette reversal; dialogue cold open",
+      "cta_pattern": "almost no follow/save/question CTA in captions",
+      "follow_reason_inferred": "repeatable absurd etiquette series (inference)",
+      "posts": [
+        {
+          "date_returned": "2026-12-30 01:00:30",
+          "url": "https://www.instagram.com/reel/DhkR33DqZUP/",
+          "views_play_count": 156603,
+          "likes": 2895,
+          "comments": 21,
+          "theme": "New Year convenience store regular, eerie punchline"
+        },
+        {
+          "date_returned": "2026-12-29 03:51:04",
+          "url": "https://www.instagram.com/reel/Dhh_sKbquE7/",
+          "views_play_count": 46449,
+          "likes": 587,
+          "comments": 5,
+          "theme": "stranger corrects your train stop"
+        },
+        {
+          "date_returned": "2026-12-19 02:19:56",
+          "url": "https://www.instagram.com/reel/DhIGHzrqdhv/",
+          "views_play_count": 19555,
+          "likes": 379,
+          "comments": 3,
+          "theme": "elevator after-you loop ends in marriage"
+        },
+        {
+          "date_returned": "2026-12-16 00:22:12",
+          "url": "https://www.instagram.com/reel/DhAKKCdKxQx/",
+          "views_play_count": 11660,
+          "likes": 174,
+          "comments": 1,
+          "theme": "onsen towel forgotten, marker mosaic"
+        },
+        {
+          "date_returned": "2026-12-14 18:52:13",
+          "url": "https://www.instagram.com/reel/Dg8_eqEqpxF/",
+          "views_play_count": 22279,
+          "likes": 569,
+          "comments": 4,
+          "theme": "restroom queue etiquette, pitch a tent"
+        },
+        {
+          "date_returned": "2026-12-13 01:19:47",
+          "url": "https://www.instagram.com/reel/Dg4iPqSKWrJ/",
+          "views_play_count": 429152,
+          "likes": 5451,
+          "comments": 48,
+          "theme": "buying condoms etiquette parody; coauthor mosimo.bot per analytics-top-post"
+        },
+        {
+          "date_returned": "2026-12-11 22:16:40",
+          "url": "https://www.instagram.com/reel/Dg1o2aQq0xP/",
+          "views_play_count": 102123,
+          "likes": 3839,
+          "comments": 48,
+          "theme": "smelly toilet stall, call a tow truck"
+        },
+        {
+          "date_returned": "2026-12-10 00:40:50",
+          "url": "https://www.instagram.com/reel/DgwvfQbqKqT/",
+          "views_play_count": 47602,
+          "likes": 1160,
+          "comments": 11,
+          "theme": "wrong restroom etiquette"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "username": "why__japan_",
+      "name": "Why Japan | Japan Explained",
+      "url": "https://www.instagram.com/why__japan_/",
+      "followers": 3213,
+      "post_count": 21,
+      "verified": true,
+      "profile_summary": "Japanese local explains everyday Japan in English; business DM",
+      "format": "reels + carousel",
+      "faceless": "unverified",
+      "follower_delta_30d": 697,
+      "growth_display": "Follower count is up 27.7% over the past 30 days",
+      "metric_cards": {
+        "posts_30d": 7,
+        "avg_likes": 81.9,
+        "avg_comments": 0.6,
+        "posts_per_week": 1.6
+      },
+      "recent_30d_totals_retrieved": {
+        "posts": 7,
+        "reel_views": 13657,
+        "carousel_views": "not retrieved",
+        "likes": 573,
+        "comments": 4
+      },
+      "hook_pattern": "number lists, questions, save-worthy travel info",
+      "cta_pattern": "save/share/follow/binary question",
+      "follow_reason_inferred": "hidden stories behind everyday Japan (stated in captions)",
+      "posts": [
+        {
+          "date_returned": "2026-12-30 07:02:49",
+          "url": "https://www.instagram.com/p/Dhk7cj3GH-X/",
+          "views_play_count": null,
+          "likes": 2,
+          "comments": 0,
+          "theme": "5 lies I told myself in Japan (carousel)"
+        },
+        {
+          "date_returned": "2026-12-29 16:59:17",
+          "url": "https://www.instagram.com/reel/DhjaxdAJHfL/",
+          "views_play_count": 1554,
+          "likes": 32,
+          "comments": 2,
+          "theme": "5 Kansai cities, 5 local dishes"
+        },
+        {
+          "date_returned": "2026-12-29 06:01:44",
+          "url": "https://www.instagram.com/reel/DhiPmSmpYPw/",
+          "views_play_count": 1861,
+          "likes": 79,
+          "comments": 0,
+          "theme": "3 remote islands trip"
+        },
+        {
+          "date_returned": "2026-12-20 07:44:45",
+          "url": "https://www.instagram.com/reel/DhLQOaBpYPz/",
+          "views_play_count": 598,
+          "likes": 22,
+          "comments": 0,
+          "theme": "manhole cover art"
+        },
+        {
+          "date_returned": "2026-12-19 21:14:41",
+          "url": "https://www.instagram.com/reel/DhKHewLJbJ5/",
+          "views_play_count": 374,
+          "likes": 7,
+          "comments": 1,
+          "theme": "QR codes invented in Japan 1994"
+        },
+        {
+          "date_returned": "2026-12-10 07:24:10",
+          "url": "https://www.instagram.com/reel/Dgxd616RK6V/",
+          "views_play_count": 6903,
+          "likes": 408,
+          "comments": 1,
+          "theme": "what Japan must feel like, game-like spots"
+        },
+        {
+          "date_returned": "2026-12-10 06:51:51",
+          "url": "https://www.instagram.com/reel/DgxaMiFxztn/",
+          "views_play_count": 2367,
+          "likes": 23,
+          "comments": 0,
+          "theme": "New Year closures warning"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "username": "shikumi.japan",
+      "name": "Shikumi | Japan explained",
+      "url": "https://www.instagram.com/shikumi.japan/",
+      "followers": 1595,
+      "post_count": 42,
+      "verified": true,
+      "profile_summary": "history/culture/everyday Japan explained; free Japanese-learning app link",
+      "format": "reels 40-63s, first-person + sources cited",
+      "faceless": "unverified",
+      "follower_delta_30d": 457,
+      "growth_display": "Follower count is up 40.2% over the past 30 days",
+      "follower_daily_spikes": [
+        {
+          "date": "2026-12-18",
+          "change": 205
+        },
+        {
+          "date": "2026-12-19",
+          "change": 159
+        }
+      ],
+      "metric_cards": {
+        "posts_30d": 17,
+        "avg_likes": 384.1,
+        "avg_comments": 1.1,
+        "posts_per_week": 4
+      },
+      "recent_30d_totals_retrieved": {
+        "posts": 17,
+        "views": 452521,
+        "likes_posts_value": 1315,
+        "comments": 19,
+        "note": "metric-cards avg_likes 384.1 does not reconcile with posts likes total; both recorded, cause unverified"
+      },
+      "hook_pattern": "news/alerts, rule changes, big numbers, why-questions",
+      "cta_pattern": "save, send to a friend, follow, app link",
+      "follow_reason_inferred": "Japan you won't find in a guidebook; money math done for you (stated in captions)",
+      "posts": [
+        {
+          "date_returned": "2026-12-31 03:00:12",
+          "url": "https://www.instagram.com/reel/DhnEdDWxPnr/",
+          "views_play_count": 1817,
+          "likes": 10,
+          "comments": 0,
+          "theme": "Kabukicho tout warning cards, 340M yen losses"
+        },
+        {
+          "date_returned": "2026-12-30 03:46:55",
+          "url": "https://www.instagram.com/reel/DhdvHZ0xh3Y/",
+          "views_play_count": 18589,
+          "likes": 10,
+          "comments": 0,
+          "theme": "Shibuya countdown cancelled, New Year closures"
+        },
+        {
+          "date_returned": "2026-12-28 08:46:12",
+          "url": "https://www.instagram.com/reel/Dhf9kFvPP78/",
+          "views_play_count": 130390,
+          "likes": 26,
+          "comments": 2,
+          "theme": "heavy snow warning, 3,900 slept at airport"
+        },
+        {
+          "date_returned": "2026-12-27 12:00:00",
+          "url": "https://www.instagram.com/reel/DhbKWLWRLAO/",
+          "views_play_count": 21416,
+          "likes": 12,
+          "comments": 0,
+          "theme": "rate hike, yen, cost of living comparison"
+        },
+        {
+          "date_returned": "2026-12-25 03:42:00",
+          "url": "https://www.instagram.com/reel/DhXsYaEPYWw/",
+          "views_play_count": 46528,
+          "likes": 315,
+          "comments": 1,
+          "theme": "100th birthday silver cup no longer silver"
+        },
+        {
+          "date_returned": "2026-12-25 12:00:00",
+          "url": "https://www.instagram.com/reel/DhqnJ7PxOQL/",
+          "views_play_count": 4226,
+          "likes": 25,
+          "comments": 0,
+          "theme": "Coca-Cola alcohol in Japan"
+        },
+        {
+          "date_returned": "2026-12-24 12:00:02",
+          "url": "https://www.instagram.com/reel/DhQ3LSExTze/",
+          "views_play_count": 4353,
+          "likes": 8,
+          "comments": 0,
+          "theme": "phone booths kept by rule for disasters"
+        },
+        {
+          "date_returned": "2026-12-23 12:00:01",
+          "url": "https://www.instagram.com/reel/DhQ3Ka6REGi/",
+          "views_play_count": 7997,
+          "likes": 9,
+          "comments": 0,
+          "theme": "5 travel rule changes, taxes"
+        },
+        {
+          "date_returned": "2026-12-21 12:00:06",
+          "url": "https://www.instagram.com/reel/DhOSaMPxoVA/",
+          "views_play_count": 3942,
+          "likes": 47,
+          "comments": 1,
+          "theme": "Kurume fire festival torches"
+        },
+        {
+          "date_returned": "2026-12-20 12:00:02",
+          "url": "https://www.instagram.com/reel/DhLtg5oxbzu/",
+          "views_play_count": 18147,
+          "likes": 15,
+          "comments": 0,
+          "theme": "power bank plane rules, personal story"
+        },
+        {
+          "date_returned": "2026-12-19 12:00:01",
+          "url": "https://www.instagram.com/reel/DhJIzaMRZOA/",
+          "views_play_count": 64116,
+          "likes": 56,
+          "comments": 4,
+          "theme": "pachinko cash-out mechanism"
+        },
+        {
+          "date_returned": "2026-12-18 12:00:06",
+          "url": "https://www.instagram.com/reel/DhGkBn6x8yj/",
+          "views_play_count": 65619,
+          "likes": 481,
+          "comments": 3,
+          "theme": "earthquake, tsunami alert levels"
+        },
+        {
+          "date_returned": "2026-12-15 12:00:06",
+          "url": "https://www.instagram.com/reel/Dg-1lFYx3w2/",
+          "views_play_count": 38512,
+          "likes": 65,
+          "comments": 1,
+          "theme": "Skytree shinbashira pillar"
+        },
+        {
+          "date_returned": "2026-12-13 12:00:06",
+          "url": "https://www.instagram.com/reel/Dg5sBLAR9xV/",
+          "views_play_count": 5366,
+          "likes": 27,
+          "comments": 1,
+          "theme": "departure tax 3,000 yen in ticket"
+        },
+        {
+          "date_returned": "2026-12-12 12:00:02",
+          "url": "https://www.instagram.com/reel/DhLut5IR2tJ/",
+          "views_play_count": 6497,
+          "likes": 137,
+          "comments": 3,
+          "theme": "tipping exceptions, buy bartender a drink"
+        },
+        {
+          "date_returned": "2026-12-10 12:00:06",
+          "url": "https://www.instagram.com/reel/Dgx9nZVRnKQ/",
+          "views_play_count": 8544,
+          "likes": 30,
+          "comments": 2,
+          "theme": "taxi automatic door, sign colors"
+        },
+        {
+          "date_returned": "2026-12-02 16:00:06",
+          "url": "https://www.instagram.com/reel/DgdysfrRTyd/",
+          "views_play_count": 6462,
+          "likes": 42,
+          "comments": 1,
+          "theme": "disaster vending machines free drinks"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "username": "hono.51",
+      "name": "Hono | Japan Culture & Comics",
+      "url": "https://www.instagram.com/hono.51/",
+      "followers": 48,
+      "post_count": 49,
+      "profile_summary": "fixed characters JP/US/India culture comics; art with ChatGPT stated",
+      "format": "comic reels",
+      "faceless": "confirmed by stated format",
+      "follower_delta_30d": "not retrieved (fetch error)",
+      "metric_cards": {
+        "posts_30d": 0
+      },
+      "recent_30d_totals_retrieved": {
+        "posts": 0
+      },
+      "hook_pattern": "normal here, strange there; binary question at end",
+      "cta_pattern": "question only in latest 2",
+      "follow_reason_inferred": "fixed-character culture comparison (inference)",
+      "latest_posts_outside_window": [
+        {
+          "date_returned": "2026-10-19 06:30:03",
+          "url": "https://www.instagram.com/reel/DerXqulMcbC/",
+          "views_play_count": 2003,
+          "likes": 7,
+          "comments": 0,
+          "theme": "US daylight saving repeated 1AM vs Japan"
+        },
+        {
+          "date_returned": "2026-10-16 06:30:03",
+          "url": "https://www.instagram.com/reel/DejpOpYsj7Y/",
+          "views_play_count": 2274,
+          "likes": 42,
+          "comments": 0,
+          "theme": "futon put away every morning"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "username": "we.dont.notice",
+      "name": "Taku | Japanese Culture Comics",
+      "url": "https://www.instagram.com/we.dont.notice/",
+      "followers": 6,
+      "post_count": 2,
+      "profile_summary": "Tokyo office worker Taku, unconscious Japanese habits from inside",
+      "format": "webcomic carousels",
+      "faceless": "confirmed by stated format",
+      "follower_delta_30d": "not retrieved (fetch error)",
+      "metric_cards": {
+        "posts_30d": 0
+      },
+      "recent_30d_totals_retrieved": {
+        "posts": 0
+      },
+      "hook_pattern": "relatable one-liner",
+      "cta_pattern": "reader question, no follow CTA",
+      "follow_reason_inferred": "inside-view habits series (stated as new series)",
+      "latest_posts_outside_window": [
+        {
+          "date_returned": "2026-09-23 19:31:23",
+          "url": "https://www.instagram.com/p/Ddp0WETGaoy/",
+          "views_play_count": null,
+          "likes": 0,
+          "comments": 0,
+          "theme": "omamori he cannot throw away"
+        },
+        {
+          "date_returned": "2026-09-23 19:13:31",
+          "url": "https://www.instagram.com/p/DdpyTOQGbhU/",
+          "views_play_count": null,
+          "likes": 0,
+          "comments": 0,
+          "theme": "bowing to phone caller"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "username": "mangajapanguide",
+      "name": "Manga of Japanese Manners",
+      "url": "https://www.instagram.com/mangajapanguide/",
+      "followers": 0,
+      "post_count": 3,
+      "profile_summary": "unwritten rules in manga; full guides $3 on Payhip",
+      "format": "AI-assisted manga reels (stated)",
+      "faceless": "confirmed by stated format",
+      "follower_delta_30d": "not retrieved (personal account not supported)",
+      "recent_30d_totals_retrieved": {
+        "posts": 3,
+        "views": 152,
+        "likes": 1,
+        "comments": 0
+      },
+      "hook_pattern": "traveler failure moment",
+      "cta_pattern": "link in bio + binary question",
+      "follow_reason_inferred": "paid manga guides (stated)",
+      "posts": [
+        {
+          "date_returned": "2026-12-07 03:12:26",
+          "url": "https://www.instagram.com/reel/DgpSm1sSXIW/",
+          "views_play_count": 59,
+          "likes": 0,
+          "comments": 0,
+          "theme": "no caption"
+        },
+        {
+          "date_returned": "2026-12-05 03:09:09",
+          "url": "https://www.instagram.com/reel/DgkIySZykaa/",
+          "views_play_count": 83,
+          "likes": 1,
+          "comments": 0,
+          "theme": "ryokan room with no bed"
+        },
+        {
+          "date_returned": "2026-12-03 03:52:44",
+          "url": "https://www.instagram.com/reel/DgfEG87y5S5/",
+          "views_play_count": 10,
+          "likes": 0,
+          "comments": 0,
+          "theme": "ticket gate beeped shut"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "username": "sideortruth",
+      "name": "Fun facts & Cultural differences",
+      "url": "https://www.instagram.com/sideortruth/",
+      "followers": 679,
+      "post_count": 106,
+      "profile_summary": "culture, facts, real comparisons; share your opinion",
+      "format": "reels",
+      "faceless": "unverified",
+      "follower_delta_30d": "not retrieved (no history)",
+      "metric_cards": {
+        "posts_30d": 0
+      },
+      "recent_30d_totals_retrieved": {
+        "posts": 0
+      },
+      "hook_pattern": "contrast numbers + question",
+      "cta_pattern": "opinion prompt in bio",
+      "follow_reason_inferred": "expectation vs cultural reality (stated)",
+      "latest_posts_outside_window": [
+        {
+          "date_returned": "2026-05-01 10:13:42",
+          "url": "https://www.instagram.com/reel/DXzdGeHjKaR/",
+          "views_play_count": 1856,
+          "likes": 48,
+          "comments": 0,
+          "theme": "20min vs 2h dinner, which kids happier"
+        },
+        {
+          "date_returned": "2026-05-01 02:02:51",
+          "url": "https://www.instagram.com/reel/DXyk7bsgWlE/",
+          "views_play_count": 1388,
+          "likes": 21,
+          "comments": 0,
+          "theme": "old money vs new money"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "username": "onlyinjapan.explained",
+      "name": "Only in Japan",
+      "url": "https://www.instagram.com/onlyinjapan.explained/",
+      "followers": 8,
+      "post_count": 17,
+      "profile_summary": "surprising Japan every day; YouTube funnel",
+      "format": "daily reels; some 3.5-4.7min long-form",
+      "faceless": "unverified",
+      "follower_delta_30d": "not retrieved (fetch error)",
+      "metric_cards": {
+        "posts_30d": 17,
+        "avg_likes": 9.7,
+        "avg_comments": 0.1,
+        "posts_per_week": 4
+      },
+      "recent_30d_totals_retrieved": {
+        "posts": 17,
+        "views": 7928,
+        "likes": 165,
+        "comments": 2
+      },
+      "hook_pattern": "numbers and superlatives",
+      "cta_pattern": "end question; occasional follow",
+      "follow_reason_inferred": "daily surprising facts (stated)",
+      "posts": [
+        {
+          "date_returned": "2026-12-31 02:02:26",
+          "url": "https://www.instagram.com/reel/Dhm9zyRyDOl/",
+          "views_play_count": 134,
+          "likes": 1,
+          "comments": 0,
+          "theme": "world shortest escalator 83.4cm"
+        },
+        {
+          "date_returned": "2026-12-30 02:21:15",
+          "url": "https://www.instagram.com/reel/DhkbJEUPM-N/",
+          "views_play_count": 1,
+          "likes": 1,
+          "comments": 0,
+          "theme": "rabbit island long-form"
+        },
+        {
+          "date_returned": "2026-12-29 02:11:13",
+          "url": "https://www.instagram.com/reel/Dhh1N78hlNT/",
+          "views_play_count": 187,
+          "likes": 3,
+          "comments": 0,
+          "theme": "ekiben 2,000 varieties"
+        },
+        {
+          "date_returned": "2026-12-28 02:05:13",
+          "url": "https://www.instagram.com/reel/DhfPuDpO8XT/",
+          "views_play_count": 173,
+          "likes": 1,
+          "comments": 0,
+          "theme": "Seikan tunnel under ocean"
+        },
+        {
+          "date_returned": "2026-12-27 02:17:04",
+          "url": "https://www.instagram.com/reel/DhcsS15NSeo/",
+          "views_play_count": 126,
+          "likes": 2,
+          "comments": 0,
+          "theme": "snow monkeys onsen"
+        },
+        {
+          "date_returned": "2026-12-26 02:26:37",
+          "url": "https://www.instagram.com/reel/DhaIgTaBCLD/",
+          "views_play_count": 3,
+          "likes": 1,
+          "comments": 0,
+          "theme": "house value zero in 30 years long-form"
+        },
+        {
+          "date_returned": "2026-12-25 02:04:34",
+          "url": "https://www.instagram.com/reel/DhXhRl_NQ9t/",
+          "views_play_count": 1284,
+          "likes": 51,
+          "comments": 0,
+          "theme": "station kept open for one student"
+        },
+        {
+          "date_returned": "2026-12-24 01:53:43",
+          "url": "https://www.instagram.com/reel/DhU7PcjPilY/",
+          "views_play_count": 10,
+          "likes": 1,
+          "comments": 0,
+          "theme": "square watermelon $65 inedible"
+        },
+        {
+          "date_returned": "2026-12-23 02:37:36",
+          "url": "https://www.instagram.com/reel/DhSbb6CB_BV/",
+          "views_play_count": 2,
+          "likes": 1,
+          "comments": 0,
+          "theme": "underground flood cathedral long-form"
+        },
+        {
+          "date_returned": "2026-12-22 02:09:59",
+          "url": "https://www.instagram.com/reel/DhPzg7OBHXE/",
+          "views_play_count": 140,
+          "likes": 2,
+          "comments": 0,
+          "theme": "island count doubled by recount"
+        },
+        {
+          "date_returned": "2026-12-21 02:02:24",
+          "url": "https://www.instagram.com/reel/DhNN00nO1g3/",
+          "views_play_count": 1322,
+          "likes": 19,
+          "comments": 0,
+          "theme": "escalator Tokyo left Osaka right"
+        },
+        {
+          "date_returned": "2026-12-20 03:48:21",
+          "url": "https://www.instagram.com/reel/DhK1KLZhlf8/",
+          "views_play_count": 1187,
+          "likes": 10,
+          "comments": 0,
+          "theme": "300+ Kit Kat flavors"
+        },
+        {
+          "date_returned": "2026-12-19 01:33:25",
+          "url": "https://www.instagram.com/reel/DhIA30EM0p6/",
+          "views_play_count": 1466,
+          "likes": 30,
+          "comments": 1,
+          "theme": "trash sorted into 45 categories"
+        },
+        {
+          "date_returned": "2026-12-17 17:16:45",
+          "url": "https://www.instagram.com/reel/DhEjUPZh8_o/",
+          "views_play_count": 36,
+          "likes": 2,
+          "comments": 0,
+          "theme": "Tokyo was Edo"
+        },
+        {
+          "date_returned": "2026-12-17 17:14:04",
+          "url": "https://www.instagram.com/reel/DhEjBJbhbC-/",
+          "views_play_count": 1216,
+          "likes": 28,
+          "comments": 1,
+          "theme": "slurping is polite"
+        },
+        {
+          "date_returned": "2026-12-17 05:03:57",
+          "url": "https://www.instagram.com/reel/DhDPdc7vEOK/",
+          "views_play_count": 128,
+          "likes": 2,
+          "comments": 0,
+          "theme": "ice delivered by horse"
+        },
+        {
+          "date_returned": "2026-12-17 05:01:56",
+          "url": "https://www.instagram.com/reel/DhDPNsJs8NI/",
+          "views_play_count": 513,
+          "likes": 10,
+          "comments": 0,
+          "theme": "silent trains at rush hour"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "username": "japan__explained",
+      "name": "Japan, Explained.｜日本の当たり前を英語で解説",
+      "url": "https://www.instagram.com/japan__explained/",
+      "followers": 4,
+      "post_count": 28,
+      "profile_summary": "everyday things nobody tells you before visiting, by a local; guide link",
+      "format": "10s AI reels (AI stated in captions)",
+      "faceless": "confirmed by stated format",
+      "follower_delta_30d": "not retrieved (fetch error)",
+      "metric_cards": {
+        "posts_30d": 19,
+        "avg_likes": 1.9,
+        "avg_comments": 0.6,
+        "posts_per_week": 4.4
+      },
+      "recent_30d_totals_retrieved": {
+        "posts": 19,
+        "views": 12907,
+        "likes": 37,
+        "comments": 13
+      },
+      "hook_pattern": "second-person mistake scene",
+      "cta_pattern": "follow + full guide link every post",
+      "follow_reason_inferred": "everyday rules nobody tells you (stated)",
+      "posts": [
+        {
+          "date_returned": "2026-12-20 01:13:40",
+          "url": "https://www.instagram.com/reel/DhKjg6LJSA6/",
+          "views_play_count": 1477,
+          "likes": 2,
+          "comments": 1,
+          "theme": "vending machine hot/cold same tea"
+        },
+        {
+          "date_returned": "2026-12-19 00:13:38",
+          "url": "https://www.instagram.com/reel/DhH30DmtMq0/",
+          "views_play_count": 125,
+          "likes": 1,
+          "comments": 1,
+          "theme": "vending machine hot/cold duplicate"
+        },
+        {
+          "date_returned": "2026-12-18 05:28:19",
+          "url": "https://www.instagram.com/reel/DhF3A_iAv9S/",
+          "views_play_count": 142,
+          "likes": 2,
+          "comments": 1,
+          "theme": "hot coffee vending machine in snow"
+        },
+        {
+          "date_returned": "2026-12-17 00:16:48",
+          "url": "https://www.instagram.com/reel/DhCuoECJpry/",
+          "views_play_count": 1572,
+          "likes": 2,
+          "comments": 1,
+          "theme": "standing middle of escalator"
+        },
+        {
+          "date_returned": "2026-12-16 01:06:09",
+          "url": "https://www.instagram.com/reel/DhAPeoIh-LT/",
+          "views_play_count": 2780,
+          "likes": 3,
+          "comments": 2,
+          "theme": "Osaka escalator right side"
+        },
+        {
+          "date_returned": "2026-12-15 05:11:41",
+          "url": "https://www.instagram.com/reel/Dg-GxuJNqYC/",
+          "views_play_count": 297,
+          "likes": 1,
+          "comments": 1,
+          "theme": "Tokyo escalator left side"
+        },
+        {
+          "date_returned": "2026-12-13 00:26:41",
+          "url": "https://www.instagram.com/reel/Dg4chaROkYC/",
+          "views_play_count": 123,
+          "likes": 1,
+          "comments": 1,
+          "theme": "konbini printing"
+        },
+        {
+          "date_returned": "2026-12-12 03:14:28",
+          "url": "https://www.instagram.com/reel/Dg2K-v6pfdU/",
+          "views_play_count": 121,
+          "likes": 1,
+          "comments": 1,
+          "theme": "konbini ATM overseas cards"
+        },
+        {
+          "date_returned": "2026-12-11 00:58:56",
+          "url": "https://www.instagram.com/reel/DgzWqt0vWqV/",
+          "views_play_count": 60,
+          "likes": 2,
+          "comments": 1,
+          "theme": "konbini as help desk"
+        },
+        {
+          "date_returned": "2026-12-10 01:09:33",
+          "url": "https://www.instagram.com/reel/DgwzGSDP49f/",
+          "views_play_count": 113,
+          "likes": 1,
+          "comments": 1,
+          "theme": "restaurant call button sumimasen"
+        },
+        {
+          "date_returned": "2026-12-09 00:53:36",
+          "url": "https://www.instagram.com/reel/DguMerePTc2/",
+          "views_play_count": 2210,
+          "likes": 7,
+          "comments": 0,
+          "theme": "ramen ticket machine"
+        },
+        {
+          "date_returned": "2026-12-08 02:06:44",
+          "url": "https://www.instagram.com/reel/DgrwC1xvfKq/",
+          "views_play_count": 132,
+          "likes": 1,
+          "comments": 0,
+          "theme": "plastic food menu pointing"
+        },
+        {
+          "date_returned": "2026-12-07 01:05:26",
+          "url": "https://www.instagram.com/reel/DgpEOmKvzkK/",
+          "views_play_count": 147,
+          "likes": 1,
+          "comments": 0,
+          "theme": "taxi door do not pull shut"
+        },
+        {
+          "date_returned": "2026-12-06 01:20:04",
+          "url": "https://www.instagram.com/reel/DgmhGqXhCf7/",
+          "views_play_count": 313,
+          "likes": 1,
+          "comments": 0,
+          "theme": "taxi door swings open"
+        },
+        {
+          "date_returned": "2026-12-05 01:39:25",
+          "url": "https://www.instagram.com/reel/Dgj-ifJPtZn/",
+          "views_play_count": 153,
+          "likes": 1,
+          "comments": 0,
+          "theme": "kokorozuke envelope"
+        },
+        {
+          "date_returned": "2026-12-04 01:27:31",
+          "url": "https://www.instagram.com/reel/DghYYw4PaO6/",
+          "views_play_count": 199,
+          "likes": 1,
+          "comments": 0,
+          "theme": "payment tray not for tips"
+        },
+        {
+          "date_returned": "2026-12-03 01:42:20",
+          "url": "https://www.instagram.com/reel/Dge1SWyPprr/",
+          "views_play_count": 799,
+          "likes": 4,
+          "comments": 0,
+          "theme": "tattoo and onsen"
+        },
+        {
+          "date_returned": "2026-12-02 01:05:10",
+          "url": "https://www.instagram.com/reel/DgcMPAJh4_K/",
+          "views_play_count": 235,
+          "likes": 1,
+          "comments": 0,
+          "theme": "taxi door opens by lever"
+        },
+        {
+          "date_returned": "2026-12-01 04:50:08",
+          "url": "https://www.instagram.com/reel/DgaBLrrOu2c/",
+          "views_play_count": 1909,
+          "likes": 4,
+          "comments": 0,
+          "theme": "onsen towel never in water"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "username": "real_life_japan0",
+      "name": "Real Life Japan | Japanese Culture & Manners",
+      "url": "https://www.instagram.com/real_life_japan0/",
+      "followers": 11,
+      "post_count": 58,
+      "profile_summary": "manners/culture/everyday life; guides and free one-pager link",
+      "format": "AI illustrations (stated), carousels + reels",
+      "faceless": "confirmed by stated format",
+      "follower_delta_30d": "not retrieved (fetch error)",
+      "metric_cards": {
+        "posts_30d": 38,
+        "avg_likes": 1.4,
+        "avg_comments": 0.1,
+        "posts_per_week": 8.9
+      },
+      "recent_30d_totals_retrieved": {
+        "posts_retrieved": 13,
+        "posts_30d_metric_cards": 38,
+        "remaining": "not retrieved",
+        "reel_views_retrieved": 1957,
+        "likes_retrieved": 23,
+        "comments_retrieved": 0
+      },
+      "hook_pattern": "locals don't explain this; regional 5-things lists; seasonal traps",
+      "cta_pattern": "save + send + tomorrow preview + follow + comment GUIDE for free one-pager + binary question",
+      "follow_reason_inferred": "one unexplained local thing every day (stated)",
+      "posts_retrieved": [
+        {
+          "date_returned": "2026-12-30 16:48:08",
+          "url": "https://www.instagram.com/reel/Dhl-ZxWPvGO/",
+          "views_play_count": 120,
+          "likes": 0,
+          "comments": 0,
+          "theme": "fukubukuro lucky bags sell out"
+        },
+        {
+          "date_returned": "2026-12-29 16:42:50",
+          "url": "https://www.instagram.com/reel/DhjZAIxvAwJ/",
+          "views_play_count": 816,
+          "likes": 12,
+          "comments": 0,
+          "theme": "Dec 31 closures, osoji, toshikoshi soba"
+        },
+        {
+          "date_returned": "2026-12-28 06:12:50",
+          "url": "https://www.instagram.com/reel/DhfsF80pdII/",
+          "views_play_count": 46,
+          "likes": 0,
+          "comments": 0,
+          "theme": "Kanazawa 5 foods gold ice cream"
+        },
+        {
+          "date_returned": "2026-12-27 18:16:40",
+          "url": "https://www.instagram.com/reel/DheaJdsvX-7/",
+          "views_play_count": 125,
+          "likes": 1,
+          "comments": 0,
+          "theme": "almost no trash bins"
+        },
+        {
+          "date_returned": "2026-12-27 06:09:38",
+          "url": "https://www.instagram.com/reel/DhdG7TDOkOp/",
+          "views_play_count": 88,
+          "likes": 1,
+          "comments": 0,
+          "theme": "Gifu 5 foods beef sushi"
+        },
+        {
+          "date_returned": "2026-12-26 16:14:11",
+          "url": "https://www.instagram.com/reel/DhbnUw2OW6C/",
+          "views_play_count": 720,
+          "likes": 8,
+          "comments": 0,
+          "theme": "carry passport every day"
+        },
+        {
+          "date_returned": "2026-12-26 10:58:38",
+          "url": "https://www.instagram.com/reel/DhbDORoJUTY/",
+          "views_play_count": 42,
+          "likes": 0,
+          "comments": 0,
+          "theme": "Nagano 5 foods oyaki"
+        },
+        {
+          "date_returned": "2026-12-24 04:27:48",
+          "url": "https://www.instagram.com/p/DhVM7d3DieP/",
+          "views_play_count": null,
+          "likes": 0,
+          "comments": 0,
+          "theme": "Kamakura/Yokohama 5 foods carousel"
+        },
+        {
+          "date_returned": "2026-12-23 16:19:23",
+          "url": "https://www.instagram.com/p/DhT5kbPDl5J/",
+          "views_play_count": null,
+          "likes": 0,
+          "comments": 0,
+          "theme": "Nara 5 foods carousel"
+        },
+        {
+          "date_returned": "2026-12-22 04:16:30",
+          "url": "https://www.instagram.com/p/DhQCDLJDooR/",
+          "views_play_count": null,
+          "likes": 1,
+          "comments": 0,
+          "theme": "Okinawa 5 foods carousel"
+        },
+        {
+          "date_returned": "2026-12-21 05:08:23",
+          "url": "https://www.instagram.com/p/DhNjMQwD9qK/",
+          "views_play_count": null,
+          "likes": 0,
+          "comments": 0,
+          "theme": "Hokkaido 5 foods carousel"
+        },
+        {
+          "date_returned": "2026-12-20 05:44:30",
+          "url": "https://www.instagram.com/p/DhLCh2KjKf6/",
+          "views_play_count": null,
+          "likes": 0,
+          "comments": 0,
+          "theme": "5 souvenirs carousel"
+        },
+        {
+          "date_returned": "2026-12-16 07:57:08",
+          "url": "https://www.instagram.com/p/DhA-h0GDx0j/",
+          "views_play_count": null,
+          "likes": 0,
+          "comments": 0,
+          "theme": "Aso onsen inn carousel"
+        }
+      ]
+    }
+  ],
+  "inferences": [
+    "Growth with few posts came from absurd etiquette animation, news/rule-change explainers, and number-list travel/culture, not from fixed-character comics (all under 50 followers).",
+    "Views do not convert proportionally: japanesemanners101 835k views/253 followers with almost no CTA; heavy-CTA AI accounts remain at 4-11 followers.",
+    "shikumi.japan follower spikes on 2026-12-18/19 coincide with earthquake/tsunami post; correlation only, causality unverified.",
+    "why__japan_ gained +697 despite modest Dec views; delayed spread or profile inflow possible, unverified.",
+    "Escalator side, taxi door, onsen, tipping topics rank high across accounts; topic demand exists but single-fact explainers are saturated.",
+    "Long-form 3min+ reposts collapsed to 1-3 views on onlyinjapan.explained.",
+    "Comments came from comedy/relatability, not binary questions (most question posts had 0 comments)."
+  ],
+  "excluded_candidates": [
+    {
+      "username": "cultureshockcomics",
+      "reason": "comic book selling, 316 posts"
+    },
+    {
+      "username": "japan_anime_fun",
+      "reason": "anime fandom, not culture comparison"
+    },
+    {
+      "username": "japanobites",
+      "reason": "0 posts"
+    },
+    {
+      "username": "cultureshocktokyo",
+      "reason": "shopping proxy service"
+    }
+  ]
+}

@@ -1,0 +1,859 @@
+{
+  "meta": {
+    "title": "Instagram競合調査 国内版 海外雑学・文化比較・漫画 2026-12-31 20:57-20:59 JST取得",
+    "own_account": "monotike",
+    "method": "instagram-cli account-search / profile / posts(limit10,since2026-12-01) / analytics-competitors(空) / analytics-follower-count-delta(28d) / analytics-metric-cards(28d) / analytics-top-post(30d,include-text)",
+    "selection": "顔出しなしと推測できる形式、総投稿少なめ・28日成長優先、大手のみにしない。直接性(海外/文化比較/漫画)で選定。12月投稿なしのkaigai_tv・sekai_ura.jpは除外。",
+    "notes": [
+      "play_countはリールのみ。カルーセル/画像は未取得(null)。",
+      "postsのcreated_atはAPI返却値そのまま(タイムゾーン未表示)。",
+      "フォロワー増減はanalytics-follower-count-delta 28日、取得失敗は未取得。",
+      "顔出し有無・フォロー理由は形式/プロフィール文からの推測。視覚確認は未実施。",
+      "保存数・シェア数・プロフィール訪問は他アカウント分未取得。"
+    ]
+  },
+  "competitors": [
+    {
+      "rank": 1,
+      "username": "shiranakatta.jp",
+      "name": "知らなかった。｜世界の雑学",
+      "url": "https://www.instagram.com/shiranakatta.jp/",
+      "followers": 2868,
+      "post_count": 36,
+      "country_field": "韓国",
+      "bio_summary": "リール続きは投稿タブ、1分で読める漫画と雑学、保存して明日話そう、毎日届ける",
+      "growth_28d": {
+        "delta": 2382,
+        "from": 486,
+        "growth_display": "Follower count is up 490.1% over the past 28 days"
+      },
+      "metric_cards_28d": {
+        "avg_likes": 42.3,
+        "avg_comments": 3.1,
+        "posts_in_28d": 36,
+        "posts_per_week": 9,
+        "best_format": "Carousel",
+        "window_complete": true
+      },
+      "top_post_30d": {
+        "date": "2026-12-29",
+        "type": "carousel",
+        "likes": 446,
+        "comments": 34,
+        "play_count": null,
+        "theme": "有料駐車場を無断使用する近隣トラブル漫画",
+        "url": "https://www.instagram.com/p/DhjnRGYkip8/"
+      },
+      "recent_posts": [
+        {
+          "date": "2026-12-31 03:50",
+          "type": "carousel",
+          "play_count": null,
+          "likes": 2,
+          "comments": 0,
+          "theme": "宝くじを断ったママ友が当選後に割り込み",
+          "hook": "断ったのに当たったら千円出して3等分主張",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/p/DhnKNZUEnc4/"
+        },
+        {
+          "date": "2026-12-31 03:38",
+          "type": "carousel",
+          "play_count": null,
+          "likes": 1,
+          "comments": 0,
+          "theme": "結婚式受付でご祝儀7万円返却要求",
+          "hook": "封筒開けず7万円お釣り要求",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/p/DhnI1RymI18/"
+        },
+        {
+          "date": "2026-12-31 03:26",
+          "type": "carousel",
+          "play_count": null,
+          "likes": 2,
+          "comments": 0,
+          "theme": "貸した土鍋を3週間返さない隣人",
+          "hook": "1日だけが3週間",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/p/DhnHdFDkhpl/"
+        },
+        {
+          "date": "2026-12-31 03:14",
+          "type": "carousel",
+          "play_count": null,
+          "likes": 5,
+          "comments": 0,
+          "theme": "在宅会議中に隣人が子を預ける",
+          "hook": "今週4回目・毎回5時間・ネイルクーポン",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/p/DhnGFoFGECK/"
+        },
+        {
+          "date": "2026-12-31 03:53",
+          "type": "reel",
+          "play_count": 15,
+          "likes": 1,
+          "comments": 0,
+          "theme": "宝くじママ友(続きは投稿タブ)",
+          "hook": "続きはプロフィール投稿タブ誘導",
+          "follow_cta": false,
+          "url": "https://www.instagram.com/reel/DhnKd7ny8IE/"
+        },
+        {
+          "date": "2026-12-31 03:41",
+          "type": "reel",
+          "play_count": 77,
+          "likes": 1,
+          "comments": 0,
+          "theme": "結婚式ご祝儀(続きは投稿タブ)",
+          "hook": "10万入れたから7万返して",
+          "follow_cta": false,
+          "url": "https://www.instagram.com/reel/DhnJHAvsgjX/"
+        },
+        {
+          "date": "2026-12-31 03:29",
+          "type": "reel",
+          "play_count": 361,
+          "likes": 2,
+          "comments": 0,
+          "theme": "土鍋返却(続きは投稿タブ)",
+          "hook": "3週間鍋パ継続",
+          "follow_cta": false,
+          "url": "https://www.instagram.com/reel/DhnHtaMyE2v/"
+        }
+      ],
+      "format": "カルーセル漫画＋同一話リールで続き誘導",
+      "faceless": "推測:漫画形式で顔出しなし",
+      "follow_reason_inference": "推測:日常トラブルの共感・スカッと結末を毎日読める。海外雑学の看板と直近内容は乖離",
+      "follow_cta": "有(カルーセル末尾・プロフィール保存誘導)"
+    },
+    {
+      "rank": 2,
+      "username": "nazesekai",
+      "name": "なぜ世界｜世界の雑学・秘話",
+      "url": "https://www.instagram.com/nazesekai/",
+      "followers": 305,
+      "post_count": 21,
+      "country_field": "韓国",
+      "bio_summary": "王室・歴史・有名人の秘話、1分でわかる世界の雑学、フォローして次の物語へ、YouTubeリンク",
+      "growth_28d": {
+        "delta": 214,
+        "from": 91,
+        "growth_display": "Follower count is up 235.2% over the past 28 days"
+      },
+      "metric_cards_28d": {
+        "avg_likes": 350.6,
+        "avg_comments": 11,
+        "posts_in_28d": 21,
+        "posts_per_week": 5.3,
+        "best_format": "Reel",
+        "window_complete": true
+      },
+      "top_post_30d": {
+        "date": "2026-12-14",
+        "type": "reel",
+        "likes": 6300,
+        "comments": 208,
+        "play_count": null,
+        "theme": "カミラ妃とダイアナ妃、共に孫5人の環境差",
+        "url": "https://www.instagram.com/reel/Dg7EZ_OShZM/"
+      },
+      "recent_posts": [
+        {
+          "date": "2026-12-31 03:29",
+          "type": "reel",
+          "play_count": 192,
+          "likes": 0,
+          "comments": 1,
+          "theme": "アン王女長男の再婚家族",
+          "hook": "微妙な家族の風景",
+          "follow_cta": false,
+          "url": "https://www.instagram.com/reel/DhnHmGJSKmH/"
+        },
+        {
+          "date": "2026-12-30 02:59",
+          "type": "reel",
+          "play_count": 10920,
+          "likes": 83,
+          "comments": 1,
+          "theme": "アン王女の反応が可愛い",
+          "hook": "感情フック＋クリスマス時期",
+          "follow_cta": false,
+          "url": "https://www.instagram.com/reel/DhkfJ4eJXAa/"
+        },
+        {
+          "date": "2026-12-27 03:40",
+          "type": "reel",
+          "play_count": 8628,
+          "likes": 44,
+          "comments": 1,
+          "theme": "英国王室クリスマスプレゼントの行方",
+          "hook": "疑問形",
+          "follow_cta": false,
+          "url": "https://www.instagram.com/reel/Dhc1u7tyFEL/"
+        },
+        {
+          "date": "2026-12-27 00:58",
+          "type": "carousel",
+          "play_count": null,
+          "likes": 11,
+          "comments": 1,
+          "theme": "ダイアナ妃の冬コートが残っていない理由",
+          "hook": "理由を問う秘話",
+          "follow_cta": false,
+          "url": "https://www.instagram.com/p/DhcjajEEije/"
+        },
+        {
+          "date": "2026-12-25 18:12",
+          "type": "carousel",
+          "play_count": null,
+          "likes": 1,
+          "comments": 0,
+          "theme": "英国王室クリスマスにカミラ妃不在",
+          "hook": "不在への疑問",
+          "follow_cta": false,
+          "url": "https://www.instagram.com/p/DhZQD7cDpU3/"
+        }
+      ],
+      "format": "王室リール＋カルーセル、AIイラスト明記例あり",
+      "faceless": "推測:運営者顔出しなし(王室人物素材は別)",
+      "follow_reason_inference": "推測:英国王室という狭い連載軸＋対比(カミラ対ダイアナ)で次話期待",
+      "follow_cta": "プロフィール文のみ有、直近キャプション内は無"
+    },
+    {
+      "rank": 3,
+      "username": "monelitelabo",
+      "name": "知るトク研究所｜Country Comics",
+      "url": "https://www.instagram.com/monelitelabo/",
+      "followers": 7924,
+      "post_count": 501,
+      "country_field": "日本",
+      "bio_summary": "Country comics EN&JP、毎日文化漫画、お得・ニュース・雑学、LINEスタンプ等リンク",
+      "growth_28d": {
+        "delta": 2391,
+        "from": 5533,
+        "growth_display": "Follower count is up 43.2% over the past 28 days"
+      },
+      "metric_cards_28d": {
+        "avg_likes": 274.3,
+        "avg_comments": 6.7,
+        "posts_in_covered": 100,
+        "covered_days": 13.2,
+        "posts_per_week": 53,
+        "best_format": "Photo",
+        "window_complete": false
+      },
+      "top_post_30d": {
+        "date": "2026-12-25",
+        "type": "image",
+        "likes": 2845,
+        "comments": 48,
+        "play_count": null,
+        "theme": "友達の家で靴を脱ぐか 日米露瑞比較漫画",
+        "url": "https://www.instagram.com/p/DhXdf-oRIzH/"
+      },
+      "recent_posts": [
+        {
+          "date": "2026-12-31 03:00",
+          "type": "image",
+          "play_count": null,
+          "likes": 18,
+          "comments": 0,
+          "theme": "2026年感謝・2027年予告",
+          "hook": "年次挨拶",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/p/Dhg71SiTbtz/"
+        },
+        {
+          "date": "2026-12-31 01:00",
+          "type": "carousel",
+          "play_count": null,
+          "likes": 99,
+          "comments": 3,
+          "theme": "世界のかわいい衣装20着図鑑",
+          "hook": "20着4ページ・好きな衣装質問",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/p/DhnEfuyk5DI/"
+        },
+        {
+          "date": "2026-12-30 23:00",
+          "type": "carousel",
+          "play_count": null,
+          "likes": 20,
+          "comments": 0,
+          "theme": "各国クイズ:首傾げが肯定の国",
+          "hook": "4択クイズ、答えは2枚目",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/p/DhmpAmFE_9-/"
+        },
+        {
+          "date": "2026-12-30 21:00",
+          "type": "image",
+          "play_count": null,
+          "likes": 14,
+          "comments": 0,
+          "theme": "フランス格言",
+          "hook": "雨の後に良い天気",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/p/Dhj3-eGTLXH/"
+        },
+        {
+          "date": "2026-12-30 17:00",
+          "type": "reel",
+          "play_count": 6146,
+          "likes": 63,
+          "comments": 5,
+          "theme": "世界一疲れる年越し 西丁伯日",
+          "hook": "12粒/ジャンプ/7波/108回、落差オチ",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/reel/Dhl_zt9h5G2/"
+        },
+        {
+          "date": "2026-12-25 17:22",
+          "type": "reel",
+          "play_count": 5089,
+          "likes": 98,
+          "comments": 1,
+          "theme": "台湾夜市ツアー新キャラ",
+          "hook": "新キャラ初登場＋食文化",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/reel/DhZKTySzGQz/"
+        },
+        {
+          "date": "2026-12-21 17:07",
+          "type": "reel",
+          "play_count": 42686,
+          "likes": 359,
+          "comments": 1,
+          "theme": "一番わけが分からない誕生日 独蘭加",
+          "hook": "同じ誕生日でもルール全然違う",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/reel/DhO1ZO0TAus/"
+        }
+      ],
+      "format": "日英併記4コマ/図鑑/クイズ/リール、高頻度",
+      "faceless": "推測:漫画形式で顔出しなし",
+      "follow_reason_inference": "推測:国キャラ固定・日英で海外コメントも集まる・毎日多形式",
+      "follow_cta": "有(全投稿末尾)"
+    },
+    {
+      "rank": 4,
+      "username": "sekainobug.tv",
+      "name": "世界のバグ｜雑学・ミステリー",
+      "url": "https://www.instagram.com/sekainobug.tv/",
+      "followers": 204,
+      "post_count": 103,
+      "country_field": "日本",
+      "bio_summary": "世界の不思議を検証、YouTube毎日公開へ誘導",
+      "growth_28d": {
+        "delta": 101,
+        "from": 103,
+        "growth_display": "Follower count is up 98.1% over the past 28 days"
+      },
+      "metric_cards_28d": {
+        "avg_likes": 8.5,
+        "avg_comments": 0.1,
+        "posts_in_covered": 100,
+        "covered_days": 8.3,
+        "posts_per_week": 84.6,
+        "best_format": "Reel",
+        "window_complete": false
+      },
+      "top_post_30d": {
+        "date": "2026-12-26",
+        "type": "reel",
+        "likes": 130,
+        "comments": 0,
+        "play_count": null,
+        "theme": "エスコバル専用刑務所",
+        "url": "https://www.instagram.com/reel/Dhbo0Cmud-F/"
+      },
+      "recent_posts": [
+        {
+          "date": "2026-12-30 19:06",
+          "type": "reel",
+          "play_count": 186,
+          "likes": 0,
+          "comments": 0,
+          "theme": "エジプト沖海底古代都市",
+          "hook": "海底に古代都市",
+          "follow_cta": false,
+          "url": "https://www.instagram.com/reel/DhmOOWmv9vH/"
+        },
+        {
+          "date": "2026-12-30 19:04",
+          "type": "reel",
+          "play_count": 428,
+          "likes": 1,
+          "comments": 0,
+          "theme": "Gスポット論争",
+          "hook": "本当にあるのか",
+          "follow_cta": false,
+          "url": "https://www.instagram.com/reel/DhmN_iPPrTV/"
+        },
+        {
+          "date": "2026-12-30 18:56",
+          "type": "reel",
+          "play_count": 117,
+          "likes": 0,
+          "comments": 0,
+          "theme": "確証バイアス",
+          "hook": "合う情報ばかり集める",
+          "follow_cta": false,
+          "url": "https://www.instagram.com/reel/DhmNDadvz4G/"
+        }
+      ],
+      "format": "VOICEVOXナレーション＋資料写真、YouTube送客",
+      "faceless": "推測:顔出しなし",
+      "follow_reason_inference": "推測:量産で当たりを引く型。IGフォローよりYouTube登録が主目的と推測",
+      "follow_cta": "IGフォロー誘導無、YouTube誘導有"
+    },
+    {
+      "rank": 5,
+      "username": "moshimo_8",
+      "name": "もしもシリーズ｜世界の雑学",
+      "url": "https://www.instagram.com/moshimo_8/",
+      "followers": 58,
+      "post_count": 65,
+      "country_field": "日本",
+      "bio_summary": "もしも世界はどうなる、宇宙人体動物歴史科学、1分棒人間アニメ、コメント募集",
+      "growth_28d": null,
+      "metric_cards_28d": {
+        "avg_likes": 3,
+        "avg_comments": 0,
+        "posts_in_28d": 11,
+        "posts_per_week": 2.8,
+        "best_format": "Reel",
+        "window_complete": true
+      },
+      "top_post_30d": {
+        "date": "2026-12-05",
+        "type": "reel",
+        "likes": 10,
+        "comments": 0,
+        "play_count": null,
+        "theme": "もしも月が消えたら",
+        "url": "https://www.instagram.com/reel/DgkRqU6TxGH/"
+      },
+      "recent_posts": [
+        {
+          "date": "2026-12-30 06:18",
+          "type": "reel",
+          "play_count": 142,
+          "likes": 1,
+          "comments": 0,
+          "theme": "未来100%予測",
+          "hook": "宝くじ2000万分の1が100%",
+          "follow_cta": false,
+          "url": "https://www.instagram.com/reel/Dhk2WKtx5oO/"
+        },
+        {
+          "date": "2026-12-29 14:38",
+          "type": "reel",
+          "play_count": 144,
+          "likes": 0,
+          "comments": 0,
+          "theme": "世界で雨が降らなくなったら",
+          "hook": "ご飯1杯に水278L",
+          "follow_cta": false,
+          "url": "https://www.instagram.com/reel/DhjKwtxz1PV/"
+        },
+        {
+          "date": "2026-12-29 03:31",
+          "type": "reel",
+          "play_count": 142,
+          "likes": 0,
+          "comments": 0,
+          "theme": "機械が意思を持ったら",
+          "hook": "ネット機械は人間の2.5倍",
+          "follow_cta": false,
+          "url": "https://www.instagram.com/reel/Dhh-b1ZxKRE/"
+        }
+      ],
+      "format": "棒人間アニメ＋VOICEVOX、数字3点＋次回予告＋1/2コメント",
+      "faceless": "推測:アニメで顔出しなし",
+      "follow_reason_inference": "推測:次回予告はあるがフォロー明示なし。再生約140で停滞",
+      "follow_cta": "無(次回予告・コメント誘導は有)"
+    },
+    {
+      "rank": 6,
+      "username": "japan_vs_world_official",
+      "name": "日本と世界の違い｜海外文化・雑学",
+      "url": "https://www.instagram.com/japan_vs_world_official/",
+      "followers": 20,
+      "post_count": 39,
+      "country_field": "マレーシア",
+      "bio_summary": "日本の当たり前は世界で非常識、食文化暮らしを物語で、保存・フォロー誘導",
+      "growth_28d": null,
+      "metric_cards_28d": {
+        "avg_likes": null,
+        "avg_comments": null,
+        "posts_in_28d": 0,
+        "posts_per_week": 0,
+        "best_format": null,
+        "window_complete": true
+      },
+      "top_post_30d": {
+        "date": "2026-11-26",
+        "type": "reel",
+        "likes": 14,
+        "comments": 0,
+        "play_count": null,
+        "theme": "チリは日本の約1.4倍の長さ(30日窓外の可能性注記)",
+        "url": "https://www.instagram.com/reel/DgO2vt3JSR3/"
+      },
+      "recent_posts": [],
+      "recent_note": "2026-12-01以降0件。直近確認は2026-11-27冬の温まり方比較リール play_count 6 likes0 comments0 https://www.instagram.com/reel/DgPHcxQTuds/",
+      "format": "文化比較リール、二択コメント",
+      "faceless": "推測:図解/物語形式で顔出しなし、未視覚確認",
+      "follow_reason_inference": "推測:直接競合だが12月停止・再生6で伸びていない反例",
+      "follow_cta": "プロフィール文有、直近投稿内は二択質問のみ"
+    },
+    {
+      "rank": 7,
+      "username": "umi_no_yodan",
+      "name": "海の向こうの余談｜海外の雑学・豆知識",
+      "url": "https://www.instagram.com/umi_no_yodan/",
+      "followers": 3,
+      "post_count": 8,
+      "country_field": "日本",
+      "bio_summary": "世界の知らなかった毎日1本、深海宇宙動物人体制度、35秒ナレーション、固定投稿に代表作",
+      "growth_28d": null,
+      "metric_cards_28d": {
+        "error": "personal account not eligible",
+        "avg_likes": null,
+        "posts_in_28d": null
+      },
+      "top_post_30d": null,
+      "recent_posts": [
+        {
+          "date": "2026-12-06 20:54",
+          "type": "reel",
+          "play_count": 48,
+          "likes": 1,
+          "comments": 0,
+          "theme": "4855歳の木メトセラ",
+          "hook": "4855歳・紀元前2833年発芽",
+          "follow_cta": false,
+          "url": "https://www.instagram.com/reel/DgonCTkpijH/"
+        },
+        {
+          "date": "2026-12-02 20:15",
+          "type": "reel",
+          "play_count": 148,
+          "likes": 2,
+          "comments": 0,
+          "theme": "クマムシ宇宙実験",
+          "hook": "0.5mmが宇宙10日・致死量1000倍",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/reel/DgePkUypIvn/"
+        },
+        {
+          "date": "2026-12-01 20:50",
+          "type": "reel",
+          "play_count": 125,
+          "likes": 2,
+          "comments": 0,
+          "theme": "日光エネルギーの年齢",
+          "hook": "中心から表面まで約10万年",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/reel/DgbugRip8DH/"
+        }
+      ],
+      "format": "35秒ナレーション雑学、次回予告",
+      "faceless": "推測:ナレーション形式で顔出しなし",
+      "follow_reason_inference": "推測:数字フックはあるがフォロワー3・12/6以降確認範囲で停止",
+      "follow_cta": "有(一部投稿)"
+    },
+    {
+      "rank": 8,
+      "username": "infomate.mag_jp",
+      "name": "インフォメイト｜世界のまさか雑学",
+      "url": "https://www.instagram.com/infomate.mag_jp/",
+      "followers": 918,
+      "post_count": 805,
+      "country_field": "韓国",
+      "bio_summary": "世界の驚き毎日、笑える/不思議映像/ニュース、30秒で背景、フォロー誘導",
+      "growth_28d": {
+        "delta": 219,
+        "from": 699,
+        "growth_display": "Follower count is up 31.3% over the past 28 days"
+      },
+      "metric_cards_28d": {
+        "avg_likes": 5.1,
+        "avg_comments": 0.2,
+        "posts_in_covered": 100,
+        "covered_days": 10.1,
+        "posts_per_week": 69.4,
+        "best_format": "Reel",
+        "window_complete": false
+      },
+      "top_post_30d": {
+        "date": "2026-12-27",
+        "type": "reel",
+        "likes": 148,
+        "comments": 15,
+        "play_count": null,
+        "theme": "インド人魚ショー濁水",
+        "url": "https://www.instagram.com/reel/DheCqPKJk2V/"
+      },
+      "recent_posts": [
+        {
+          "date": "2026-12-31 02:00",
+          "type": "reel",
+          "play_count": 181,
+          "likes": 0,
+          "comments": 0,
+          "theme": "スペイン年越しぶどう12粒",
+          "hook": "1/1 0時テーブル下で12粒",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/reel/Dhm9k4ZTw1i/"
+        },
+        {
+          "date": "2026-12-30 22:26",
+          "type": "reel",
+          "play_count": 688,
+          "likes": 0,
+          "comments": 0,
+          "theme": "空港で腹が膨らむ男性映像",
+          "hook": "離陸前から腹が離陸",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/reel/Dhma_O0vYqX/"
+        },
+        {
+          "date": "2026-12-30 21:56",
+          "type": "reel",
+          "play_count": 550,
+          "likes": 0,
+          "comments": 0,
+          "theme": "タイ サクヤン祝福で跳ねる男性",
+          "hook": "祝福途中で体が跳ね上がった",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/reel/Dhma75IvaeL/"
+        },
+        {
+          "date": "2026-12-31 01:57",
+          "type": "carousel",
+          "play_count": null,
+          "likes": 0,
+          "comments": 0,
+          "theme": "スペインぶどう12粒(カルーセル版)",
+          "hook": "5秒に1粒",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/p/Dhm9RNuHyAU/"
+        },
+        {
+          "date": "2026-12-30 19:07",
+          "type": "carousel",
+          "play_count": null,
+          "likes": 1,
+          "comments": 0,
+          "theme": "2026年一番見られた4本まとめ",
+          "hook": "1位33万回と自己申告",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/p/DhmOZOXvoIP/"
+        }
+      ],
+      "format": "映像転載系リール＋カルーセル同一話、二択アンケート",
+      "faceless": "推測:運営者顔出しなし(他者映像)",
+      "follow_reason_inference": "推測:量産＋衝撃映像の当たりで成長。文化比較の深さは薄い",
+      "follow_cta": "有(全投稿)"
+    },
+    {
+      "rank": 9,
+      "username": "nemono_archive",
+      "name": "ネモノ｜世界の話題・雑学",
+      "url": "https://www.instagram.com/nemono_archive/",
+      "followers": 4605,
+      "post_count": 665,
+      "country_field": "韓国",
+      "bio_summary": "誰かに話したくなる世界の話、驚き雑学/笑える/人の物語、毎日更新フォロー誘導",
+      "growth_28d": {
+        "delta": 1749,
+        "from": 2856,
+        "growth_display": "Follower count is up 61.2% over the past 28 days"
+      },
+      "metric_cards_28d": {
+        "avg_likes": 185.3,
+        "avg_comments": 4.1,
+        "posts_in_covered": 100,
+        "covered_days": 13.5,
+        "posts_per_week": 51.9,
+        "best_format": "Carousel",
+        "window_complete": false
+      },
+      "top_post_30d": {
+        "date": "2026-12-26",
+        "type": "image",
+        "likes": 1141,
+        "comments": 19,
+        "play_count": null,
+        "theme": "大雪役場で犬がストーブ前、職員座れない",
+        "url": "https://www.instagram.com/p/DhcTBqshP2V/"
+      },
+      "recent_posts": [
+        {
+          "date": "2026-12-31 02:33",
+          "type": "carousel",
+          "play_count": null,
+          "likes": 0,
+          "comments": 1,
+          "theme": "北朝鮮IT技術者とみられる人物が帯広企業へ",
+          "hook": "社長は一度も直接会っていない",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/p/DhnBZUAn5ma/"
+        },
+        {
+          "date": "2026-12-31 02:32",
+          "type": "carousel",
+          "play_count": null,
+          "likes": 0,
+          "comments": 1,
+          "theme": "大雪立ち往生CO中毒16分",
+          "hook": "窓5cm開けても防げない",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/p/DhnBRzUH90r/"
+        },
+        {
+          "date": "2026-12-31 02:30",
+          "type": "carousel",
+          "play_count": null,
+          "likes": 0,
+          "comments": 1,
+          "theme": "レコード大賞結果が10分前に投稿",
+          "hook": "発表10分前投稿",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/p/DhnBEdfH0Zr/"
+        },
+        {
+          "date": "2026-12-20 22:18",
+          "type": "reel",
+          "play_count": 1352,
+          "likes": 3,
+          "comments": 1,
+          "theme": "トイレ水はね研究888回シミュレーション",
+          "hook": "ポセイドンのキスを本気研究",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/reel/DhM0OBpNAP1/"
+        },
+        {
+          "date": "2026-12-19 13:03",
+          "type": "reel",
+          "play_count": 1842,
+          "likes": 5,
+          "comments": 1,
+          "theme": "BTK事件フロッピー",
+          "hook": "送ったら追跡される?",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/reel/DhJP3DYy-fx/"
+        },
+        {
+          "date": "2026-12-17 14:59",
+          "type": "reel",
+          "play_count": 4189,
+          "likes": 57,
+          "comments": 3,
+          "theme": "ニホンザル パンチくん死去",
+          "hook": "最後もぬいぐるみそば",
+          "follow_cta": true,
+          "url": "https://www.instagram.com/reel/DhETmLqSW0w/"
+        }
+      ],
+      "format": "写真再現カルーセル＋リール、出典/注意書き、二択質問",
+      "faceless": "推測:運営者顔出しなし",
+      "follow_reason_inference": "推測:時事・感動・事件を毎日量産し保存フォロー定型化",
+      "follow_cta": "有(保存＆フォロー定型)"
+    },
+    {
+      "rank": 10,
+      "username": "feed.on.jp",
+      "name": "フィードオン | 世界の雑学・話題のネタ",
+      "url": "https://www.instagram.com/feed.on.jp/",
+      "followers": 4694,
+      "post_count": 692,
+      "country_field": "韓国",
+      "bio_summary": "世界衝撃実話・話題、ニュースに出ない事件雑学、スクロール止まる物語",
+      "growth_28d": {
+        "delta": 551,
+        "from": 4143,
+        "growth_display": "Follower count is up 13.3% over the past 28 days"
+      },
+      "metric_cards_28d": {
+        "avg_likes": 21.3,
+        "avg_comments": 1.4,
+        "posts_in_covered": 100,
+        "covered_days": 9.9,
+        "posts_per_week": 70.4,
+        "best_format": "Photo",
+        "window_complete": false
+      },
+      "top_post_30d": {
+        "date": "2026-12-25",
+        "type": "image",
+        "likes": 249,
+        "comments": 3,
+        "play_count": null,
+        "theme": "終身刑宣告直後の婚約者へのキス写真",
+        "url": "https://www.instagram.com/p/DhZCxHBqS-c/"
+      },
+      "recent_posts": [
+        {
+          "date": "2026-12-31 00:50",
+          "type": "image",
+          "play_count": null,
+          "likes": 1,
+          "comments": 0,
+          "theme": "火災で7歳里子が妹救出(米)",
+          "hook": "できないと2度ためらった少年",
+          "follow_cta": false,
+          "url": "https://www.instagram.com/p/DhmsZhbKnje/"
+        },
+        {
+          "date": "2026-12-31 00:15",
+          "type": "image",
+          "play_count": null,
+          "likes": 0,
+          "comments": 0,
+          "theme": "金の十字架が銃弾防いだ青年",
+          "hook": "心臓への銃弾を防いだ",
+          "follow_cta": false,
+          "url": "https://www.instagram.com/p/DhmsGSbqwGv/"
+        },
+        {
+          "date": "2026-12-30 23:25",
+          "type": "carousel",
+          "play_count": null,
+          "likes": 14,
+          "comments": 2,
+          "theme": "19歳兄が弟を養う記録",
+          "hook": "夢描く時期に責任",
+          "follow_cta": false,
+          "url": "https://www.instagram.com/p/Dhmr5abmCYQ/"
+        },
+        {
+          "date": "2026-12-30 23:21",
+          "type": "image",
+          "play_count": null,
+          "likes": 0,
+          "comments": 0,
+          "theme": "NY放火事件",
+          "hook": "11歳娘の目の前",
+          "follow_cta": false,
+          "url": "https://www.instagram.com/p/Dhmre9gqwjf/"
+        }
+      ],
+      "format": "写真1枚＋長文キャプション物語、出典表記",
+      "faceless": "推測:運営者顔出しなし(他者写真)",
+      "follow_reason_inference": "推測:感動/衝撃実話の量産。フォロー誘導なしでも成長",
+      "follow_cta": "無(直近・プロフィール共)"
+    }
+  ],
+  "inference_summary": [
+    "事実:少投稿で急成長はshiranakatta.jp(36投稿/+2382)とnazesekai(21投稿/+214)。前者は海外雑学看板だが直近は国内トラブル漫画、後者は英国王室に特化。",
+    "事実:monelitelaboは501投稿だが+2391、トップは靴脱ぎ文化比較漫画2845いいね48コメント。文化比較×漫画の直接競合として最重要。",
+    "推測:伸びる型は(1)狭い連載軸 (2)対比/落差フック (3)カルーセル本編＋リール誘導 or 同一話二形式 (4)末尾フォロー/保存/二択の定型。量産型(nemono/feed/infomate/sekainobug)は週50本超ペース表示で再現コスト高。",
+    "推測:数字フックだけの小規模(umi/moshimo/japan_vs)は再生48-148/play6で停滞。キャラ・対立・感情(共感/怒り/感動)が不足している可能性。",
+    "未取得:保存・シェア・視聴維持・流入元は他アカウント分取得不可のため、フォロー理由は推測に留まる。"
+  ]
+}
