@@ -5,7 +5,7 @@
   "language": "ja",
   "country": "スイス",
   "title": "4人で1万円超！？ 何を食べたの？",
-  "status": "approved_pending_publication",
+  "status": "published",
   "approved_at_jst": "2026-12-30T23:51:43+09:00",
   "asset": {
     "path": "ai-business/workspace/output/agent/20261226-designer-world-friends/switzerland/03-bigmac-sakura-punchline-draft.png",
@@ -25,10 +25,11 @@
     "account": "@monotike",
     "planned_format": "reel",
     "planned_duration_seconds": 12,
-    "published_url": null,
-    "published_at_jst": null,
-    "actual_duration_seconds": null,
-    "video_asset": null
+    "published_url": "https://www.instagram.com/reel/Dhl_i6Sunnd/",
+    "published_at_jst": "2026-12-31T09:58:00+09:00",
+    "actual_duration_seconds": 12,
+    "video_asset": null,
+    "receipt_source": "ai-business/projects/instagram/world-friends/reports/2026-12-31.md; Muse report verified"
   },
   "metrics_file": "ai-business/projects/instagram/world-friends/reports/post-metrics.csv",
   "previous_versions": [
