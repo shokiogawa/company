@@ -1,0 +1,22 @@
+# PARENTING-010 生後0〜3か月 泣く前に気づきたい 赤ちゃんの5つのサイン
+
+- 2026-12-31 11:06 JST オーナー「オケ日本はそれで、育児つくって」画像制作承認。公開承認・Museへの依頼なし。
+- [v2画像](infant-cues-five-v2.png)（1024×1536、blob 048de29a43eb9e95b1249e1e953c07d63c37f6a9）、[実使用プロンプト](image-prompt-v2.md)。旧10選/実践5選共通プロンプトは上書きしない。公開前は9:16へ余白を追加し、文字・注記・UI安全領域を確認。
+- 12/31朝のデータ：実用5選007 16.9hで14,124 Views・平均23秒、008 9.5hで1,721・平均12秒。早期月齢×応答的な日常実践の保存・フォロー転換を仮説として検証。同じ経過（24h/72h/7d）でViews/Skip/平均視聴/実尺/Saves/Follows/Reposts/Reachを記録、因果は断定しない。009比較も別IDで継続。
+
+## 企画・本文・出典
+① 手を口に運ぶ＝空腹かも。泣く前に授乳の準備。② 授乳中に口を閉じる＝満腹かも。無理に飲ませず様子を見る。[CDC](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html) の空腹・満腹サイン。いずれも個人差がある。授乳間隔・量の個別指示優先。
+③ 目がぱっちり・体が静か＝交流の好機。短く話しかける。[AAP新生児の覚醒状態](https://www.healthychildren.org/english/ages-stages/baby/pages/states-of-consciousness-in-newborns.aspx)。
+④ まぶたが重い＝眠いかも。必要な授乳を優先した上で硬く平らな寝床に仰向けで。⑤ 遊び中に顔をそむける＝休憩かも。遊びを一度止めて刺激を減らす。[NHS赤ちゃんのサイン](https://www.nhs.uk/best-start-in-life/baby/baby-basics/bonding-with-your-baby/understanding-your-baby/)・[こども家庭庁安全な睡眠](https://www.cfa.go.jp/policies/boshihoken/kenkou/sids/)。
+上記は公的機関等の目安と具体的な対応提案で、個別サインによる介入効果や発達促進を保証しない。出典12/31確認。
+
+## 投稿キャプション（案）
+生後0〜3か月の赤ちゃん。まだ言葉を話せなくても、手や口、目の動きで気持ちを伝えていることがあります🦦
+
+「お腹が空いたかな？」「少し休みたいのかな？」と、いくつかのサインや普段の様子を合わせて見てみよう。授乳の量や間隔は医師・助産師等からの個別の指示を優先してね。寝るときは仰向けで、硬く平らな寝床に。周りに柔らかい物を置かないようにしよう。
+
+家族で赤ちゃんのサインを見返したいときに保存してね。月齢別の育児知識もフォローでチェック。
+
+出典（公的な目安）：米国CDC（①②） https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html ／米国小児科学会（③） https://www.healthychildren.org/english/ages-stages/baby/pages/states-of-consciousness-in-newborns.aspx ／英国NHS（④⑤） https://www.nhs.uk/best-start-in-life/baby/baby-basics/bonding-with-your-baby/understanding-your-baby/ ／こども家庭庁（安全な睡眠） https://www.cfa.go.jp/policies/boshihoken/kenkou/sids/ 
+※個人差があり、単独のサインで断定せず、実践で同じ効果を保証するものではありません。
+#育児雑学 #新生児 #赤ちゃん #生後0ヶ月 #子育て
