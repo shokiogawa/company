@@ -5,7 +5,7 @@
   "language": "ja",
   "country": "イギリス",
   "title": "いつものランチ、4人で約1万4千円！？ 何を食べたの？",
-  "status": "approved_pending_muse_publication",
+  "status": "published",
   "approved_at_jst": "2026-12-31T11:37:34+09:00",
   "asset": {
     "path": "ai-business/workspace/output/agent/20261226-designer-world-friends/uk/02-curry-layla-debranded-v2-draft.png",
@@ -25,13 +25,19 @@
     "account": "@monotike",
     "planned_format": "reel",
     "planned_duration_seconds": 12,
-    "published_url": null,
-    "published_at_jst": null,
-    "actual_duration_seconds": null,
+    "published_url": "https://www.instagram.com/reel/DhmREJ_vGAl/",
+    "published_at_jst": "2026-12-31T12:30:00+09:00",
+    "actual_duration_seconds": 12,
     "video_asset": null,
     "requested_slot_jst": "2026-12-31T12:00:00+09:00",
     "publisher": "Muse",
-    "approval": "オーナー「おけ、昼に投稿しよう」「museに伝えて」(11:37 JST)。昼枠各1回。公開確認前に公開済みへ変更しない。"
+    "approval": "オーナー「おけ、昼に投稿しよう」「museに伝えて」(11:37 JST)。昼枠各1回。公開確認前に公開済みへ変更しない。",
+    "verification_source": "ai-business/projects/instagram/world-friends/reports/2026-12-31.md",
+    "measurement_due_jst": {
+      "h24": "2027-01-01T12:30:00+09:00",
+      "h72": "2027-01-03T12:30:00+09:00",
+      "d7": "2027-01-07T12:30:00+09:00"
+    }
   },
   "metrics_file": "ai-business/projects/instagram/world-friends/reports/post-metrics.csv",
   "superseded_assets": [

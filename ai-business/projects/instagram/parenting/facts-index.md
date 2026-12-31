@@ -16,7 +16,7 @@
 |[007 生後1〜4か月 実践5選](experiments/2026-12-30-infant-1-4-months-10/README.md)|[公開済み](https://www.instagram.com/reel/Dhj9zPcMvSO/)|2026-12-30 15:04 JST|
 |[008 生後6〜9か月 雑学10選](experiments/2026-12-30-infant-6-9-months-10/README.md)|[公開済み](https://www.instagram.com/reel/DhkwkvXsl_3/)（旧v2保留）|2026-12-30 22:28 JST|
 |[009 生後6〜9か月 実践5選](experiments/2026-12-30-infant-6-9-months-practical-5/README.md)|[公開済み](https://www.instagram.com/reel/Dhl_hExuvvt/)|2026-12-31 09:57 JST|
-|[010 生後0〜3か月 サイン5選](experiments/2026-12-31-infant-cues-5/README.md)|昼枠承認済み・Muse公開確認待ち|—|
+|[010 生後0〜3か月 サイン5選](experiments/2026-12-31-infant-cues-5/README.md)|[公開済み](https://www.instagram.com/reel/DhmRNC-v-ba/)|2026-12-31 12:31 JST|
 
 初回照合は[日報](reports/2026-12-29.md)とMuseの2026-12-29 23:12 JST集計（胎児10選・スマホ・新生児10選・抱き歩きの4本）。旧版の企画書より公開実績を優先。下の番号は台帳内の識別子。文言は要約。
 
