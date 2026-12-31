@@ -20,7 +20,7 @@
 
 |[011 最初の30日・体の変化10選](experiments/2026-12-31-first-30-days-10/README.md)|[公開済み](https://www.instagram.com/reel/Dhm_IY1PKZN/)|2026-12-31 19:13 JST|
 
-|[012 生後2か月ごろ かわいい反応5選](experiments/2026-12-31-two-month-cute-reactions-5/README.md)|画像完成・公開承認待ち|—|
+|[012 生後2か月ごろ かわいい反応5選](experiments/2026-12-31-two-month-cute-reactions-5/README.md)|試験公開承認・1/1朝枠依頼予定|—|
 
 初回照合は[日報](reports/2026-12-29.md)とMuseの2026-12-29 23:12 JST集計（胎児10選・スマホ・新生児10選・抱き歩きの4本）。旧版の企画書より公開実績を優先。下の番号は台帳内の識別子。文言は要約。
 
