@@ -8,17 +8,19 @@
   "status": "draft_pending_owner_approval",
   "approved_at_jst": null,
   "asset": {
-    "path": "ai-business/workspace/output/agent/20261226-designer-world-friends/italy/03-coperto-sakura-v1-draft.png",
-    "git_blob_sha": "c8089e87e499c377f163ca9af6f9c56c763195e0"
+    "path": "ai-business/workspace/output/agent/20261226-designer-world-friends/italy/04-coperto-sakura-v2-draft.png",
+    "git_blob_sha": "9a0ba57d6a018f14018fa1ceed0c854d3bb59e11",
+    "version": 2
   },
   "prompt": {
-    "file": "ai-business/projects/instagram/world-friends/posts/JP-ITALY-002/prompt-v1.md",
+    "file": "ai-business/projects/instagram/world-friends/posts/JP-ITALY-002/prompt-v2.md",
     "template_path": "ai-business/projects/instagram/world-friends/prompts/domestic-price-hook-rotation.md",
-    "reference_git_blob_sha": "253d962ed9891d87e7dc9ba61d813733f6e926bf",
-    "variant": "JP2 金額＋文化差＋掛け合い、さくら左固定・青ざめ3コマ目だけ"
+    "reference_git_blob_sha": "c8089e87e499c377f163ca9af6f9c56c763195e0",
+    "variant": "JP2 金額＋文化差＋掛け合い、さくら左固定・青ざめ3コマ目だけ・v2円換算と柔らかいオチ",
+    "previous_file": "ai-business/projects/instagram/world-friends/posts/JP-ITALY-002/prompt-v1.md"
   },
   "experiment": "ai-business/projects/instagram/world-friends/posts/JP-ITALY-002/experiment.md",
-  "caption": "🇮🇹 イタリアでピザを食べた4人。何も追加で頼んでいないのに、なぜ8ユーロ？🍕\n\n旅メモ：イタリアの一部の飲食店では、席料（coperto）がかかることがあります。今回はSospiroloのRosolin公式メニューにある1人2ユーロを例に、4人で8ユーロと計算しました。料金・有無は店によって異なります。会話・店内は創作、提携なし。出典（2026-12-31確認）：https://rosolinpizzeria.it/menu\n#世界の友だち #イタリア旅行 #イタリア文化 #四コマ漫画 #海外雑学",
+  "caption": "🇮🇹 イタリアでピザを食べた4人。何も追加で頼んでいないのに、なぜ8ユーロ？🍕\n\n旅メモ：イタリアの一部の飲食店では、席料（coperto）がかかることがあります。今回はSospiroloのRosolin公式メニューにある1人2ユーロを例に、4人で8ユーロと計算しました。8ユーロ×172.23円＝1,377.84円（約1,380円、ECB 2026-12-30参考レート、換算手数料別）。料金・有無は店によって異なります。会話・店内は創作、提携なし。出典（2026-12-31確認）：https://rosolinpizzeria.it/menu と https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261230.pdf\n#世界の友だち #イタリア旅行 #イタリア文化 #四コマ漫画 #海外雑学",
   "publication": {
     "platform": "instagram",
     "account": "@monotike",
@@ -28,5 +30,12 @@
     "published_at_jst": null,
     "actual_duration_seconds": null
   },
-  "metrics_file": "ai-business/projects/instagram/world-friends/reports/post-metrics.csv"
+  "metrics_file": "ai-business/projects/instagram/world-friends/reports/post-metrics.csv",
+  "previous_assets": [
+    {
+      "path": "ai-business/workspace/output/agent/20261226-designer-world-friends/italy/03-coperto-sakura-v1-draft.png",
+      "git_blob_sha": "c8089e87e499c377f163ca9af6f9c56c763195e0",
+      "status": "superseded_not_for_publication"
+    }
+  ]
 }
