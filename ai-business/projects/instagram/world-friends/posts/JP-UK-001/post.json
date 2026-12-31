@@ -37,5 +37,10 @@
       "git_blob_sha": "801f2d27cf1ed2a7cbd523fa618fa96c3b512941",
       "status": "superseded_do_not_publish"
     }
-  ]
+  ],
+  "asset_review": {
+    "status": "owner_selected_for_review_approved_artwork",
+    "selected_at_jst": "2026-12-31T11:06:39+09:00",
+    "notes": "オーナー「オケ日本はそれで、育児つくって」。画像版の選択・確認。公開は未明示承認。"
+  }
 }
