@@ -5,7 +5,7 @@
   "language": "ja",
   "country": "ベトナム",
   "title": "4人で24万ドン！？ ランチ代、足りる？",
-  "status": "approved_for_muse_publication",
+  "status": "published",
   "approved_at_jst": "2026-12-31T18:39:39+09:00",
   "asset": {
     "path": "ai-business/workspace/output/agent/20261226-designer-world-friends/vietnam/01-pho-ana.png",
@@ -24,10 +24,11 @@
     "account": "@monotike",
     "planned_format": "reel",
     "planned_duration_seconds": 12,
-    "published_url": null,
-    "published_at_jst": null,
-    "actual_duration_seconds": null,
-    "video_asset": null
+    "published_url": "https://www.instagram.com/reel/Dhm_B7zvdMn/",
+    "published_at_jst": "2026-12-31T19:12:00+09:00",
+    "actual_duration_seconds": 12,
+    "video_asset": null,
+    "confirmation": "Muse報告 ug3vNQiEFShQby1ibRDBH5 / 全社日報 / オーナー19:26投稿確認（時刻は分単位）"
   },
   "metrics_file": "ai-business/projects/instagram/world-friends/reports/post-metrics.csv",
   "approval_scope": "JP-VN-001 v1 only; Muse publisher; preflight required"
