@@ -1,0 +1,7 @@
+{
+  "width": 640, "height": 360, "fps": 24, "samples": 5, "seed": 91,
+  "shots": [
+    {"scene":"hop", "seconds":3, "params":{"jump":1.02,"color":"ffb00f"}},
+    {"scene":"orbits","seconds":4,"params":{"speed":1}}
+  ]
+}
