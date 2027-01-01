@@ -1,5 +1,5 @@
 {
-  "status": "draft_owner_review",
+  "status": "held_owner_feedback",
   "account": "@kosod_zatugaku",
   "hypothesis_ids": [
     "P1",
@@ -19,5 +19,6 @@
     24,
     72,
     168
-  ]
+  ],
+  "hold_reason": "2027-01-01 14:20 JST オーナー「あまり面白くない」。成長の変化10選へ変更。公開不可・旧素材保持。"
 }
