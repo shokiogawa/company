@@ -1,0 +1,24 @@
+{
+  "id": "JP-SG-CHOPE-DRAFT",
+  "account": "monotike",
+  "title": "シンガポール編｜誰もいないのに、座れない！？",
+  "image": "image-v2.png",
+  "git_blob": "cf022626c05508aaebf17ef77c3a58789223e129",
+  "caption": "caption-v2.md",
+  "duration_seconds": 12,
+  "status": "draft_pending_owner_review",
+  "published": false,
+  "owner_approved": false,
+  "hypotheses": [
+    "JP2",
+    "JP4",
+    "JP3"
+  ],
+  "primary_metric": "follows_per_10000_views",
+  "measurement": [
+    "24h",
+    "72h",
+    "7d"
+  ],
+  "notes": "制作のみ。承認前の公開・投稿予約・Museへの投稿依頼禁止、v1旧版。"
+}
