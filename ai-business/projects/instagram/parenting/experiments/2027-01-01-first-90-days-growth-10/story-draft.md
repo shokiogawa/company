@@ -35,3 +35,6 @@ P011 最初の30日10選 9 follows（19時間、likes26、コメント0）、P00
 
 ## 画像制作
 14:23 JST オーナー画像作成指示。image-v1.png（1024×1536）、prompt-v1.md、caption-v1.md、production-draft-v1.json を登録。公開未承認。
+
+## 14:39 JST 公開承認
+オーナー承認、PARENTING-017 v1のみMuseへ依頼。実公開は未確認。測定は実公開起点。

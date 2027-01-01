@@ -1,5 +1,5 @@
 {
-  "status": "draft_owner_review",
+  "status": "approved_pending_muse_publication",
   "account": "@kosod_zatugaku",
   "hypothesis_ids": [
     "P1",
@@ -13,12 +13,17 @@
   "image_sha256": "d9738b6cf660ee3d9ab3f303c6161f46bf350875911e73c085a0feaf881a825a",
   "image_git_blob_sha": "91820c9bcee5774e31da9e568de415ed8a424a76",
   "planned_reel_seconds": 20,
-  "publish_approved": false,
+  "publish_approved": true,
   "published_at": null,
   "post_url": null,
   "measure_after_hours": [
     24,
     72,
     168
-  ]
+  ],
+  "post_id": "PARENTING-017",
+  "approved_at_jst": "2027-01-01T14:39:11+09:00",
+  "approval_source": "オーナー「オッケそれで育児アカウントは投稿しよう」",
+  "publisher": "Muse",
+  "requested_window": "2027-01-01 14:39 JST以降、当日昼・午後枠"
 }

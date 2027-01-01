@@ -28,7 +28,7 @@
 
 |[015 顔の特徴5選（家族研究版v3）](experiments/2027-01-01-facial-traits-5/README-v3.md)|本人投稿用素材・公開未確認、v2は旧版|—|
 |[016 受け継ぐ特徴5選](experiments/2027-01-01-inherited-traits-5/README.md)|オーナー不採用・投稿不可|—|
-|[最初の90日・体の変化10選](experiments/2027-01-01-first-90-days-growth-10/story-draft.md)|画像制作済み・公開未承認|—|
+|[017 最初の90日・体の変化10選](experiments/2027-01-01-first-90-days-growth-10/story-draft.md)|オーナー公開承認済み・Muse公開確認待ち|—|
 |[新生児の不思議な仕草案](experiments/2027-01-01-newborn-gestures-draft/story-draft.md)|画像制作済み・オーナー保留（公開不可）|—|
 
 初回照合は[日報](reports/2026-12-29.md)とMuseの2026-12-29 23:12 JST集計（胎児10選・スマホ・新生児10選・抱き歩きの4本）。旧版の企画書より公開実績を優先。下の番号は台帳内の識別子。文言は要約。
