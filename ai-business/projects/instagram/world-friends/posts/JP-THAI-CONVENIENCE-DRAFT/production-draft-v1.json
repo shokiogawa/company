@@ -1,0 +1,23 @@
+{
+  "status": "draft_owner_review",
+  "account": "@monotike",
+  "hypothesis_ids": [
+    "JP1",
+    "JP4"
+  ],
+  "image": "image-v1.png",
+  "prompt": "prompt-v1.md",
+  "caption": "caption-v1.md",
+  "source": "story-draft.md",
+  "image_git_blob_sha": "bfdd4d2f3c146d93d0c7be5d5f080c3d9716b5b9",
+  "image_sha256": "8d6de3d61a5302b05082c8f5194da081f4ffe4b7195e06042b60298ab4c5a038",
+  "planned_reel_seconds": 12,
+  "publish_approved": false,
+  "published_at": null,
+  "post_url": null,
+  "measure_after_hours": [
+    24,
+    72,
+    168
+  ]
+}

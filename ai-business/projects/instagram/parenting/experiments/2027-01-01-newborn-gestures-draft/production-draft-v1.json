@@ -1,0 +1,23 @@
+{
+  "status": "draft_owner_review",
+  "account": "@kosod_zatugaku",
+  "hypothesis_ids": [
+    "P1",
+    "P3-retest"
+  ],
+  "image": "image-v1.png",
+  "prompt": "prompt-v1.md",
+  "caption": "caption-v1.md",
+  "source": "story-draft.md",
+  "image_git_blob_sha": "8e60eecb6bdbc137635e6f3ba54e00eb0edd15f2",
+  "image_sha256": "1a819c861e35fee1f1ca05f55e1333a349b73a0248c5b17bd442cb4e5af5e4e3",
+  "planned_reel_seconds": 20,
+  "publish_approved": false,
+  "published_at": null,
+  "post_url": null,
+  "measure_after_hours": [
+    24,
+    72,
+    168
+  ]
+}
