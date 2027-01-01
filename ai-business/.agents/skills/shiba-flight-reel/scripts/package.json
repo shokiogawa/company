@@ -1,0 +1,1 @@
+{"name":"shiba-flight-reel","private":true,"scripts":{"bundle":"esbuild scene.js --bundle --outfile=b.js --log-level=warning"},"dependencies":{"three":"0.188.0","esbuild":"0.28.2"}}
