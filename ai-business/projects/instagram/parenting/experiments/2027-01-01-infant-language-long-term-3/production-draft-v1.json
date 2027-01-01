@@ -1,5 +1,5 @@
 {
-  "status": "draft_visual_correction_needed",
+  "status": "superseded_by_external_corrected_published_asset",
   "account": "kosod_zatugaku",
   "hypotheses": [
     "P4",
@@ -14,5 +14,13 @@
   "published": false,
   "owner_approved": false,
   "owner_feedback": "2027-01-01 17:12 原稿を評価、画像作成指示。個人的にためになるし次の投稿を見たいとの評価（定性情報であって実測転換ではない）",
-  "visual_correction": "3項目目の余分な赤ちゃんの顔を消し、footerの文言を自然にする。画像生成制限429、リセット20:11:48 JST予定。未公開。"
+  "visual_correction": "3項目目の余分な赤ちゃんの顔を消し、footerの文言を自然にする。画像生成制限429、リセット20:11:48 JST予定。未公開。",
+  "publication_report": {
+    "url": "https://www.instagram.com/reel/DhpXZJUu5KU/",
+    "published_at_jst": "2027-01-01T17:24:00+09:00",
+    "actual_duration_seconds": 20,
+    "source": "Muse YfqCu9A5Y4Di5eSB37NvKz and company daily",
+    "asset": "corrected from image-v1.png by Muse per report; exact file and hash not received",
+    "approval": "17:12 user approved text/image creation; separate public approval not observed in this chat. Reported external publication, permission not inferred."
+  }
 }
