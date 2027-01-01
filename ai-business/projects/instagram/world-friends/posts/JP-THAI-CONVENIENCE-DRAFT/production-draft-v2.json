@@ -1,5 +1,5 @@
 {
-  "status": "approved_pending_muse_publication",
+  "status": "published",
   "account": "@monotike",
   "hypothesis_ids": [
     "JP1",
@@ -13,8 +13,8 @@
   "image_sha256": "aad38655e7fbd35b90b6cfd83dd08f1aa3cedd8a0f42cf1d8c70fd35463a5559",
   "planned_reel_seconds": 12,
   "publish_approved": true,
-  "published_at": null,
-  "post_url": null,
+  "published_at": "2027-01-01T15:02:50+09:00",
+  "post_url": "https://www.instagram.com/reel/DhpHN-rPMYX/",
   "measure_after_hours": [
     24,
     72,
@@ -26,5 +26,6 @@
   "approval_source": "オーナー「オッケ投稿しよう」",
   "publisher": "Muse",
   "requested_window": "2027-01-01 14:59 JST以降の当日午後枠",
-  "forecast": "forecast-v2.md"
+  "forecast": "forecast-v2.md",
+  "reel_seconds": 12
 }
