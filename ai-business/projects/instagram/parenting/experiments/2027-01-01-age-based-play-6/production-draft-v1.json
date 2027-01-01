@@ -1,5 +1,5 @@
 {
-  "status": "draft_owner_review",
+  "status": "superseded_by_v2_review_candidate",
   "account": "kosod_zatugaku",
   "hypotheses": [
     "P1",
@@ -13,5 +13,6 @@
   "prompt": "prompt-v1.md",
   "caption": "caption-v1.md",
   "published": false,
-  "owner_approved": false
+  "owner_approved": false,
+  "superseded_by": "production-draft-v2.json"
 }
