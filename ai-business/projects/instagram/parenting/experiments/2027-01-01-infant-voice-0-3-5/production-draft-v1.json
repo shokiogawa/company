@@ -1,0 +1,20 @@
+{
+  "status": "draft_owner_review",
+  "account": "kosod_zatugaku",
+  "hypotheses": [
+    "P1",
+    "P4",
+    "P5",
+    "月齢別シリーズによるフォロー転換",
+    "具体的言語発達研究×実用性"
+  ],
+  "asset": "image-v1.png",
+  "sha256": "793db93cca84f3f4471d24c892ced6971d841fe554963207d4e45e1ee60c8848",
+  "git_blob": "3a5c93d7d509868c3d992a5754639618a46a5ba1",
+  "prompt": "prompt-v1.md",
+  "caption": "caption-v1.md",
+  "published": false,
+  "owner_approved": false,
+  "predecessor": "../2027-01-01-age-based-play-6/production-draft-v3.json",
+  "next_topic": "生後4〜6か月 声とことばの発達（候補）"
+}
