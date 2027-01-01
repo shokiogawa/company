@@ -1,0 +1,18 @@
+{
+  "status": "draft_visual_correction_needed",
+  "account": "kosod_zatugaku",
+  "hypotheses": [
+    "P4",
+    "P5",
+    "行動→学び→研究アウトカムの具体性によるF/10k Views向上"
+  ],
+  "asset": "image-v1.png",
+  "sha256": "c19e2b16a3efb95035d8534dfe7eda322b7b53ed049cc27c8df2d91ca0568aed",
+  "git_blob": "a49537db631907b37af79eb84d0082607f3ac725",
+  "prompt": "prompt-v1.md",
+  "caption": "caption-v1.md",
+  "published": false,
+  "owner_approved": false,
+  "owner_feedback": "2027-01-01 17:12 原稿を評価、画像作成指示。個人的にためになるし次の投稿を見たいとの評価（定性情報であって実測転換ではない）",
+  "visual_correction": "3項目目の余分な赤ちゃんの顔を消し、footerの文言を自然にする。画像生成制限429、リセット20:11:48 JST予定。未公開。"
+}
