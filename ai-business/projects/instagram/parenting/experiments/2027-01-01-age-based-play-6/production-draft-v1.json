@@ -1,0 +1,17 @@
+{
+  "status": "draft_owner_review",
+  "account": "kosod_zatugaku",
+  "hypotheses": [
+    "P1",
+    "P4",
+    "P5",
+    "探索: 月齢別の実用性"
+  ],
+  "asset": "image-v1.png",
+  "sha256": "5c98e1ef05ba573def6239a38be7afa0b25c77ff7013280053c83f32ba5afec6",
+  "git_blob": "c7aa2b9b904f34a522922ef7bd95aadbeda2e8a8",
+  "prompt": "prompt-v1.md",
+  "caption": "caption-v1.md",
+  "published": false,
+  "owner_approved": false
+}
