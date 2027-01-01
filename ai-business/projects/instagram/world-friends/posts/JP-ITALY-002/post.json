@@ -5,7 +5,7 @@
   "language": "ja",
   "country": "イタリア",
   "title": "頼んでないのに8ユーロ!?",
-  "status": "draft_pending_owner_approval",
+  "status": "published",
   "approved_at_jst": null,
   "asset": {
     "path": "ai-business/workspace/output/agent/20261226-designer-world-friends/italy/05-coperto-sakura-v3-draft.png",
@@ -26,9 +26,11 @@
     "account": "@monotike",
     "planned_format": "reel",
     "planned_duration_seconds": 12,
-    "published_url": null,
-    "published_at_jst": null,
-    "actual_duration_seconds": null
+    "published_url": "https://www.instagram.com/reel/Dhoh6CvuhsO/",
+    "published_at_jst": "2027-01-01T09:36:00+09:00",
+    "actual_duration_seconds": 12,
+    "receipt_source": "Muse shoki FHtPf8yJE4FbTywPfQkyQ3 and company daily 2027-01-01 09:32–09:37 JST",
+    "approval_record_note": "Muse日報は承認済みと記載するが、既存台帳approved_at_jst=nullおよび本チャットの承認待ち記録と不一致。承認日時は確認できていない。再依頼なし。"
   },
   "metrics_file": "ai-business/projects/instagram/world-friends/reports/post-metrics.csv",
   "previous_assets": [
