@@ -1,0 +1,23 @@
+{
+  "account": "kosod_zatugaku",
+  "title": "0歳の遊びで見えた 赤ちゃんの10の力",
+  "image": "image-v2.png",
+  "caption": "caption-v2.md",
+  "image_sha256": "109c5ab99d293b86fb0a54900bab38da363a264dd621c16f9ec9cc227e780144",
+  "git_blob": "cd9145d604cbda9ceeb552b53da9bf136b1bd510",
+  "duration_seconds": 20,
+  "status": "owner_approved_pending_muse",
+  "owner_approved_jst": "2027-01-01 21:07:34",
+  "approval_scope": "today only, fourth post, single reel, v2, no duplicate",
+  "published": false,
+  "hypotheses": [
+    "P2",
+    "H-AB-10"
+  ],
+  "primary_metric": "follows_per_10000_views",
+  "measurement": [
+    "24h",
+    "72h",
+    "7d"
+  ]
+}
