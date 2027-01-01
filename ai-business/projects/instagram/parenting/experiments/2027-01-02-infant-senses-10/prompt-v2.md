@@ -1,0 +1,4 @@
+# 使用プロンプト v2
+参照：直前v1画像
+
+Revise the immediately previous generated Japanese infographic only. Preserve ALL other text, title, 10 rows, number labels, colors, icons and layout exactly. Replace the subtitle of row 01 with verbatim:「生後2日、母親20.5秒／他の女性11.1秒。」 (this specifies the mean head orientation times, not a ratio). Replace row 07 subtitle with verbatim:「誕生数時間、大小と音量の対応に反応。」 Replace row 08 subtitle with verbatim:「2か月児、歌う人の目を見る時機が同期。」 Do not change anything else. Keep the subtitles fully within the left text area, no mistaken Japanese characters. A complete tall portrait poster with all rows and footnotes.

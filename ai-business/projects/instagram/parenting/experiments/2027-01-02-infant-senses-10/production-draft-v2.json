@@ -1,0 +1,25 @@
+{
+  "account": "kosod_zatugaku",
+  "title": "生まれて3か月まで 赤ちゃんの感覚10選",
+  "image": "image-v2.png",
+  "image_git_blob": "915c679c61eae223d70038d2c5065e8840c33a2d",
+  "caption": "caption-v2.md",
+  "status": "draft_unapproved",
+  "published": false,
+  "owner_approved_jst": null,
+  "duration_seconds_proposed": 20,
+  "hypotheses": [
+    "P1",
+    "P2",
+    "H-P-11",
+    "P4",
+    "P5"
+  ],
+  "primary_metric": "follows_per_10000_views",
+  "planned_measurement": [
+    "24h",
+    "72h",
+    "7d"
+  ],
+  "note": "新規制作・未承認。旧v1使用不可。投稿・Muse依頼なし。"
+}
