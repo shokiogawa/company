@@ -15,3 +15,7 @@
 
 ## 2027-01-01 09:36 JST Muse公開報告
 v3 12秒 https://www.instagram.com/reel/Dhoh6CvuhsO/ 。実績未取得。報告と台帳の承認記録不一致（approved_at_jst=null）を明記、再投稿なし。24h/72h/7d実公開起点で計測。
+
+
+## 1/1 12:08〜12:15 JST 初動
+2.5h、3,643 Views／2,752 Viewers、Skip33.8%、平均7秒（実尺12）、4 likes・0コメント・1 repost・0 Follows・プロフィール活動0。F/1万Views=0、F/千Viewers=0。保存等未取得。英国2.7h、VN3hより平均視聴が短い、JP2転換改善は未確認。24h/72h/7dを待つ。[日報](../../../../../reports/daily/2027-01-01.md)
