@@ -1,0 +1,19 @@
+{
+  "status": "draft_owner_review",
+  "account": "kosod_zatugaku",
+  "hypotheses": [
+    "P1",
+    "P4",
+    "P5",
+    "行動→効果、次回予告によるフォロー転換"
+  ],
+  "asset": "image-v3.png",
+  "sha256": "86d5f54759960ad2db6943d8be86da8d13445e2606da9e1b4c713e222e7b9865",
+  "git_blob": "884a8f9752bef6cee3bd111c5021377cae978bd3",
+  "prompt": "prompt-v3.md",
+  "caption": "caption-v3.md",
+  "published": false,
+  "owner_approved": false,
+  "reference": "image-v2.png",
+  "next_topic": "生後0〜3か月 声とことばの発達（次回企画候補）"
+}

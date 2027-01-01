@@ -1,5 +1,5 @@
 {
-  "status": "draft_owner_review",
+  "status": "superseded_by_v3_review_candidate",
   "account": "kosod_zatugaku",
   "hypotheses": [
     "P1",
@@ -15,5 +15,6 @@
   "published": false,
   "owner_approved": false,
   "reference": "image-v1.png",
-  "next_topic": "生後0〜3か月 声とことばの発達（次回企画候補）"
+  "next_topic": "生後0〜3か月 声とことばの発達（次回企画候補）",
+  "superseded_by": "production-draft-v3.json"
 }
