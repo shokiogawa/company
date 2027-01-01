@@ -20,7 +20,7 @@
 
 |[011 最初の30日・体の変化10選](experiments/2026-12-31-first-30-days-10/README.md)|[公開済み](https://www.instagram.com/reel/Dhm_IY1PKZN/)|2026-12-31 19:13 JST|
 
-|[012 生後2か月ごろ かわいい反応5選](experiments/2026-12-31-two-month-cute-reactions-5/README.md)|試験公開承認・1/1朝枠依頼予定|—|
+|[012 生後2か月ごろ かわいい反応5選](experiments/2026-12-31-two-month-cute-reactions-5/README.md)|[公開済み](https://www.instagram.com/reel/DhohWabOYuE/)|2027-01-01 09:32 JST|
 
 |[013 性格はパパ似？ママ似？](experiments/2026-12-31-personality-heritability/README.md)|本人投稿意向・公開未確認|—|
 
