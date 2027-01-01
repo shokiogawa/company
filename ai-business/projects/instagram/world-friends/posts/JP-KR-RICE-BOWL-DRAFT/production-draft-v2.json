@@ -1,0 +1,22 @@
+{
+  "account": "monotike",
+  "title": "世界の友だち 韓国編 ご飯茶碗、持っちゃダメ！？",
+  "image": "image-v2.png",
+  "caption": "caption-v2.md",
+  "image_sha256": "03cca7c2d7163ee0ccfab966699eb2bac7bb36eeb887e3f6a8f96e884537d344",
+  "git_blob": "9b4fed993e07f0600c3ce76aa3d2a3fa3a732abd",
+  "duration_seconds": 12,
+  "status": "owner_approved_pending_muse",
+  "owner_approved_jst": "2027-01-01 21:10:00",
+  "approval_scope": "today only, domestic third post, single v2 reel, no duplicate",
+  "published": false,
+  "hypotheses": [
+    "JP2-culture",
+    "JP4"
+  ],
+  "measurement": [
+    "24h",
+    "72h",
+    "7d"
+  ]
+}
