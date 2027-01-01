@@ -40,20 +40,20 @@
 
 | 指標 | 24h | 72h | 7d |
 |---|---|---|---|
-| 計測日時 JST | 2026-12-30 16:54（投稿から約24時間、insights as_of） | 未計測 | 未計測 |
-| Views（再生数） | 27,326 | 未計測 | 未計測 |
-| リーチしたアカウント数 | Accounts reachedは未提供。Viewers 18,606（推定） | 未計測 | 未計測 |
-| スキップ率（%・インサイトの定義/分母を記録） | Reels skip rate 39.5%（最初の3秒でスキップしたViews÷初回Views） | 未計測 | 未計測 |
-| 3秒以降視聴率（取得可能な場合） | 60.5%（100−39.5の補数として算出） | 未計測 | 未計測 |
-| 平均視聴時間（秒） | Average watch time 17s | 未計測 | 未計測 |
-| 総視聴時間（秒） | Watch time 3d 17h 37m 41s（322,661秒） | 未計測 | 未計測 |
-| 平均視聴時間÷動画尺（%） | 85%（17÷20、完了率ではない） | 未計測 | 未計測 |
-| 完了率（取得可能な場合） | 未提供（Reels Retention Graph: Not available） | 未計測 | 未計測 |
-| 保存数・シェア数 | Saves 0／Shares未提供（Not available、0ではない）／Reposts 1 | 未計測 | 未計測 |
-| いいね・コメント | Likes 33／Comments 1 | 未計測 | 未計測 |
-| 投稿経由フォロー・プロフィールアクセス | Follows 4／Profile activity 4 | 未計測 | 未計測 |
-| 保存/シェア/フォロー各1,000リーチ当たり | Accounts reached未提供のためViewers 18,606基準で算出: Saves 0.00／Shares算出不可／Follows 0.21（各1,000 Viewers当たり） | 未計測 | 未計測 |
-| 視聴維持曲線・離脱地点（取得できる場合） | 未提供（Not available） | 未計測 | 未計測 |
+| 計測日時 JST | 2026-12-30 16:54（投稿から約24時間、insights as_of） | 2027-01-01 16:53（投稿から約72時間、insights取得） | 未計測 |
+| Views（再生数） | 27,326 | 28,578 | 未計測 |
+| リーチしたアカウント数 | Accounts reachedは未提供。Viewers 18,606（推定） | Accounts reachedは未提供。Viewers 19,412（推定） | 未計測 |
+| スキップ率（%・インサイトの定義/分母を記録） | Reels skip rate 39.5%（最初の3秒でスキップしたViews÷初回Views） | Reels skip rate 39.3%（同定義） | 未計測 |
+| 3秒以降視聴率（取得可能な場合） | 60.5%（100−39.5の補数として算出） | 60.7%（100−39.3の補数として算出） | 未計測 |
+| 平均視聴時間（秒） | Average watch time 17s | Average watch time 17s | 未計測 |
+| 総視聴時間（秒） | Watch time 3d 17h 37m 41s（322,661秒） | Watch time 3d 22h 30m 4s（340,204秒） | 未計測 |
+| 平均視聴時間÷動画尺（%） | 85%（17÷20、完了率ではない） | 85%（17÷20、完了率ではない） | 未計測 |
+| 完了率（取得可能な場合） | 未提供（Reels Retention Graph: Not available） | 未提供（Reels Retention Graph: Not available） | 未計測 |
+| 保存数・シェア数 | Saves 0／Shares未提供（Not available、0ではない）／Reposts 1 | Saves表示0だが投稿別値とアカウント全体値の不一致のため未取得扱い／Shares未提供（Not available、0ではない）／Reposts 1 | 未計測 |
+| いいね・コメント | Likes 33／Comments 1 | Likes 34／Comments 1 | 未計測 |
+| 投稿経由フォロー・プロフィールアクセス | Follows 4／Profile activity 4 | Follows 5／Profile activity 5 | 未計測 |
+| 保存/シェア/フォロー各1,000リーチ当たり | Accounts reached未提供のためViewers 18,606基準で算出: Saves 0.00／Shares算出不可／Follows 0.21（各1,000 Viewers当たり） | Accounts reached未提供のためViewers 19,412基準: Saves未取得のため算出不可／Shares算出不可／Follows 0.26（1,000 Viewers当たり）、Follows 1.75（10,000 Views当たり） | 未計測 |
+| 視聴維持曲線・離脱地点（取得できる場合） | 未提供（Not available） | 未提供（Not available） | 未計測 |
 
 注：平均視聴時間÷尺は完了率ではない。ループや再視聴の影響で100%を超える可能性がある。3秒以降視聴率とスキップ率は定義が補数関係の場合のみ換算する。公開プラットフォームの実際の定義・分母に従う。
 
@@ -75,3 +75,9 @@
 - 次回実験ID：PARENTING-006（胎児10選Part2）等の24h計測と比較。
 
 Museへ：上記の投稿後記録をこのファイルへ追記し、次回の企画・画像制作を担当するChatGPTとSupermemory shokiに共有する。公開日時・アカウント・素材が確認できるまでは投稿を行わない。既存の他アカウントのキューは変更しない。
+
+### 72h計測追記（2027-01-01 16:53 JST取得）
+- 観測された事実: Views 28,578（24h 27,326から+1,252、+4.6%）、Viewers 19,412（+806）、Reels skip rate 39.3%、Average watch time 17s（20秒尺、平均÷尺85%）、Watch time 3d 22h 30m 4s、Likes 34、Comments 1、Reposts 1、Follows 5（24h 4から+1）、Profile activity 5。Shares・Content interactions・Reels Retention Graphは未提供（Not available）で0ではない。投稿別Savesは表示0だがアカウント全体値との不一致が確認済みのため未取得扱い。
+- 視聴者内訳: Women 91.6%／Men 8.4%、25-34歳61.7%・35-44歳21.6%・18-24歳8.1%、Japan 99.1%。流入はReels tab 52.7%・Explore 46.5%・Feed 0.4%・Profile 0.3%。非フォロワー99.9%。
+- 考察（推測と分離）: 24h→72hの伸びはViews +4.6%にとどまり、配布の山は初日側にあった事実と整合する。Average watch time 17s・Skip 39.3%は24hとほぼ同水準で維持。Followsは累計5（1.75/10,000 Views）でフォロー転換は引き続き弱い。単独投稿のため形式の因果は断定しない。
+- 次: 7d計測（2027-01-05 16:52頃）で同指標を記録する。
