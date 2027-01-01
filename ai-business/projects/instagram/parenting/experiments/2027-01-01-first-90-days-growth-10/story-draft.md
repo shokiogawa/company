@@ -38,3 +38,6 @@ P011 最初の30日10選 9 follows（19時間、likes26、コメント0）、P00
 
 ## 14:39 JST 公開承認
 オーナー承認、PARENTING-017 v1のみMuseへ依頼。実公開は未確認。測定は実公開起点。
+
+## 14:54 JST 公開確認
+Muse文書 FzgsuKxgzYcoJKbt4uNTvN と日報一致。https://www.instagram.com/reel/DhpGOfVvhTY/ 20秒、出典10件キャプション、チェックOK。24h/72h/7dは1/2・1/4・1/8 14:54 JST頃。

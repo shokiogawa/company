@@ -1,5 +1,5 @@
 {
-  "status": "approved_pending_muse_publication",
+  "status": "published",
   "account": "@kosod_zatugaku",
   "hypothesis_ids": [
     "P1",
@@ -14,8 +14,8 @@
   "image_git_blob_sha": "91820c9bcee5774e31da9e568de415ed8a424a76",
   "planned_reel_seconds": 20,
   "publish_approved": true,
-  "published_at": null,
-  "post_url": null,
+  "published_at": "2027-01-01T14:54:00+09:00",
+  "post_url": "https://www.instagram.com/reel/DhpGOfVvhTY/",
   "measure_after_hours": [
     24,
     72,
@@ -25,5 +25,8 @@
   "approved_at_jst": "2027-01-01T14:39:11+09:00",
   "approval_source": "オーナー「オッケそれで育児アカウントは投稿しよう」",
   "publisher": "Muse",
-  "requested_window": "2027-01-01 14:39 JST以降、当日昼・午後枠"
+  "requested_window": "2027-01-01 14:39 JST以降、当日昼・午後枠",
+  "published_at_precision": "minute",
+  "reel_seconds": 20,
+  "publication_evidence": "Muse FzgsuKxgzYcoJKbt4uNTvN; daily 14:54 JST"
 }

@@ -28,7 +28,7 @@
 
 |[015 顔の特徴5選（家族研究版v3）](experiments/2027-01-01-facial-traits-5/README-v3.md)|本人投稿用素材・公開未確認、v2は旧版|—|
 |[016 受け継ぐ特徴5選](experiments/2027-01-01-inherited-traits-5/README.md)|オーナー不採用・投稿不可|—|
-|[017 最初の90日・体の変化10選](experiments/2027-01-01-first-90-days-growth-10/story-draft.md)|オーナー公開承認済み・Muse公開確認待ち|—|
+|[017 最初の90日・体の変化10選](experiments/2027-01-01-first-90-days-growth-10/story-draft.md)|[公開済み](https://www.instagram.com/reel/DhpGOfVvhTY/)|2027-01-01 14:54 JST|
 |[新生児の不思議な仕草案](experiments/2027-01-01-newborn-gestures-draft/story-draft.md)|画像制作済み・オーナー保留（公開不可）|—|
 
 |[赤ちゃんの眠りの意外な雑学10選](experiments/2027-01-01-infant-sleep-facts-10/story-draft.md)|画像制作済み・公開未承認|—|
