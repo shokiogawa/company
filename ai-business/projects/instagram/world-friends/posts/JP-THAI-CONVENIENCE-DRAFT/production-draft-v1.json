@@ -1,5 +1,5 @@
 {
-  "status": "draft_owner_review",
+  "status": "superseded_draft",
   "account": "@monotike",
   "hypothesis_ids": [
     "JP1",
@@ -19,5 +19,6 @@
     24,
     72,
     168
-  ]
+  ],
+  "superseded_by": "production-draft-v2.json"
 }
