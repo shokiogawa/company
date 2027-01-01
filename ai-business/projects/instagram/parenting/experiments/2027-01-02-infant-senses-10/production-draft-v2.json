@@ -4,9 +4,9 @@
   "image": "image-v2.png",
   "image_git_blob": "915c679c61eae223d70038d2c5065e8840c33a2d",
   "caption": "caption-v2.md",
-  "status": "draft_unapproved",
+  "status": "owner_approved_pending_muse",
   "published": false,
-  "owner_approved_jst": null,
+  "owner_approved_jst": "2027-01-02 01:16:14 JST",
   "duration_seconds_proposed": 20,
   "hypotheses": [
     "P1",
@@ -21,10 +21,11 @@
     "72h",
     "7d"
   ],
-  "note": "新規制作・未承認。旧v1使用不可。投稿・Muse依頼なし。",
+  "note": "指定v2のみ朝枠。旧v1・遊び10選・睡眠10選・他素材禁止。",
   "image_sha256": "37d3b680776f17aee9675c6d0879f9a862ca98f4f642af247282785505d273e6",
   "image_dimensions": [
     1024,
     1536
-  ]
+  ],
+  "approval_scope": "2027-01-02 JST morning only, one reel, image-v2 only"
 }
