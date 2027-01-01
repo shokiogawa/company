@@ -20,5 +20,8 @@
     "72h",
     "7d"
   ],
-  "notes": "制作のみ。承認前の公開・投稿予約・Museへの投稿依頼禁止、v1旧版。"
+  "notes": "制作のみ。承認前の公開・投稿予約・Museへの投稿依頼禁止、v1旧版。",
+  "image_sha256": "9b0bed1f0e764e52072ea9aa838630de3ebebf10332a57485af1878e5c9eaace",
+  "image_width": 1122,
+  "image_height": 1402
 }
