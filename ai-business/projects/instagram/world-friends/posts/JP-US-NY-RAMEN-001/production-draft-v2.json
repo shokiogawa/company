@@ -1,0 +1,26 @@
+{
+  "id": "JP-US-NY-RAMEN-001",
+  "account": "monotike",
+  "title": "ニューヨーク編｜ラーメン4杯、6,000円で足りる？",
+  "image": "image-v2.png",
+  "image_git_blob": "68c9fb093ce7b47ecc4d0c957d2ae790e7972daa",
+  "image_sha256": "a228ef75bfae54b76f96f34d0d2fa5a61d9f9eee4aa147f5e6a98f94bc530385",
+  "image_dimensions": [
+    1122,
+    1402
+  ],
+  "caption": "caption.md",
+  "prompt": "prompt-v2.md",
+  "experiment": "experiment.md",
+  "hypotheses": [
+    "H-JP-07",
+    "JP1",
+    "JP4"
+  ],
+  "duration_seconds_proposed": 12,
+  "primary_metric": "follows_per_10000_views",
+  "status": "draft_pending_publication_approval",
+  "published": false,
+  "owner_approved_publication": false,
+  "notes": "制作のみ承認、v1不採用。案内役別会計、3コマ目の青ざめのみ。価格と換算は店舗例、税など別。"
+}
