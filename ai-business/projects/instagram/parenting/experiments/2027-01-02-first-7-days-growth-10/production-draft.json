@@ -2,9 +2,9 @@
   "id": "PARENTING-7D-001",
   "account": "kosod_zatugaku",
   "script": "story-draft.md",
-  "status": "approved_pending_muse_publication",
+  "status": "published",
   "image": "image-v2.png",
-  "published": false,
+  "published": true,
   "owner_approved_publication": true,
   "hypotheses": [
     "P1",
@@ -32,5 +32,19 @@
     "scope": "PARENTING-7D-001 image-v2.png + caption.md, @kosod_zatugaku 1回",
     "quote": "オケ投稿しよう"
   },
-  "handoff": "handoff-muse.md"
+  "handoff": "handoff-muse.md",
+  "published_at_jst": "2027-01-02 17:37",
+  "permalink": "https://www.instagram.com/reel/Dhr9r2OsBVK/",
+  "duration_seconds_actual": 20,
+  "publication_verification": {
+    "source": "Muse共有報告",
+    "reported_at_jst": "2027-01-02 17:39",
+    "image_sha256": "bbe23575ef55eb643c751e2f70c13721d0d5937f5562527698bd223f4f28ad49",
+    "caption": "出典付き（Muse報告）",
+    "measurement_checkpoints_jst": [
+      "2027-01-03 17:37",
+      "2027-01-05 17:37",
+      "2027-01-09 17:37"
+    ]
+  }
 }
