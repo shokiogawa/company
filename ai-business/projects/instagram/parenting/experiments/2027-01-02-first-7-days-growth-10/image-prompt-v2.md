@@ -1,0 +1,7 @@
+Precise surgical edit, not new design. Input image 1 is 1024x1536 infographic image-v1.png, the ONLY edit target. Image 2 is style reference ONLY for the GREEN 64% typography in its first row (do not copy anything else from image 2). Preserve image 1 absolutely: exact dimensions, every unaffected pixel and letter, title, mascot, margins, background texture, dividers, circles, underlines, drawings, colors and row locations. Make ONLY these five localized changes, and no other changes:
+1) Row 07 headline replace 「生まれて数分、熱をつくる仕組みが働く」 with exactly 「生まれてすぐ、熱をつくる仕組みが働く」, preserve font baseline, rest of row and baby.
+2) Row 01 subline replace 「115人の超音波研究で確認。」 with exactly 「115人の超音波研究、78%の子で確認。」 Fit the same left text area, same height, don't overlap lung. 
+3) Row 05 subline replace 「1週目に腸の透過性が変化。」 with exactly 「物質の通りやすさが1週間で低下。」 preserve headline, icon and other rows.
+4) Row 03 illustration, remove only the three green sound-wave strokes to right of ear and replace with a small light blue water droplet, in the same spot. Keep original ear unchanged.
+5) Row 01 headline wording remains exactly 「生後4時間、約8割で気道の液体が消える」; make only 「8割」 a little larger and dark emerald green like image 2's 64%, leave 約 and all the other characters dark brown. Keep the headline within the space to the left of the lung icon, no overlap. 
+DO NOT change any other text, layouts, drawings or colors. Same 10 rows. Preserve all unaffected pixels as close as possible. The original is already finalized. Render exact Japanese, no OCR drift.

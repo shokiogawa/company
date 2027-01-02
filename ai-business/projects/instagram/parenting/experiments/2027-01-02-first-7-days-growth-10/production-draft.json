@@ -3,7 +3,7 @@
   "account": "kosod_zatugaku",
   "script": "story-draft.md",
   "status": "draft_pending_claude_image_review",
-  "image": "image-v1.png",
+  "image": "image-v2.png",
   "published": false,
   "owner_approved_publication": false,
   "hypotheses": [
@@ -15,8 +15,16 @@
   "script_review": "conditional_ok_2027-01-02_reflected_primary_abstracts_checked",
   "caption": "caption.md",
   "image_prompt": "image-prompt.md",
-  "image_sha256": "531a70f6f14dd230bfa69722bca9eb2fb4bcfdf856314d1f508ee498e2a09edd",
-  "image_blob_sha": "1b5fbb6c9fcc0c94b5bd5d186b8cff1426719f79",
-  "image_library_id": "libfile_2f0ea7b409a4819193cf911259e82829",
-  "image_review": "pending"
+  "image_sha256": "bbe23575ef55eb643c751e2f70c13721d0d5937f5562527698bd223f4f28ad49",
+  "image_blob_sha": "555c4717da963c071312862b0b6eb81bd2e059ea",
+  "image_library_id": "libfile_9bad8f62878c8191b1b442cb65bb676e",
+  "image_review": "v2_pending",
+  "superseded_images": [
+    {
+      "image": "image-v1.png",
+      "sha256": "531a70f6f14dd230bfa69722bca9eb2fb4bcfdf856314d1f508ee498e2a09edd",
+      "blob_sha": "1b5fbb6c9fcc0c94b5bd5d186b8cff1426719f79"
+    }
+  ],
+  "image_revision_prompt": "image-prompt-v2.md"
 }
