@@ -2,10 +2,10 @@
   "id": "PARENTING-7D-001",
   "account": "kosod_zatugaku",
   "script": "story-draft.md",
-  "status": "draft_pending_claude_image_review",
+  "status": "approved_pending_muse_publication",
   "image": "image-v2.png",
   "published": false,
-  "owner_approved_publication": false,
+  "owner_approved_publication": true,
   "hypotheses": [
     "P1",
     "P2",
@@ -18,7 +18,7 @@
   "image_sha256": "bbe23575ef55eb643c751e2f70c13721d0d5937f5562527698bd223f4f28ad49",
   "image_blob_sha": "555c4717da963c071312862b0b6eb81bd2e059ea",
   "image_library_id": "libfile_9bad8f62878c8191b1b442cb65bb676e",
-  "image_review": "v2_pending",
+  "image_review": "owner_reviewed_v2_approved_for_publication (Claudeの独立v2レビュー結果は未共有)",
   "superseded_images": [
     {
       "image": "image-v1.png",
@@ -26,5 +26,11 @@
       "blob_sha": "1b5fbb6c9fcc0c94b5bd5d186b8cff1426719f79"
     }
   ],
-  "image_revision_prompt": "image-prompt-v2.md"
+  "image_revision_prompt": "image-prompt-v2.md",
+  "owner_approval": {
+    "approved_at_jst": "2027-01-02 17:31:48",
+    "scope": "PARENTING-7D-001 image-v2.png + caption.md, @kosod_zatugaku 1回",
+    "quote": "オケ投稿しよう"
+  },
+  "handoff": "handoff-muse.md"
 }
