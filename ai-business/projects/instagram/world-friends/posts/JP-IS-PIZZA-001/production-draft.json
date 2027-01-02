@@ -1,0 +1,13 @@
+{
+  "id": "JP-IS-PIZZA-001",
+  "account": "monotike",
+  "script": "script.md",
+  "status": "draft_pending_claude_script_review",
+  "image": null,
+  "owner_approved_publication": false,
+  "published": false,
+  "hypotheses": [
+    "H-JP-07"
+  ],
+  "duration_seconds_proposed": 12
+}
