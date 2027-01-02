@@ -19,3 +19,6 @@ v3 12秒 https://www.instagram.com/reel/Dhoh6CvuhsO/ 。実績未取得。報告
 
 ## 1/1 12:08〜12:15 JST 初動
 2.5h、3,643 Views／2,752 Viewers、Skip33.8%、平均7秒（実尺12）、4 likes・0コメント・1 repost・0 Follows・プロフィール活動0。F/1万Views=0、F/千Viewers=0。保存等未取得。英国2.7h、VN3hより平均視聴が短い、JP2転換改善は未確認。24h/72h/7dを待つ。[日報](../../../../../reports/daily/2027-01-01.md)
+
+## 2027-01-02 10:00 JST 24h確認（未取得）
+1/2 10:00確認時点、最終実測は1/1 20:36 JST Muse全社日報（文書 Nf7YY8sXwnBC3j1HqBfzJe）。1/2の24h実測は未取得、11hの値を24h値として扱わない。投稿別保存・Shares・Reach・プロフィール訪問は未取得。 JP-ITALY-002 11.0h：5,360 Views／4,249 Viewers、Skip34.4%、平均7/12秒（58.3%・完了率ではない）、4 likes、コメント0、1 repost、0F（F/万Views、F/千Viewersとも0）、プロフィール活動0。JP2転換改善の支持はまだなし。比較の英国23.6h11,418/4F、VN16.9h38,320/4F、ピザ25.9h40,814/5Fは時齢が違うため参考、24h目標未判定。次回1/4・1/8。

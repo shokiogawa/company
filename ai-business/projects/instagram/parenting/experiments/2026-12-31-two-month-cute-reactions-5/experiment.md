@@ -15,3 +15,6 @@ Muse報告と全社日報・facts-index一致。20秒リール https://www.insta
 
 ## 1/1 12:08〜12:15 JST 初動
 2.6h、653 Views／548 Viewers、Skip49.7%、平均6秒（実尺20）、4 likes・0コメント・0 repost・0 Follows・プロフィール活動0。F/1万Views=0、F/千Viewers=0。保存等未取得。P010同2.6h Skip41.7%、平均7秒。P011 3h Skip35.1%、平均13秒。オーナーの冒頭懸念に整合するがテーマ・時間帯・題材差、未確定。[昼レビュー](../../../analysis/2027-01-01-jp-parenting-noon-review.md)
+
+## 2027-01-02 10:00 JST 24h確認（未取得）
+1/2 10:00確認時点、最終実測は1/1 20:36 JST Muse全社日報（文書 Nf7YY8sXwnBC3j1HqBfzJe）。1/2の24h実測は未取得、11hの値を24h値として扱わない。投稿別保存・Shares・Reach・プロフィール訪問は未取得。 P012 11.1h：1,394 Views／1,258 Viewers、Skip48.4%、平均7/20秒（35%・完了率ではない）、10 likes、コメント0、reposts0、0F（F/万Views、F/千Viewersとも0）、プロフィール活動0。P3/P5の初動は弱いが、24h目安の達否は未判定。次回1/4・1/8。
