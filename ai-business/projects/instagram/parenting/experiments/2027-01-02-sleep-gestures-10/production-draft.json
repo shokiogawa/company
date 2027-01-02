@@ -1,0 +1,24 @@
+{
+  "id": "PARENTING-SLEEP-GESTURES-001",
+  "account": "kosod_zatugaku",
+  "title": "寝ている赤ちゃんの不思議なしぐさ10選",
+  "script": "story-draft-v4.md",
+  "source_script_ref": "claude/parenting-sleep-gestures-10",
+  "image": "image-v1.png",
+  "caption": "caption.md",
+  "image_prompt": "image-prompt.md",
+  "image_sha256": "a70959c20894e665c375cd081260dbc1d1031c7755a67006f6114b53b131464b",
+  "image_blob_sha": "603e762d803b09d2029f93636cb78f2b9f1defba",
+  "image_library_id": "libfile_d8d9009a98f481918eed64c5cfabcedb",
+  "status": "draft_pending_owner_image_review",
+  "owner_approved_image_creation": true,
+  "owner_approved_publication": false,
+  "published": false,
+  "script_review": "GPT review applied; 10th replacement source verified, self-check complete; independent image review pending",
+  "duration_seconds_proposed": 20,
+  "hypotheses": [
+    "P2",
+    "P3",
+    "sleep-gestures-follow-conversion"
+  ]
+}
