@@ -4,8 +4,8 @@
   "image": "image-v2.png",
   "image_git_blob": "915c679c61eae223d70038d2c5065e8840c33a2d",
   "caption": "caption-v2.md",
-  "status": "owner_approved_pending_muse",
-  "published": false,
+  "status": "published",
+  "published": true,
   "owner_approved_jst": "2027-01-02 01:16:14 JST",
   "duration_seconds_proposed": 20,
   "hypotheses": [
@@ -29,9 +29,15 @@
   ],
   "approval_scope": "2027-01-02 JST morning only, one reel, image-v2 only",
   "publication_confirmation": {
-    "status": "unconfirmed",
-    "checked_at_jst": "2027-01-02 11:10 JST",
-    "source": "Muse 08:00 全アカウント集計・11:07までの共有と日報",
-    "note": "2027-01-02 11:00枠確認：両素材の承認・版・ハッシュ一致。Muse 08:00全投稿集計には該当2件なし。11:07人生比較の公開報告まで照合したが、指定2件の公開URL/実日時/実尺/QA/使用版の公開確証なし。未投稿とは断定せず、追加依頼・再投稿・昼夜翌日繰越なし。実公開確認できるまで計測起点未確定。"
+    "status": "confirmed",
+    "checked_at_jst": "2027-01-02 11:25 JST",
+    "source": "Muse CZjGMEEBtz4dAxmkaFcuJw and company daily 2027-01-02"
+  },
+  "publication": {
+    "published_at_jst": "2027-01-02T11:11:00+09:00",
+    "published_url": "https://www.instagram.com/reel/DhrRek2uAG4/",
+    "actual_duration_seconds": 20,
+    "qa": "Muse 5 items OK; no duplicates; approved image SHA256 matches; caption-v2.md",
+    "source": "Muse CZjGMEEBtz4dAxmkaFcuJw and company daily 2027-01-02"
   }
 }
