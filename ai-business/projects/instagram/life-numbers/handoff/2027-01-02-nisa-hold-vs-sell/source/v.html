@@ -1,0 +1,77 @@
+<!doctype html><meta charset="utf-8"><style>*{margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#1B1B2F}svg{display:block}text{font-family:'Noto Sans CJK JP';font-weight:900}</style>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920"></svg><script>
+const INK='#1B1B2F',ME='#2F6BFF',PA='#FF8A3C',HI='#E5382C',OR='#E8660A',YE='#FFD23F';
+const PX=__X__,A=__A__,B=__B__,NK=[38916,23849,22984,16925,17417,19723,19868,19361,15259,13842,18934,13786,10543,8579,10677,11489,16111,17226,15308,8860,10546,10229,8455,10395,16291,17451,19034,19114,22765,20015,23657,27444,28792,26095,33464,39099];
+const S=[0,2.8,5.8,19.4,23.2,27.4,32,34.8];
+const cl=(v,a,b)=>Math.max(a,Math.min(b,v)),P=(u,d,l)=>cl((u-d)/l,0,1),mix=(a,b,k)=>a+(b-a)*k,out=p=>1-(1-p)**3,io=p=>p<.5?2*p*p:1-(2-2*p)**2/2,back=p=>p<=0?0:1+2.7*(p-1)**3+1.7*(p-1)**2;
+const txt=(x,y,m,f,c,o='')=>`<text x="${x}" y="${y}" font-size="${f}" fill="${c}" text-anchor="middle" ${o}>${m}</text>`;
+const big=(x,y,m,f,c,k=1)=>`<g transform="translate(${x} ${y}) scale(${k})">${txt(0,0,m,f,c,'stroke="#fff" stroke-width="26" stroke-linejoin="round" paint-order="stroke"')}</g>`;
+const sml=(m,f=60)=>`<tspan font-size="${f}">${m}</tspan>`;
+const pill=(x,y,m,c,w=300,f=54)=>`<rect x="${x-w/2}" y="${y-62}" width="${w}" height="86" rx="43" fill="${c}" stroke="#fff" stroke-width="8"/>${txt(x,y,m,f,'#fff')}`;
+const tag=(x,y,m,c,w,f,k,tc='#fff')=>`<g transform="translate(${x} ${y}) scale(${k})"><rect x="${-w/2}" y="-70" width="${w}" height="112" rx="34" fill="${c}" stroke="#fff" stroke-width="8"/>${txt(0,6,m,f,tc)}</g>`;
+const split=(l='#D5E4FF',r='#FFE3CC',lg='#7FA6F2',rg='#F5A76C')=>`<rect width="540" height="1360" fill="${l}"/><rect x="540" width="540" height="1360" fill="${r}"/><rect y="1230" width="540" height="130" fill="${lg}"/><rect x="540" y="1230" width="540" height="130" fill="${rg}"/><rect x="536" width="8" height="1360" fill="#fff"/>`;
+function kid(x,y,c,e,t,s=1,up=0){const b=Math.sin(t*4)*4,bl=(t%3.1)>2.98;
+ const eye=e=='happy'?`<path d="M-50 -262q14 -20 28 0M22 -262q14 -20 28 0" fill="none" stroke="${INK}" stroke-width="8" stroke-linecap="round"/>`:bl?`<path d="M-48 -258h24M24 -258h24" stroke="${INK}" stroke-width="7" stroke-linecap="round"/>`:`<ellipse cx="-36" cy="-260" rx="10" ry="${e=='shock'?15:13}" fill="${INK}"/><ellipse cx="36" cy="-260" rx="10" ry="${e=='shock'?15:13}" fill="${INK}"/>`;
+ const mo={happy:'<path d="M-20 -226h40q-2 30 -20 30t-20 -30z" fill="#8E2430"/>',smile:`<path d="M-17 -222q17 15 34 0" fill="none" stroke="${INK}" stroke-width="7" stroke-linecap="round"/>`,shock:'<ellipse cy="-210" rx="14" ry="20" fill="#8E2430"/>',sad:`<path d="M-17 -210q17 -16 34 0" fill="none" stroke="${INK}" stroke-width="7" stroke-linecap="round"/>`}[e];
+ const br=e=='shock'||e=='sad'?`<path d="M-54 -288l28 -12M54 -288l-28 -12" stroke="${INK}" stroke-width="7" stroke-linecap="round"/><path d="M84 -318q-15 24 0 30q15 -6 0 -30z" fill="#58B7F5"/>`:'';
+ const arm=up?`<path d="M-50 -142L-92 -206M50 -142L92 -206" stroke="${c}" stroke-width="32" stroke-linecap="round"/><circle cx="-97" cy="-214" r="18" fill="#FFD9B8"/><circle cx="97" cy="-214" r="18" fill="#FFD9B8"/>`:`<path d="M-50 -138L-64 -78M50 -138L64 -78" stroke="${c}" stroke-width="30" stroke-linecap="round"/><circle cx="-66" cy="-66" r="16" fill="#FFD9B8"/><circle cx="66" cy="-66" r="16" fill="#FFD9B8"/>`;
+ return `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cy="2" rx="74" ry="11" fill="#000" opacity=".16"/><path d="M-24 -50V-10M24 -50V-10" stroke="#2C3550" stroke-width="32"/><path d="M-46 -4h38M8 -4h38" stroke="${INK}" stroke-width="18" stroke-linecap="round"/><g transform="translate(0 ${b})"><path d="M-56 -160Q0 -180 56 -160L62 -42H-62z" fill="${c}"/>${arm}<circle cy="-252" r="102" fill="#FFD9B8"/><path d="M-106 -250Q-112 -366 4 -364Q112 -362 106 -250Q92 -300 40 -322Q-40 -322 -74 -288Q-96 -272 -106 -250z" fill="#2A2233"/>${eye}<ellipse cx="-66" cy="-230" rx="17" ry="11" fill="#FF9C94" opacity=".75"/><ellipse cx="66" cy="-230" rx="17" ry="11" fill="#FF9C94" opacity=".75"/>${mo}${br}</g></g>`}
+const gv=(a,q)=>{let n=0;while(n<PX.length-2&&PX[n+1]<=q)n++;return mix(a[n],a[n+1],cl((q-PX[n])/(PX[n+1]-PX[n]),0,1))};
+function plane(x,y,c,e,t,rot,g){const col=g?'#A9ADBD':c;return `<g transform="translate(${x} ${y+Math.sin(t*5)*5}) rotate(${rot})"><g transform="translate(0 42)">${kid(0,0,c,e,t,.44)}</g><path d="M-95 2L112 -14L30 52L-62 48z" fill="#fff" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/><path d="M-95 2L112 -14L-30 30z" fill="${col}" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/></g>`}
+const sg=v=>(v<0?'−':'+')+Math.abs(v).toFixed(Math.abs(v)<10?1:0);
+function draw(t){let i=0;while(i<6&&t>=S[i+1])i++;const u=t-S[i];let s='',c='',f1='オルカン（eMAXIS Slim 全世界株式）の基準価額で計算',f2='2024年1月〜2026年12月30日。過去の結果で、将来の成果を示すものではありません';
+ const K=(d,l=.35)=>back(P(u,d,l));
+ if(i==0){
+  s+=split()+kid(270,1312,ME,'happy',t,1.45,1)+kid(810,1312,PA,'shock',t,1.45);
+  s+=big(540,250,'同じ月3万円なのに',92,INK)+big(540,440,'差は約35万円',146,HI,1+.06*Math.sin(Math.PI*P(u,.1,.4)));
+  s+=`<g transform="translate(270 650) scale(${K(.35)})">${pill(0,20,'続けた人',ME,350,68)}</g><g transform="translate(810 650) scale(${K(.55)})">${pill(0,20,'売った人',PA,350,68)}</g><g transform="translate(540 650) scale(${K(.75)})"><circle r="50" fill="${INK}"/>${txt(0,17,'vs',48,'#fff')}</g>`;
+  c='急落した日、分かれ道があった'}
+ else if(i==1){
+  s+=split()+kid(270,1312,ME,'smile',t,1.25)+kid(810,1312,PA,'smile',t+.7,1.25);
+  s+=big(540,230,'スタートは同じ',104,INK,K(0))+big(270,400,sml('毎月')+'3'+sml('万円'),150,ME,K(.3))+big(810,400,sml('毎月')+'3'+sml('万円'),150,OR,K(.3));
+  for(let n=0;n<10;n++){const a=.6+n*.13,k=out(P(u,a,.3));if(u>a)for(const x0 of[100,640]){const x=x0+(n%5)*85,y=mix(470,560+Math.floor(n/5)*96,k);s+=`<circle cx="${x}" cy="${y}" r="37" fill="#FFCF33" stroke="#D99A00" stroke-width="6"/>${txt(x,y+14,'¥',40,'#B87C00')}`}}
+  c='2024年1月から、オルカンを積立'}
+ else if(i==2){
+  const q=u<3.4?15*P(u,.2,3.2):u<4.1?mix(15,15.3,out(P(u,3.4,.6))):u<8.4?15.3:mix(15.3,36,P(u,8.4,4.3)),sold=u>=7.1,a=gv(A,q),b=gv(B,q);
+  const M=u<8.4?11:mix(11,45,io(P(u,8.4,2.6))),lo=mix(-9,-13,P(u,8.4,2)),Y=v=>1290-(v-lo)/(M-lo)*610,w=mix(18,36,io(P(u,8.4,3))),X=n=>60+n/w*(w>34?735:760);
+  s+='<rect width="1080" height="1360" fill="#CDEBFF"/>';
+  for(let n=0;n<5;n++){const x=((n*300-t*60)%1500+1500)%1500-200;s+=`<g fill="#fff" opacity=".8" transform="translate(${x} ${640+(n*167)%300})"><ellipse rx="80" ry="26"/><circle cx="-20" cy="-20" r="34"/><circle cx="25" cy="-16" r="26"/></g>`}
+  s+=`<rect y="${Y(0)}" width="1080" height="${1360-Y(0)}" fill="#FFB9AE"/><path d="M0 ${Y(0)}H1080" stroke="${HI}" stroke-width="5" stroke-dasharray="18 12"/>${txt(990,Y(0)+46,'赤字',38,HI)}`;
+  const line=(p,col,dx)=>{let d='';for(let n=0;n<PX.length&&PX[n]<=q;n++)d+=(n?'L':'M')+X(PX[n])+' '+(Y(p[n])+dx);d+='L'+X(q)+' '+(Y(gv(p,q))+dx);return `<path d="${d}" fill="none" stroke="#fff" stroke-width="20" stroke-linejoin="round" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${col}" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>`};
+  s+=line(B,PA,8)+line(A,ME,-4);
+  const sl=p=>cl((gv(p,Math.min(36,q+.4))-gv(p,Math.max(0,q-.4)))*-5,-24,24),hold=u>4&&u<8.4,rest=sold&&q<22;
+  const ya=Y(a),yb=Y(b),gap=P(u,8.4,1.2),sep=(1-gap)*62;
+  s+=plane(X(q)+70,yb+(u<8.4?sep:0),PA,rest?'sad':b<0&&u>3.4?(u>11?'sad':'shock'):'smile',t+1,hold||rest?0:sl(B),rest)+plane(X(q)+70,ya-30-sep*.9,ME,u>3.5&&u<7.3?'shock':u>9.3?'happy':'smile',t,hold?0:sl(A));
+  const mm=q>15&&q<15.9?16:Math.max(1,Math.min(36,Math.ceil(q-.001))),yr=2024+Math.floor((mm-1)/12),mo=(mm-1)%12+1;
+  s+=big(540,230,hold?'2025年4月9日':`${yr}年${mo}月`,92,hold?HI:INK)+pill(270,355,'続けた人',ME,310,50)+pill(810,355,'売った人',PA,310,50);
+  s+=big(270,490,sg(a)+sml('万円'),120,a<0?HI:ME)+big(810,490,sg(b)+sml('万円'),120,b<0?HI:OR);
+  if(u>4.2&&u<7.1)s+=tag(540,660,'あなたなら、どうする？',HI,830,70,K(4.3,.3));
+  if(sold&&u<8.9)s+=tag(270,640,'そのまま続ける',ME,440,54,K(7.1,.3))+tag(810,640,'全部売る',PA,360,62,K(7.3,.3));
+  if(q>=22&&q<29)s+=tag(715,640,'売った人、積立を再開',PA,600,50,back(P(q,22,1.4)));
+  c=u<1.9?'しばらくは、2人ともプラス':u<4.1?'ところが、株価が急に下がる…':u<7.1?'2人とも、約5万円の赤字に':u<8.4?'ここで、2人の道が分かれた':q<22?'売った人は、半年お休み':'その間に、株価は回復していた';f1='利益＝評価額 − 入れたお金（各月末と4月9日）';f2='売った日は、急落の底だった4月9日で計算。半年後（11月分）から積立を再開'}
+ else if(i==3){
+  s+=split()+kid(270,1312,ME,'happy',t,1.3,1)+kid(810,1312,PA,'sad',t,1.3);
+  s+=big(540,230,'2026年12月の利益',96,INK,K(0))+pill(270,365,'続けた人',ME,310,52)+pill(810,365,'売った人',PA,310,52);
+  const k=out(P(u,.3,.9));s+=big(270,530,'+'+Math.round(32*k)+sml('万円',66),158,ME)+big(810,530,(k>.25?'−':'')+Math.round(3*k)+sml('万円',66),158,HI);
+  s+=`<g transform="translate(540 690) scale(${K(1.4)})"><rect x="-330" y="-80" width="660" height="124" rx="62" fill="${YE}" stroke="${INK}" stroke-width="7"/>${txt(0,8,'差は約35万円',72,INK)}</g>`;
+  c=u<2?'売った日に、赤字が確定した':'でも、いつもこうなるわけじゃない';f2='入れたお金は108万円と90万円（休んだ6か月分の18万円は現金のまま）'}
+ else if(i==4){
+  s+='<rect width="1080" height="1360" fill="#E6E8F2"/>'+big(540,230,'戻らない時代もあった',98,HI,K(0))+txt(540,345,'日経平均株価（年末の値、最後は2024年2月）',46,INK);
+  const k=P(u,.4,2.1)*35,X=n=>90+n/35*900,Y=v=>1180-v/40000*600;let d='';for(let n=0;n<=Math.floor(k);n++)d+=(n?'L':'M')+X(n)+' '+Y(NK[n]);const n0=Math.min(34,Math.floor(k)),v=mix(NK[n0],NK[n0+1],k-n0);d+='L'+X(k)+' '+Y(v);
+  s+=`<path d="M90 ${Y(NK[0])}H990" stroke="${HI}" stroke-width="6" stroke-dasharray="18 14"/><path d="M90 1180H990" stroke="#9AA0B5" stroke-width="6"/><path d="${d}" fill="none" stroke="#fff" stroke-width="22" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="${INK}" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${X(k)}" cy="${Y(v)}" r="20" fill="${HI}" stroke="#fff" stroke-width="7"/>`+txt(130,1245,'1989年',44,INK)+txt(940,1245,'2024年',44,INK);
+  s+=`<g transform="translate(540 745) scale(${.84*K(2.3)})"><rect x="-400" y="-130" width="800" height="210" rx="44" fill="#fff" stroke="${HI}" stroke-width="9"/>${txt(0,-58,'高値に戻るまで',50,INK)}${txt(0,48,'約34年',110,HI)}</g>`;
+  c=u<2.3?'バブルのあと、長く下がった日本株':'「待てば必ず戻る」とは言えない';f1='1989年12月29日 38,915円 → 2024年2月22日 39,098円';f2='終値。配当は含みません。出典：日経平均プロフィル'}
+ else if(i==5){
+  s+=split()+big(540,225,'どちらが良い、ではない',90,HI,K(0))+pill(270,345,'続ける',ME,300)+pill(810,345,'売る',PA,300);
+  const card=(x,y,ok,l1,l2,d)=>{const col=ok?'#2FB36B':'#E09A00',m=ok?'<circle r="17" fill="none" stroke="#fff" stroke-width="8"/>':'<path d="M0 -20L21 15H-21z" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>';return `<g transform="translate(${x} ${y}) scale(${K(d)})"><rect x="-240" y="-100" width="480" height="200" rx="34" fill="#fff" stroke="${col}" stroke-width="8"/><g transform="translate(-182 0)"><circle r="40" fill="${col}"/>${m}</g>${txt(40,-12,l1,45,INK)}${txt(40,52,l2,45,INK)}</g>`};
+  s+=card(270,495,1,'回復すれば','利益が育つ',.4)+card(810,495,1,'それ以上は','減らない',.8)+card(270,720,0,'もっと下がる','こともある',1.5)+card(810,720,0,'戻ったときに','出遅れる',1.9);
+  s+=kid(270,1312,ME,'smile',t,1.15)+kid(810,1312,PA,'smile',t+.8,1.15);
+  c=u<2.6?'この先どうなるかは、誰にもわからない':'大事なのは、無理のない金額';f1='一般的な特徴です。どちらも損をする可能性があります';f2='特定の商品や買い方をすすめるものではありません'}
+ else{
+  s+=split()+kid(270,1312,ME,'happy',t,1.45,1)+kid(810,1312,PA,'happy',t,1.45,1);
+  s+=big(540,290,'急に下がったら',104,INK,K(0))+big(540,500,'どうする？',176,HI,K(.15))+`<g transform="translate(270 660)">${pill(0,20,'続ける',ME,330,66)}</g><g transform="translate(810 660)">${pill(0,20,'売る',PA,330,66)}</g>`;
+  c='理由もコメントで教えて！';f1='過去の結果です。投資の判断はご自身でお願いします';f2='特定の商品や買い方をすすめるものではありません'}
+ s+=`<rect y="1360" width="1080" height="560" fill="${INK}"/>`+txt(540,1448,c,Math.min(66,980/c.length*1.02),'#fff')+txt(540,1508,f1,33,YE)+txt(540,1554,f2,Math.min(28,1010/f2.length*1.05),'#C9CDE2','style="font-weight:500"');
+ document.getElementById('s').innerHTML=s}
+draw(0)
+</script>
