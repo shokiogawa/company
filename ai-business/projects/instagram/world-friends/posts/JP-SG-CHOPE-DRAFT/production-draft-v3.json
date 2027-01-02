@@ -25,5 +25,11 @@
   "image_width": 1122,
   "image_height": 1402,
   "owner_approved_jst": "2027-01-02 01:16:14 JST",
-  "approval_scope": "2027-01-02 JST morning only, one reel, image-v3 only"
+  "approval_scope": "2027-01-02 JST morning only, one reel, image-v3 only",
+  "publication_confirmation": {
+    "status": "unconfirmed",
+    "checked_at_jst": "2027-01-02 11:10 JST",
+    "source": "Muse 08:00 全アカウント集計・11:07までの共有と日報",
+    "note": "2027-01-02 11:00枠確認：両素材の承認・版・ハッシュ一致。Muse 08:00全投稿集計には該当2件なし。11:07人生比較の公開報告まで照合したが、指定2件の公開URL/実日時/実尺/QA/使用版の公開確証なし。未投稿とは断定せず、追加依頼・再投稿・昼夜翌日繰越なし。実公開確認できるまで計測起点未確定。"
+  }
 }
