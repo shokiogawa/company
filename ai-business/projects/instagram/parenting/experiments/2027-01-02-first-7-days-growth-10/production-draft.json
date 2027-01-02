@@ -2,8 +2,8 @@
   "id": "PARENTING-7D-001",
   "account": "kosod_zatugaku",
   "script": "story-draft.md",
-  "status": "draft_claude_script_review_reflected_image_in_progress",
-  "image": null,
+  "status": "draft_pending_claude_image_review",
+  "image": "image-v1.png",
   "published": false,
   "owner_approved_publication": false,
   "hypotheses": [
@@ -14,5 +14,9 @@
   "duration_seconds_proposed": 20,
   "script_review": "conditional_ok_2027-01-02_reflected_primary_abstracts_checked",
   "caption": "caption.md",
-  "image_prompt": "image-prompt.md"
+  "image_prompt": "image-prompt.md",
+  "image_sha256": "531a70f6f14dd230bfa69722bca9eb2fb4bcfdf856314d1f508ee498e2a09edd",
+  "image_blob_sha": "1b5fbb6c9fcc0c94b5bd5d186b8cff1426719f79",
+  "image_library_id": "libfile_2f0ea7b409a4819193cf911259e82829",
+  "image_review": "pending"
 }
