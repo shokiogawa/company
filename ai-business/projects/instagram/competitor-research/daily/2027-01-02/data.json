@@ -1,0 +1,3187 @@
+{
+ "retrieved_at_jst": "2027-01-02 20:57-21:00頃",
+ "previous_retrieval": "2027-01-01 20:57-21:00 JST頃（日次記録）",
+ "initial_retrieval": "2026-12-31 20:57-21:00 JST頃（初回調査）",
+ "method": "instagram-cli 公式APIのみ: posts(since 2027-01-01, POST/REEL, 10件/回) / analytics-follower-count-delta(7日・30日) / profile(増減APIで現在値が取れない15件)。429は発生せず。",
+ "notes": [
+  "投稿created_atはPT表記と判断しJST換算(+17h)は推定。新規投稿は前回取得時刻(2027-01-01 20:57 JST)より後のもの。",
+  "Views(play_count)はリールのみ。画像/カルーセルのViews、保存・シェア・投稿別フォローは他アカウント分未取得。",
+  "増減APIがエラー/空の場合は未取得と明記し0と扱わない。個人アカウントは増減API対象外。",
+  "国内postsはhas_next_page=trueのため、初回バッチに現れなかった2件を別途取得して新規投稿なしを確認。ただし多投稿アカウントの新規投稿は取得ページ内のみで、ページ外の取りこぼし可能性は未確認。",
+  "フォロワー増減と投稿の関係は同時期の並びに過ぎず、因果は断定しない。"
+ ],
+ "accounts": [
+  {
+   "genre": "国内",
+   "genre_key": "domestic",
+   "username": "shiranakatta.jp",
+   "followers_2026_12_31": 2868,
+   "followers_2027_01_01": 3047,
+   "followers_current": 3229,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": 182,
+   "delta_7d": {
+    "delta": 1379,
+    "growth_display": "Follower count is up 74.5% over the past 7 days"
+   },
+   "delta_30d": {
+    "delta": 2751,
+    "growth_display": "Follower count is up 575.5% over the past 30 days"
+   },
+   "new_posts_count": 23,
+   "new_posts": [
+    {
+     "published_jst_est": "2027-01-02 08:02",
+     "type": "carousel",
+     "views_play_count": null,
+     "likes": 171,
+     "comments": 1,
+     "url": "https://www.instagram.com/p/Dhq77KxEjAH/",
+     "caption_first_line": "玄関のドアが、ほんの少ししか開きません。目の前に、タイヤが8本も積まれていました。"
+    },
+    {
+     "published_jst_est": "2027-01-02 08:05",
+     "type": "video",
+     "views_play_count": 34390,
+     "likes": 16,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/Dhq8OLIy34c/",
+     "caption_first_line": "玄関を開けたら、隣人がタイヤを8本も積んでいた。「どけてください」と言ったら、「横向きになれば、通れるだろ？」。"
+    },
+    {
+     "published_jst_est": "2027-01-02 10:02",
+     "type": "carousel",
+     "views_play_count": null,
+     "likes": 29,
+     "comments": 0,
+     "url": "https://www.instagram.com/p/DhrJm_WEsvX/",
+     "caption_first_line": "アパートの共用ランドリー。300円入れて回していた乾燥機が、途中で開けられていました。"
+    },
+    {
+     "published_jst_est": "2027-01-02 10:05",
+     "type": "video",
+     "views_play_count": 2017,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhrJ395yzUz/",
+     "caption_first_line": "私が300円入れて回していた乾燥機を途中で開けて、自分の服を入れていた隣人。理由は「あと28分も残ってたから♪」。"
+    },
+    {
+     "published_jst_est": "2027-01-02 11:47",
+     "type": "carousel",
+     "views_play_count": null,
+     "likes": 127,
+     "comments": 9,
+     "url": "https://www.instagram.com/p/DhrVolYEkAo/",
+     "caption_first_line": "友達と3人でフードコートへ。ハンカチを置いて、料理を買いに行きました。"
+    },
+    {
+     "published_jst_est": "2027-01-02 11:50",
+     "type": "video",
+     "views_play_count": 2922,
+     "likes": 5,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhrV5lkyFi_/",
+     "caption_first_line": "友達と3人でフードコートへ。ハンカチを置いて、料理を買いに行きました。"
+    },
+    {
+     "published_jst_est": "2027-01-02 12:32",
+     "type": "video",
+     "views_play_count": 20246,
+     "likes": 35,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhratWrS2XJ/",
+     "caption_first_line": "肩車してくれた人を、おんぶした日。"
+    },
+    {
+     "published_jst_est": "2027-01-02 13:02",
+     "type": "carousel",
+     "views_play_count": null,
+     "likes": 87,
+     "comments": 4,
+     "url": "https://www.instagram.com/p/DhreNO7kgBh/",
+     "caption_first_line": "朝カーテンを開けたら、外が見えない。窓のすぐ前に、隣の人が物置を建てていました。"
+    },
+    {
+     "published_jst_est": "2027-01-02 13:05",
+     "type": "video",
+     "views_play_count": 18677,
+     "likes": 12,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhreddRykpQ/",
+     "caption_first_line": "朝カーテンを開けたら、窓のすぐ前に隣人の物置。「完全にふさがってますよ」と言ったら、「暗いなら、電気つければいいだろ？」。"
+    },
+    {
+     "published_jst_est": "2027-01-02 14:02",
+     "type": "carousel",
+     "views_play_count": null,
+     "likes": 91,
+     "comments": 0,
+     "url": "https://www.instagram.com/p/DhrlFekEjF6/",
+     "caption_first_line": "友人に貸した3万円。「はい、今月分」と手のひらにのせられたのは、100円玉ひとつでした。"
+    },
+    {
+     "published_jst_est": "2027-01-02 14:05",
+     "type": "video",
+     "views_play_count": 2475,
+     "likes": 5,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhrlVjey5ep/",
+     "caption_first_line": "友人に3万円を貸したら、今月分は100円玉ひとつだった。「ちゃんと返してるんだから、いいでしょ？」。"
+    },
+    {
+     "published_jst_est": "2027-01-02 15:31",
+     "type": "video",
+     "views_play_count": 37165,
+     "likes": 62,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhrvP_YynTJ/",
+     "caption_first_line": "木の幹に白い紙を巻いて、その上に絵を描いていきます。まわりを後ろの森と同じ色でぬると、幹がそこだけ消えたように見えてきます。Huang Ya"
+    },
+    {
+     "published_jst_est": "2027-01-02 16:12",
+     "type": "carousel",
+     "views_play_count": null,
+     "likes": 3,
+     "comments": 4,
+     "url": "https://www.instagram.com/p/Dhrz89BkknC/",
+     "caption_first_line": "部長から「土曜8時、30分だけ頼む」と連絡が来て、引っ越しの手伝いへ。"
+    },
+    {
+     "published_jst_est": "2027-01-02 16:15",
+     "type": "video",
+     "views_play_count": 1980,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/Dhr0NtoSgeQ/",
+     "caption_first_line": "「30分だけ」と言われて手伝いに行った、部長の引っ越し。8時間運び続けて、お礼は3人で缶コーヒー1本。しかも「ジム代が浮いて、得しただろ？」"
+    },
+    {
+     "published_jst_est": "2027-01-02 17:01",
+     "type": "carousel",
+     "views_play_count": null,
+     "likes": 16,
+     "comments": 0,
+     "url": "https://www.instagram.com/p/Dhr5rAFElof/",
+     "caption_first_line": "先週買ったばかりの8,000円のフェイスクリーム。それを、ヨガ仲間がかかとに塗っていました。もう3回目です。"
+    },
+    {
+     "published_jst_est": "2027-01-02 17:05",
+     "type": "video",
+     "views_play_count": 2773,
+     "likes": 3,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/Dhr58ChyluS/",
+     "caption_first_line": "先週買った8,000円のフェイスクリームを、ヨガ仲間がかかとに塗っていた。「使わないでください」と言ったら、「また買えばいいじゃない♪」。"
+    },
+    {
+     "published_jst_est": "2027-01-02 17:27",
+     "type": "carousel",
+     "views_play_count": null,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.instagram.com/p/Dhr8ioSEpVN/",
+     "caption_first_line": "５人で集まるのに、席は４人と１人。"
+    },
+    {
+     "published_jst_est": "2027-01-02 17:30",
+     "type": "video",
+     "views_play_count": 1137,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/Dhr8yW4yohu/",
+     "caption_first_line": "幹事が取ったのは４人部屋。私だけ、カウンター席。「隣、誰か来ない？」と聞いてみたら…。"
+    },
+    {
+     "published_jst_est": "2027-01-02 18:32",
+     "type": "carousel",
+     "views_play_count": null,
+     "likes": 81,
+     "comments": 4,
+     "url": "https://www.instagram.com/p/DhsD-S8Ensm/",
+     "caption_first_line": "ママ友とのランチ。私が頼んだのは、400円のコーヒー1杯だけ。"
+    },
+    {
+     "published_jst_est": "2027-01-02 18:35",
+     "type": "video",
+     "views_play_count": 1715,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhsERcWBOD1/",
+     "caption_first_line": "コーヒー1杯しか頼んでいないのに、親子4人の食事代まで「半分こだから、3,600円ね♪」と言うママ友。「1杯だけですよ？」と伝えても、「ケチ"
+    },
+    {
+     "published_jst_est": "2027-01-02 19:42",
+     "type": "carousel",
+     "views_play_count": null,
+     "likes": 10,
+     "comments": 0,
+     "url": "https://www.instagram.com/p/DhsMADZEkLA/",
+     "caption_first_line": "「電気代高いんだから、リビングは消せよ」と言う夫。でも、自分の部屋だけ28度。"
+    },
+    {
+     "published_jst_est": "2027-01-02 19:45",
+     "type": "video",
+     "views_play_count": 728,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhsMQPfyFNM/",
+     "caption_first_line": "「電気代高いんだから」とリビングの暖房を消させて、自分の部屋だけ28度にしている夫。リビングは、たったの13度。"
+    },
+    {
+     "published_jst_est": "2027-01-02 20:32",
+     "type": "video",
+     "views_play_count": 158,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhsRngtyrf9/",
+     "caption_first_line": "「あと一話だけ」が、朝になった。"
+    }
+   ],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-13",
+     "daily_change": 15
+    },
+    {
+     "date": "2026-12-14",
+     "daily_change": 10
+    },
+    {
+     "date": "2026-12-15",
+     "daily_change": 15
+    },
+    {
+     "date": "2026-12-17",
+     "daily_change": 5
+    },
+    {
+     "date": "2026-12-19",
+     "daily_change": 7
+    },
+    {
+     "date": "2026-12-20",
+     "daily_change": 20
+    },
+    {
+     "date": "2026-12-22",
+     "daily_change": 487
+    },
+    {
+     "date": "2026-12-23",
+     "daily_change": 207
+    },
+    {
+     "date": "2026-12-24",
+     "daily_change": 190
+    },
+    {
+     "date": "2026-12-25",
+     "daily_change": 416
+    },
+    {
+     "date": "2026-12-26",
+     "daily_change": 236
+    },
+    {
+     "date": "2026-12-27",
+     "daily_change": 188
+    },
+    {
+     "date": "2026-12-28",
+     "daily_change": 346
+    },
+    {
+     "date": "2026-12-29",
+     "daily_change": 240
+    },
+    {
+     "date": "2026-12-30",
+     "daily_change": 157
+    },
+    {
+     "date": "2026-12-31",
+     "daily_change": 212
+    }
+   ]
+  },
+  {
+   "genre": "国内",
+   "genre_key": "domestic",
+   "username": "nazesekai",
+   "followers_2026_12_31": 305,
+   "followers_2027_01_01": 318,
+   "followers_current": 323,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": 5,
+   "delta_7d": {
+    "delta": 61,
+    "growth_display": "Follower count is up 23.3% over the past 7 days"
+   },
+   "delta_30d": {
+    "delta": 238,
+    "growth_display": "Follower count is up 280.0% over the past 30 days"
+   },
+   "new_posts_count": 1,
+   "new_posts": [
+    {
+     "published_jst_est": "2027-01-02 20:32",
+     "type": "video",
+     "views_play_count": 198,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.instagram.com/reel/DhsRYway6W9/",
+     "caption_first_line": "話題になったキャサリン妃の一言…"
+    }
+   ],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-15",
+     "daily_change": 38
+    },
+    {
+     "date": "2026-12-17",
+     "daily_change": 22
+    },
+    {
+     "date": "2026-12-18",
+     "daily_change": 19
+    },
+    {
+     "date": "2026-12-19",
+     "daily_change": 24
+    },
+    {
+     "date": "2026-12-20",
+     "daily_change": 15
+    },
+    {
+     "date": "2026-12-22",
+     "daily_change": 9
+    },
+    {
+     "date": "2026-12-23",
+     "daily_change": 18
+    },
+    {
+     "date": "2026-12-24",
+     "daily_change": 12
+    },
+    {
+     "date": "2026-12-25",
+     "daily_change": 20
+    },
+    {
+     "date": "2026-12-26",
+     "daily_change": 16
+    },
+    {
+     "date": "2026-12-27",
+     "daily_change": 9
+    },
+    {
+     "date": "2026-12-28",
+     "daily_change": 12
+    },
+    {
+     "date": "2026-12-30",
+     "daily_change": 11
+    },
+    {
+     "date": "2026-12-31",
+     "daily_change": 13
+    }
+   ]
+  },
+  {
+   "genre": "国内",
+   "genre_key": "domestic",
+   "username": "monelitelabo",
+   "followers_2026_12_31": 7924,
+   "followers_2027_01_01": 8143,
+   "followers_current": 8296,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": 153,
+   "delta_7d": {
+    "delta": 1424,
+    "growth_display": "Follower count is up 20.7% over the past 7 days"
+   },
+   "delta_30d": {
+    "delta": 2709,
+    "growth_display": "Follower count is up 48.5% over the past 30 days"
+   },
+   "new_posts_count": 8,
+   "new_posts": [
+    {
+     "published_jst_est": "2027-01-01 21:00",
+     "type": "image",
+     "views_play_count": null,
+     "likes": 21,
+     "comments": 0,
+     "url": "https://www.instagram.com/p/DhpfQ9MzCL_/",
+     "caption_first_line": "初売りに一緒に行く家族や友達に送ってあげて！🎍"
+    },
+    {
+     "published_jst_est": "2027-01-02 07:25",
+     "type": "image",
+     "views_play_count": null,
+     "likes": 13,
+     "comments": 2,
+     "url": "https://www.instagram.com/p/Dhq3pL7TAEq/",
+     "caption_first_line": "Daily Global Horoscope — JAN 2, 2027"
+    },
+    {
+     "published_jst_est": "2027-01-02 10:00",
+     "type": "image",
+     "views_play_count": null,
+     "likes": 62,
+     "comments": 4,
+     "url": "https://www.instagram.com/p/Dhn1w2oTtGq/",
+     "caption_first_line": "8,000 Followers — Thank You!"
+    },
+    {
+     "published_jst_est": "2027-01-02 12:00",
+     "type": "image",
+     "views_play_count": null,
+     "likes": 259,
+     "comments": 17,
+     "url": "https://www.instagram.com/p/DhrFuHuzTCv/",
+     "caption_first_line": "The Music Truck"
+    },
+    {
+     "published_jst_est": "2027-01-02 14:00",
+     "type": "image",
+     "views_play_count": null,
+     "likes": 70,
+     "comments": 0,
+     "url": "https://www.instagram.com/p/DhmquVKTlwL/",
+     "caption_first_line": "Slip! Slop! Slap!"
+    },
+    {
+     "published_jst_est": "2027-01-02 16:00",
+     "type": "carousel",
+     "views_play_count": null,
+     "likes": 49,
+     "comments": 0,
+     "url": "https://www.instagram.com/p/Dhryoshk-7r/",
+     "caption_first_line": "Today's Country Quiz: Money"
+    },
+    {
+     "published_jst_est": "2027-01-02 18:00",
+     "type": "image",
+     "views_play_count": null,
+     "likes": 9,
+     "comments": 0,
+     "url": "https://www.instagram.com/p/DhXsl1PTzl6/",
+     "caption_first_line": "Average Male Height by Country 📏"
+    },
+    {
+     "published_jst_est": "2027-01-02 20:00",
+     "type": "carousel",
+     "views_play_count": null,
+     "likes": 17,
+     "comments": 1,
+     "url": "https://www.instagram.com/p/DhsOGIqE9is/",
+     "caption_first_line": "🌍 世界各国の縁起が悪いこと16選"
+    }
+   ],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-03",
+     "daily_change": 44
+    },
+    {
+     "date": "2026-12-04",
+     "daily_change": 75
+    },
+    {
+     "date": "2026-12-05",
+     "daily_change": 63
+    },
+    {
+     "date": "2026-12-06",
+     "daily_change": 73
+    },
+    {
+     "date": "2026-12-07",
+     "daily_change": 42
+    },
+    {
+     "date": "2026-12-08",
+     "daily_change": 77
+    },
+    {
+     "date": "2026-12-09",
+     "daily_change": 35
+    },
+    {
+     "date": "2026-12-10",
+     "daily_change": 32
+    },
+    {
+     "date": "2026-12-11",
+     "daily_change": 25
+    },
+    {
+     "date": "2026-12-12",
+     "daily_change": 18
+    },
+    {
+     "date": "2026-12-13",
+     "daily_change": 21
+    },
+    {
+     "date": "2026-12-14",
+     "daily_change": 33
+    },
+    {
+     "date": "2026-12-15",
+     "daily_change": 32
+    },
+    {
+     "date": "2026-12-16",
+     "daily_change": 10
+    },
+    {
+     "date": "2026-12-17",
+     "daily_change": 14
+    },
+    {
+     "date": "2026-12-18",
+     "daily_change": 17
+    },
+    {
+     "date": "2026-12-19",
+     "daily_change": 23
+    },
+    {
+     "date": "2026-12-21",
+     "daily_change": 11
+    },
+    {
+     "date": "2026-12-22",
+     "daily_change": 40
+    },
+    {
+     "date": "2026-12-23",
+     "daily_change": 78
+    },
+    {
+     "date": "2026-12-24",
+     "daily_change": 93
+    },
+    {
+     "date": "2026-12-25",
+     "daily_change": 429
+    },
+    {
+     "date": "2026-12-26",
+     "daily_change": 433
+    },
+    {
+     "date": "2026-12-27",
+     "daily_change": 348
+    },
+    {
+     "date": "2026-12-28",
+     "daily_change": 200
+    },
+    {
+     "date": "2026-12-29",
+     "daily_change": 125
+    },
+    {
+     "date": "2026-12-30",
+     "daily_change": 129
+    },
+    {
+     "date": "2026-12-31",
+     "daily_change": 189
+    }
+   ]
+  },
+  {
+   "genre": "国内",
+   "genre_key": "domestic",
+   "username": "sekainobug.tv",
+   "followers_2026_12_31": 204,
+   "followers_2027_01_01": 211,
+   "followers_current": 216,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": 5,
+   "delta_7d": {
+    "delta": 38,
+    "growth_display": "Follower count is up 21.3% over the past 7 days"
+   },
+   "delta_30d": {
+    "delta": 111,
+    "growth_display": "Follower count is up 105.7% over the past 30 days"
+   },
+   "new_posts_count": 15,
+   "new_posts": [
+    {
+     "published_jst_est": "2027-01-02 01:31",
+     "type": "video",
+     "views_play_count": 130,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhqPM7GO5ZI/",
+     "caption_first_line": "北アメリカにいるホタルの一種のメスは、他の種類のホタルの光を真似します。"
+    },
+    {
+     "published_jst_est": "2027-01-02 01:35",
+     "type": "video",
+     "views_play_count": 586,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhqPng3OfgH/",
+     "caption_first_line": "イトヨという小魚では、巣作りと子育てをオスが1人で担います。"
+    },
+    {
+     "published_jst_est": "2027-01-02 01:41",
+     "type": "video",
+     "views_play_count": 276,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhqQT_COzGI/",
+     "caption_first_line": "アオイガイというタコの仲間では、オスが交尾で自分の腕を切り離します。"
+    },
+    {
+     "published_jst_est": "2027-01-02 01:45",
+     "type": "video",
+     "views_play_count": 1546,
+     "likes": 3,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhqQvGIOSUQ/",
+     "caption_first_line": "社会性のクモの中には、母親が自分の体を子に与える種類がいます。"
+    },
+    {
+     "published_jst_est": "2027-01-02 01:49",
+     "type": "video",
+     "views_play_count": 2515,
+     "likes": 6,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhqRJsYuazT/",
+     "caption_first_line": "ミツバチの女王は、巣を飛び立って空の上で交尾します。"
+    },
+    {
+     "published_jst_est": "2027-01-02 01:52",
+     "type": "video",
+     "views_play_count": 560,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhqRkEUu1n-/",
+     "caption_first_line": "クロゴケグモの仲間は、交尾のあとにオスがメスに食べられることで有名です。"
+    },
+    {
+     "published_jst_est": "2027-01-02 01:56",
+     "type": "video",
+     "views_play_count": 1443,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhqR-22O9_X/",
+     "caption_first_line": "サンドタイガーシャークの赤ちゃんは、生まれる前に子宮の中で兄弟を食べます。"
+    },
+    {
+     "published_jst_est": "2027-01-02 02:00",
+     "type": "video",
+     "views_play_count": 142,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhqSaWauYdR/",
+     "caption_first_line": "サバンナで群れを乗っ取った新しいオスライオンは、群れの子を殺すことがあります。"
+    },
+    {
+     "published_jst_est": "2027-01-02 02:04",
+     "type": "video",
+     "views_play_count": 191,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhqS2F2O0gW/",
+     "caption_first_line": "セックスの頻度が高い人ほど、賃金も高い傾向があったという研究があります。ギリシャの研究者による分析では、週に4回以上のセックスをしている人は"
+    },
+    {
+     "published_jst_est": "2027-01-02 02:07",
+     "type": "video",
+     "views_play_count": 1163,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhqTSaXOEKC/",
+     "caption_first_line": "勃起は、陰茎の中の海綿体に血液が流れ込むことで起きます。"
+    },
+    {
+     "published_jst_est": "2027-01-02 02:11",
+     "type": "video",
+     "views_play_count": 171,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhqTuOuOKJr/",
+     "caption_first_line": "女性がオーガズムに達するまでの時間を測った国際的な調査では、平均は約13分から14分という数字が報告されています。ただし、これは平均にすぎま"
+    },
+    {
+     "published_jst_est": "2027-01-02 02:15",
+     "type": "video",
+     "views_play_count": 885,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhqUK77uNnj/",
+     "caption_first_line": "勃起には、大きく分けて2つの経路があります。"
+    },
+    {
+     "published_jst_est": "2027-01-02 02:19",
+     "type": "video",
+     "views_play_count": 147,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhqUmwqOlqe/",
+     "caption_first_line": "女性の性的興奮でも、骨盤まわりの血流が大きく増えます。"
+    },
+    {
+     "published_jst_est": "2027-01-02 02:23",
+     "type": "video",
+     "views_play_count": 465,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhqVCnbuRij/",
+     "caption_first_line": "ペニスの平均サイズは、イギリスの研究チームが世界中のデータで検証しました。"
+    },
+    {
+     "published_jst_est": "2027-01-02 02:26",
+     "type": "video",
+     "views_play_count": 179,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhqVdTEOV-q/",
+     "caption_first_line": "男性の精巣では、毎日おびただしい数の精子が作られています。"
+    }
+   ],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-24",
+     "daily_change": 51
+    },
+    {
+     "date": "2026-12-25",
+     "daily_change": 22
+    },
+    {
+     "date": "2026-12-26",
+     "daily_change": 21
+    },
+    {
+     "date": "2026-12-28",
+     "daily_change": 7
+    },
+    {
+     "date": "2026-12-31",
+     "daily_change": 10
+    }
+   ]
+  },
+  {
+   "genre": "国内",
+   "genre_key": "domestic",
+   "username": "moshimo_8",
+   "followers_2026_12_31": 58,
+   "followers_2027_01_01": 58,
+   "followers_current": 58,
+   "followers_source": "profile",
+   "change_since_prev": 0,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "IG_FOLLOWER_HISTORY_FETCH_FAILED"
+   },
+   "delta_30d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "IG_FOLLOWER_HISTORY_FETCH_FAILED"
+   },
+   "new_posts_count": 2,
+   "new_posts": [
+    {
+     "published_jst_est": "2027-01-02 00:19",
+     "type": "video",
+     "views_play_count": 136,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhqGs13xLV6/",
+     "caption_first_line": "もしも太陽が2つあったら？｜世界の雑学アニメ もしもシリーズ"
+    },
+    {
+     "published_jst_est": "2027-01-02 18:42",
+     "type": "video",
+     "views_play_count": 133,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhsFJsBTKDP/",
+     "caption_first_line": "もしも人間が眠らなくてもよくなったら？｜世界の雑学アニメ もしもシリーズ"
+    }
+   ],
+   "daily_series_30d": []
+  },
+  {
+   "genre": "国内",
+   "genre_key": "domestic",
+   "username": "japan_vs_world_official",
+   "followers_2026_12_31": 20,
+   "followers_2027_01_01": 20,
+   "followers_current": 20,
+   "followers_source": "profile",
+   "change_since_prev": 0,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "IG_FOLLOWER_HISTORY_FETCH_FAILED"
+   },
+   "delta_30d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "IG_FOLLOWER_HISTORY_FETCH_FAILED"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": []
+  },
+  {
+   "genre": "国内",
+   "genre_key": "domestic",
+   "username": "umi_no_yodan",
+   "followers_2026_12_31": 3,
+   "followers_2027_01_01": 3,
+   "followers_current": 3,
+   "followers_source": "profile",
+   "change_since_prev": 0,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "ACCOUNT_NOT_BUSINESS_OR_CREATOR"
+   },
+   "delta_30d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "ACCOUNT_NOT_BUSINESS_OR_CREATOR"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": []
+  },
+  {
+   "genre": "国内",
+   "genre_key": "domestic",
+   "username": "infomate.mag_jp",
+   "followers_2026_12_31": 918,
+   "followers_2027_01_01": 933,
+   "followers_current": 932,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": -1,
+   "delta_7d": {
+    "delta": 45,
+    "growth_display": "Follower count is up 5.1% over the past 7 days"
+   },
+   "delta_30d": {
+    "delta": 239,
+    "growth_display": "Follower count is up 34.5% over the past 30 days"
+   },
+   "new_posts_count": 7,
+   "new_posts": [
+    {
+     "published_jst_est": "2027-01-01 21:39",
+     "type": "video",
+     "views_play_count": 305,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/Dhp0qVGvcfC/",
+     "caption_first_line": "ビーチで視線を奪ったのは、筋肉じゃなかった😳"
+    },
+    {
+     "published_jst_est": "2027-01-01 22:10",
+     "type": "carousel",
+     "views_play_count": null,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.instagram.com/p/Dhp0wvfPCqW/",
+     "caption_first_line": "初デートのコースが、まさかの脱毛サロン？！😱"
+    },
+    {
+     "published_jst_est": "2027-01-01 22:10",
+     "type": "video",
+     "views_play_count": 110,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/Dhp1EdZvBdz/",
+     "caption_first_line": "初デートのコースが、まさかの脱毛サロン？！😱"
+    },
+    {
+     "published_jst_est": "2027-01-02 14:02",
+     "type": "video",
+     "views_play_count": 298,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhrlGbxTg7f/",
+     "caption_first_line": "手術の途中で、医師たちが止まった😱"
+    },
+    {
+     "published_jst_est": "2027-01-02 14:02",
+     "type": "carousel",
+     "views_play_count": null,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.instagram.com/p/DhrlLh7n8Y_/",
+     "caption_first_line": "手術の途中で、医師たちが止まった😱"
+    },
+    {
+     "published_jst_est": "2027-01-02 15:34",
+     "type": "video",
+     "views_play_count": 236,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhrvoykTKoY/",
+     "caption_first_line": "フェイスオフ中に、突然胸をつままれた!?"
+    },
+    {
+     "published_jst_est": "2027-01-02 15:34",
+     "type": "carousel",
+     "views_play_count": null,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.instagram.com/p/DhrvspMn2GG/",
+     "caption_first_line": "フェイスオフ中に、突然胸をつままれた!?"
+    }
+   ],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-03",
+     "daily_change": 5
+    },
+    {
+     "date": "2026-12-04",
+     "daily_change": 3
+    },
+    {
+     "date": "2026-12-05",
+     "daily_change": 15
+    },
+    {
+     "date": "2026-12-06",
+     "daily_change": 7
+    },
+    {
+     "date": "2026-12-07",
+     "daily_change": 2
+    },
+    {
+     "date": "2026-12-08",
+     "daily_change": 4
+    },
+    {
+     "date": "2026-12-09",
+     "daily_change": 2
+    },
+    {
+     "date": "2026-12-10",
+     "daily_change": 7
+    },
+    {
+     "date": "2026-12-11",
+     "daily_change": 4
+    },
+    {
+     "date": "2026-12-12",
+     "daily_change": 5
+    },
+    {
+     "date": "2026-12-13",
+     "daily_change": 9
+    },
+    {
+     "date": "2026-12-15",
+     "daily_change": 9
+    },
+    {
+     "date": "2026-12-16",
+     "daily_change": 32
+    },
+    {
+     "date": "2026-12-17",
+     "daily_change": 8
+    },
+    {
+     "date": "2026-12-18",
+     "daily_change": 46
+    },
+    {
+     "date": "2026-12-19",
+     "daily_change": 2
+    },
+    {
+     "date": "2026-12-20",
+     "daily_change": 5
+    },
+    {
+     "date": "2026-12-21",
+     "daily_change": 8
+    },
+    {
+     "date": "2026-12-22",
+     "daily_change": 6
+    },
+    {
+     "date": "2026-12-23",
+     "daily_change": 1
+    },
+    {
+     "date": "2026-12-24",
+     "daily_change": 1
+    },
+    {
+     "date": "2026-12-25",
+     "daily_change": 13
+    },
+    {
+     "date": "2026-12-26",
+     "daily_change": 5
+    },
+    {
+     "date": "2026-12-27",
+     "daily_change": 9
+    },
+    {
+     "date": "2026-12-28",
+     "daily_change": 8
+    },
+    {
+     "date": "2026-12-29",
+     "daily_change": 3
+    },
+    {
+     "date": "2026-12-30",
+     "daily_change": 4
+    },
+    {
+     "date": "2026-12-31",
+     "daily_change": 16
+    }
+   ]
+  },
+  {
+   "genre": "国内",
+   "genre_key": "domestic",
+   "username": "nemono_archive",
+   "followers_2026_12_31": 4605,
+   "followers_2027_01_01": 4647,
+   "followers_current": 4668,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": 21,
+   "delta_7d": {
+    "delta": 252,
+    "growth_display": "Follower count is up 5.7% over the past 7 days"
+   },
+   "delta_30d": {
+    "delta": 1843,
+    "growth_display": "Follower count is up 65.2% over the past 30 days"
+   },
+   "new_posts_count": 9,
+   "new_posts": [
+    {
+     "published_jst_est": "2027-01-02 09:16",
+     "type": "image",
+     "views_play_count": null,
+     "likes": 14,
+     "comments": 1,
+     "url": "https://www.instagram.com/p/DhrEUXNhQaX/",
+     "caption_first_line": "娘の羽根つき写真を見た母が、いじめに気づいた理由。"
+    },
+    {
+     "published_jst_est": "2027-01-02 11:17",
+     "type": "image",
+     "views_play_count": null,
+     "likes": 49,
+     "comments": 1,
+     "url": "https://www.instagram.com/p/DhrR1WgBJI6/",
+     "caption_first_line": "黄色いベストの人たちが、"
+    },
+    {
+     "published_jst_est": "2027-01-02 11:18",
+     "type": "image",
+     "views_play_count": null,
+     "likes": 2,
+     "comments": 1,
+     "url": "https://www.instagram.com/p/DhrSUj4NREo/",
+     "caption_first_line": "葬儀会館の自動ドアが開くと、"
+    },
+    {
+     "published_jst_est": "2027-01-02 11:36",
+     "type": "image",
+     "views_play_count": null,
+     "likes": 6,
+     "comments": 1,
+     "url": "https://www.instagram.com/p/DhrUWRZP97k/",
+     "caption_first_line": "閉店して7ヶ月。"
+    },
+    {
+     "published_jst_est": "2027-01-02 12:06",
+     "type": "image",
+     "views_play_count": null,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.instagram.com/p/DhrX4MRuR1L/",
+     "caption_first_line": "【保存版】大晦日の23時54分14秒。"
+    },
+    {
+     "published_jst_est": "2027-01-02 12:19",
+     "type": "carousel",
+     "views_play_count": null,
+     "likes": 16,
+     "comments": 2,
+     "url": "https://www.instagram.com/p/DhrZYF_H0bu/",
+     "caption_first_line": "消されていた、暴行の動画。"
+    },
+    {
+     "published_jst_est": "2027-01-02 12:34",
+     "type": "image",
+     "views_play_count": null,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.instagram.com/p/DhrbFywp1ik/",
+     "caption_first_line": "トランプ大統領が、イランへの"
+    },
+    {
+     "published_jst_est": "2027-01-02 12:40",
+     "type": "image",
+     "views_play_count": null,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.instagram.com/p/DhrbvLbv5us/",
+     "caption_first_line": "旅費ぜんぶ無料で、"
+    },
+    {
+     "published_jst_est": "2027-01-02 16:02",
+     "type": "image",
+     "views_play_count": null,
+     "likes": 2,
+     "comments": 3,
+     "url": "https://www.instagram.com/p/Dhry1tktpQX/",
+     "caption_first_line": "夫から届いた新年会の写真で、浮気の嘘に気づいた妻の話。"
+    }
+   ],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-03",
+     "daily_change": 14
+    },
+    {
+     "date": "2026-12-04",
+     "daily_change": 114
+    },
+    {
+     "date": "2026-12-05",
+     "daily_change": 126
+    },
+    {
+     "date": "2026-12-06",
+     "daily_change": 21
+    },
+    {
+     "date": "2026-12-07",
+     "daily_change": 32
+    },
+    {
+     "date": "2026-12-08",
+     "daily_change": 29
+    },
+    {
+     "date": "2026-12-09",
+     "daily_change": 31
+    },
+    {
+     "date": "2026-12-10",
+     "daily_change": 8
+    },
+    {
+     "date": "2026-12-11",
+     "daily_change": 8
+    },
+    {
+     "date": "2026-12-12",
+     "daily_change": 73
+    },
+    {
+     "date": "2026-12-13",
+     "daily_change": 39
+    },
+    {
+     "date": "2026-12-14",
+     "daily_change": 48
+    },
+    {
+     "date": "2026-12-15",
+     "daily_change": 61
+    },
+    {
+     "date": "2026-12-16",
+     "daily_change": 50
+    },
+    {
+     "date": "2026-12-17",
+     "daily_change": 82
+    },
+    {
+     "date": "2026-12-18",
+     "daily_change": 147
+    },
+    {
+     "date": "2026-12-19",
+     "daily_change": 243
+    },
+    {
+     "date": "2026-12-20",
+     "daily_change": 137
+    },
+    {
+     "date": "2026-12-21",
+     "daily_change": 78
+    },
+    {
+     "date": "2026-12-22",
+     "daily_change": 107
+    },
+    {
+     "date": "2026-12-23",
+     "daily_change": 68
+    },
+    {
+     "date": "2026-12-24",
+     "daily_change": 32
+    },
+    {
+     "date": "2026-12-25",
+     "daily_change": 43
+    },
+    {
+     "date": "2026-12-26",
+     "daily_change": 31
+    },
+    {
+     "date": "2026-12-27",
+     "daily_change": 41
+    },
+    {
+     "date": "2026-12-28",
+     "daily_change": 44
+    },
+    {
+     "date": "2026-12-29",
+     "daily_change": 42
+    },
+    {
+     "date": "2026-12-30",
+     "daily_change": 50
+    },
+    {
+     "date": "2026-12-31",
+     "daily_change": 44
+    }
+   ]
+  },
+  {
+   "genre": "国内",
+   "genre_key": "domestic",
+   "username": "feed.on.jp",
+   "followers_2026_12_31": 4694,
+   "followers_2027_01_01": 4695,
+   "followers_current": 4686,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": -9,
+   "delta_7d": {
+    "delta": 34,
+    "growth_display": "Follower count is up 0.7% over the past 7 days"
+   },
+   "delta_30d": {
+    "delta": 559,
+    "growth_display": "Follower count is up 13.5% over the past 30 days"
+   },
+   "new_posts_count": 2,
+   "new_posts": [
+    {
+     "published_jst_est": "2027-01-01 20:57",
+     "type": "image",
+     "views_play_count": null,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/p/Dhpv0YVqKt3/",
+     "caption_first_line": "[死亡事故を知りながら6千錠を売り続けた売人の末路]\r"
+    },
+    {
+     "published_jst_est": "2027-01-01 20:59",
+     "type": "image",
+     "views_play_count": null,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.instagram.com/p/DhpwD_tqnHe/",
+     "caption_first_line": "[ロシア通販で買った「ロボット掃除機」のヤバすぎる正体]\r"
+    }
+   ],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-03",
+     "daily_change": 22
+    },
+    {
+     "date": "2026-12-04",
+     "daily_change": 15
+    },
+    {
+     "date": "2026-12-05",
+     "daily_change": 25
+    },
+    {
+     "date": "2026-12-06",
+     "daily_change": 38
+    },
+    {
+     "date": "2026-12-07",
+     "daily_change": 28
+    },
+    {
+     "date": "2026-12-08",
+     "daily_change": 12
+    },
+    {
+     "date": "2026-12-09",
+     "daily_change": 11
+    },
+    {
+     "date": "2026-12-10",
+     "daily_change": 4
+    },
+    {
+     "date": "2026-12-11",
+     "daily_change": 5
+    },
+    {
+     "date": "2026-12-12",
+     "daily_change": 18
+    },
+    {
+     "date": "2026-12-13",
+     "daily_change": 58
+    },
+    {
+     "date": "2026-12-14",
+     "daily_change": 30
+    },
+    {
+     "date": "2026-12-15",
+     "daily_change": 18
+    },
+    {
+     "date": "2026-12-16",
+     "daily_change": 13
+    },
+    {
+     "date": "2026-12-17",
+     "daily_change": 19
+    },
+    {
+     "date": "2026-12-18",
+     "daily_change": 25
+    },
+    {
+     "date": "2026-12-19",
+     "daily_change": 14
+    },
+    {
+     "date": "2026-12-20",
+     "daily_change": 29
+    },
+    {
+     "date": "2026-12-21",
+     "daily_change": 27
+    },
+    {
+     "date": "2026-12-22",
+     "daily_change": 26
+    },
+    {
+     "date": "2026-12-23",
+     "daily_change": 6
+    },
+    {
+     "date": "2026-12-24",
+     "daily_change": 38
+    },
+    {
+     "date": "2026-12-25",
+     "daily_change": 44
+    },
+    {
+     "date": "2026-12-26",
+     "daily_change": 9
+    },
+    {
+     "date": "2026-12-27",
+     "daily_change": 10
+    },
+    {
+     "date": "2026-12-28",
+     "daily_change": 8
+    },
+    {
+     "date": "2026-12-29",
+     "daily_change": -1
+    },
+    {
+     "date": "2026-12-30",
+     "daily_change": 1
+    },
+    {
+     "date": "2026-12-31",
+     "daily_change": 7
+    }
+   ]
+  },
+  {
+   "genre": "国際",
+   "genre_key": "international",
+   "username": "japanesemanners101",
+   "followers_2026_12_31": 253,
+   "followers_2027_01_01": 259,
+   "followers_current": 269,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": 10,
+   "delta_7d": {
+    "delta": 42,
+    "growth_display": "Follower count is up 18.5% over the past 7 days"
+   },
+   "delta_30d": {
+    "delta": 133,
+    "growth_display": "Follower count is up 97.8% over the past 30 days"
+   },
+   "new_posts_count": 1,
+   "new_posts": [
+    {
+     "published_jst_est": "2027-01-02 09:34",
+     "type": "video",
+     "views_play_count": 8766,
+     "likes": 148,
+     "comments": 2,
+     "url": "https://www.instagram.com/reel/DhrGV57qzqx/",
+     "caption_first_line": "Two bows. Two claps. One last bow."
+    }
+   ],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-12",
+     "daily_change": 39
+    },
+    {
+     "date": "2026-12-15",
+     "daily_change": 19
+    },
+    {
+     "date": "2026-12-16",
+     "daily_change": 14
+    },
+    {
+     "date": "2026-12-17",
+     "daily_change": 9
+    },
+    {
+     "date": "2026-12-20",
+     "daily_change": 7
+    },
+    {
+     "date": "2026-12-21",
+     "daily_change": 2
+    },
+    {
+     "date": "2026-12-23",
+     "daily_change": 1
+    },
+    {
+     "date": "2026-12-26",
+     "daily_change": -1
+    },
+    {
+     "date": "2026-12-30",
+     "daily_change": 34
+    },
+    {
+     "date": "2026-12-31",
+     "daily_change": 9
+    }
+   ]
+  },
+  {
+   "genre": "国際",
+   "genre_key": "international",
+   "username": "why__japan_",
+   "followers_2026_12_31": 3213,
+   "followers_2027_01_01": 3215,
+   "followers_current": 3213,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": -2,
+   "delta_7d": {
+    "delta": 32,
+    "growth_display": "Follower count is up 1.0% over the past 7 days"
+   },
+   "delta_30d": {
+    "delta": 636,
+    "growth_display": "Follower count is up 24.7% over the past 30 days"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-03",
+     "daily_change": 33
+    },
+    {
+     "date": "2026-12-04",
+     "daily_change": 53
+    },
+    {
+     "date": "2026-12-05",
+     "daily_change": 62
+    },
+    {
+     "date": "2026-12-06",
+     "daily_change": 63
+    },
+    {
+     "date": "2026-12-08",
+     "daily_change": 44
+    },
+    {
+     "date": "2026-12-09",
+     "daily_change": 66
+    },
+    {
+     "date": "2026-12-10",
+     "daily_change": 53
+    },
+    {
+     "date": "2026-12-11",
+     "daily_change": 38
+    },
+    {
+     "date": "2026-12-13",
+     "daily_change": 38
+    },
+    {
+     "date": "2026-12-14",
+     "daily_change": 38
+    },
+    {
+     "date": "2026-12-16",
+     "daily_change": 23
+    },
+    {
+     "date": "2026-12-20",
+     "daily_change": 23
+    },
+    {
+     "date": "2026-12-21",
+     "daily_change": 21
+    },
+    {
+     "date": "2026-12-23",
+     "daily_change": 11
+    },
+    {
+     "date": "2026-12-24",
+     "daily_change": 18
+    },
+    {
+     "date": "2026-12-25",
+     "daily_change": 20
+    },
+    {
+     "date": "2026-12-28",
+     "daily_change": 15
+    },
+    {
+     "date": "2026-12-29",
+     "daily_change": 16
+    },
+    {
+     "date": "2026-12-31",
+     "daily_change": 1
+    }
+   ]
+  },
+  {
+   "genre": "国際",
+   "genre_key": "international",
+   "username": "shikumi.japan",
+   "followers_2026_12_31": 1595,
+   "followers_2027_01_01": 2226,
+   "followers_current": 2346,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": 120,
+   "delta_7d": {
+    "delta": 549,
+    "growth_display": "Follower count is up 30.6% over the past 7 days"
+   },
+   "delta_30d": {
+    "delta": 979,
+    "growth_display": "Follower count is up 71.6% over the past 30 days"
+   },
+   "new_posts_count": 1,
+   "new_posts": [
+    {
+     "published_jst_est": "2027-01-02 20:00",
+     "type": "video",
+     "views_play_count": 602,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/Dhi4tL-xXbS/",
+     "caption_first_line": "japanese toilets have a secret."
+    }
+   ],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-03",
+     "daily_change": 10
+    },
+    {
+     "date": "2026-12-04",
+     "daily_change": 6
+    },
+    {
+     "date": "2026-12-05",
+     "daily_change": 2
+    },
+    {
+     "date": "2026-12-06",
+     "daily_change": 3
+    },
+    {
+     "date": "2026-12-07",
+     "daily_change": 3
+    },
+    {
+     "date": "2026-12-09",
+     "daily_change": 6
+    },
+    {
+     "date": "2026-12-13",
+     "daily_change": 4
+    },
+    {
+     "date": "2026-12-15",
+     "daily_change": 1
+    },
+    {
+     "date": "2026-12-16",
+     "daily_change": 1
+    },
+    {
+     "date": "2026-12-17",
+     "daily_change": 3
+    },
+    {
+     "date": "2026-12-18",
+     "daily_change": 205
+    },
+    {
+     "date": "2026-12-19",
+     "daily_change": 159
+    },
+    {
+     "date": "2026-12-21",
+     "daily_change": 2
+    },
+    {
+     "date": "2026-12-23",
+     "daily_change": 2
+    },
+    {
+     "date": "2026-12-25",
+     "daily_change": 23
+    },
+    {
+     "date": "2026-12-26",
+     "daily_change": 5
+    },
+    {
+     "date": "2026-12-27",
+     "daily_change": 11
+    },
+    {
+     "date": "2026-12-28",
+     "daily_change": 4
+    },
+    {
+     "date": "2026-12-31",
+     "daily_change": 529
+    }
+   ]
+  },
+  {
+   "genre": "国際",
+   "genre_key": "international",
+   "username": "hono.51",
+   "followers_2026_12_31": 48,
+   "followers_2027_01_01": 48,
+   "followers_current": 48,
+   "followers_source": "profile",
+   "change_since_prev": 0,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "IG_FOLLOWER_HISTORY_FETCH_FAILED"
+   },
+   "delta_30d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "IG_FOLLOWER_HISTORY_FETCH_FAILED"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": []
+  },
+  {
+   "genre": "国際",
+   "genre_key": "international",
+   "username": "we.dont.notice",
+   "followers_2026_12_31": 6,
+   "followers_2027_01_01": 6,
+   "followers_current": 6,
+   "followers_source": "profile",
+   "change_since_prev": 0,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "IG_FOLLOWER_HISTORY_FETCH_FAILED"
+   },
+   "delta_30d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "IG_FOLLOWER_HISTORY_FETCH_FAILED"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": []
+  },
+  {
+   "genre": "国際",
+   "genre_key": "international",
+   "username": "mangajapanguide",
+   "followers_2026_12_31": 0,
+   "followers_2027_01_01": 0,
+   "followers_current": 0,
+   "followers_source": "profile",
+   "change_since_prev": 0,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "ACCOUNT_NOT_BUSINESS_OR_CREATOR"
+   },
+   "delta_30d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "ACCOUNT_NOT_BUSINESS_OR_CREATOR"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": []
+  },
+  {
+   "genre": "国際",
+   "genre_key": "international",
+   "username": "sideortruth",
+   "followers_2026_12_31": 679,
+   "followers_2027_01_01": 678,
+   "followers_current": 678,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": 0,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "empty_daily_series_or_no_delta_returned"
+   },
+   "delta_30d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "empty_daily_series_or_no_delta_returned"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": []
+  },
+  {
+   "genre": "国際",
+   "genre_key": "international",
+   "username": "onlyinjapan.explained",
+   "followers_2026_12_31": 8,
+   "followers_2027_01_01": 8,
+   "followers_current": 7,
+   "followers_source": "profile",
+   "change_since_prev": -1,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "IG_FOLLOWER_HISTORY_FETCH_FAILED"
+   },
+   "delta_30d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "IG_FOLLOWER_HISTORY_FETCH_FAILED"
+   },
+   "new_posts_count": 1,
+   "new_posts": [
+    {
+     "published_jst_est": "2027-01-02 19:12",
+     "type": "video",
+     "views_play_count": 3,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhsIi4eBc41/",
+     "caption_first_line": "At 8 a.m. in Tokyo the train is already completely full — and a man in"
+    }
+   ],
+   "daily_series_30d": []
+  },
+  {
+   "genre": "国際",
+   "genre_key": "international",
+   "username": "japan__explained",
+   "followers_2026_12_31": 4,
+   "followers_2027_01_01": 4,
+   "followers_current": 4,
+   "followers_source": "profile",
+   "change_since_prev": 0,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "IG_FOLLOWER_HISTORY_FETCH_FAILED"
+   },
+   "delta_30d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "IG_FOLLOWER_HISTORY_FETCH_FAILED"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": []
+  },
+  {
+   "genre": "国際",
+   "genre_key": "international",
+   "username": "real_life_japan0",
+   "followers_2026_12_31": 11,
+   "followers_2027_01_01": 11,
+   "followers_current": 11,
+   "followers_source": "profile",
+   "change_since_prev": 0,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "IG_FOLLOWER_HISTORY_FETCH_FAILED"
+   },
+   "delta_30d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "IG_FOLLOWER_HISTORY_FETCH_FAILED"
+   },
+   "new_posts_count": 1,
+   "new_posts": [
+    {
+     "published_jst_est": "2027-01-02 11:16",
+     "type": "video",
+     "views_play_count": 111,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhrSD6tPGRS/",
+     "caption_first_line": "Traveling alone and skipping that restaurant in Japan? Don't 🇯🇵"
+    }
+   ],
+   "daily_series_30d": []
+  },
+  {
+   "genre": "育児",
+   "genre_key": "parenting",
+   "username": "kosodate_117",
+   "followers_2026_12_31": 2654,
+   "followers_2027_01_01": 2653,
+   "followers_current": 2651,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": -2,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "empty_daily_series_or_no_delta_returned"
+   },
+   "delta_30d": {
+    "delta": 0,
+    "growth_display": "Follower count is unchanged over the past 30 days"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": []
+  },
+  {
+   "genre": "育児",
+   "genre_key": "parenting",
+   "username": "zatugaku_mama",
+   "followers_2026_12_31": 707,
+   "followers_2027_01_01": 706,
+   "followers_current": 706,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": 0,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "empty_daily_series_or_no_delta_returned"
+   },
+   "delta_30d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "empty_daily_series_or_no_delta_returned"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": []
+  },
+  {
+   "genre": "育児",
+   "genre_key": "parenting",
+   "username": "baby_ikuji02",
+   "followers_2026_12_31": 406,
+   "followers_2027_01_01": 405,
+   "followers_current": 405,
+   "followers_source": "profile",
+   "change_since_prev": 0,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "ACCOUNT_NOT_BUSINESS_OR_CREATOR"
+   },
+   "delta_30d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "ACCOUNT_NOT_BUSINESS_OR_CREATOR"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": []
+  },
+  {
+   "genre": "育児",
+   "genre_key": "parenting",
+   "username": "fumuko_sensei_youtube",
+   "followers_2026_12_31": 104,
+   "followers_2027_01_01": 104,
+   "followers_current": 104,
+   "followers_source": "profile",
+   "change_since_prev": 0,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "ACCOUNT_NOT_BUSINESS_OR_CREATOR"
+   },
+   "delta_30d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "ACCOUNT_NOT_BUSINESS_OR_CREATOR"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": []
+  },
+  {
+   "genre": "育児",
+   "genre_key": "parenting",
+   "username": "childcare_trivia",
+   "followers_2026_12_31": 2252,
+   "followers_2027_01_01": 2251,
+   "followers_current": 2250,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": -1,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "empty_daily_series_or_no_delta_returned"
+   },
+   "delta_30d": {
+    "delta": 18,
+    "growth_display": "Follower count is up 0.8% over the past 30 days"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-03",
+     "daily_change": 12
+    },
+    {
+     "date": "2026-12-05",
+     "daily_change": 4
+    },
+    {
+     "date": "2026-12-07",
+     "daily_change": 1
+    },
+    {
+     "date": "2026-12-08",
+     "daily_change": 1
+    },
+    {
+     "date": "2026-12-15",
+     "daily_change": -1
+    },
+    {
+     "date": "2026-12-16",
+     "daily_change": 1
+    }
+   ]
+  },
+  {
+   "genre": "育児",
+   "genre_key": "parenting",
+   "username": "kosodateno_tane",
+   "followers_2026_12_31": 12158,
+   "followers_2027_01_01": 12158,
+   "followers_current": 12157,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": -1,
+   "delta_7d": {
+    "delta": -5,
+    "growth_display": "Follower count is down less than 0.1% over the past 7 days"
+   },
+   "delta_30d": {
+    "delta": -9,
+    "growth_display": "Follower count is down 0.1% over the past 30 days"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-20",
+     "daily_change": -2
+    },
+    {
+     "date": "2026-12-23",
+     "daily_change": -2
+    },
+    {
+     "date": "2026-12-26",
+     "daily_change": -4
+    },
+    {
+     "date": "2026-12-28",
+     "daily_change": -1
+    }
+   ]
+  },
+  {
+   "genre": "育児",
+   "genre_key": "parenting",
+   "username": "yuruizatsugaku",
+   "followers_2026_12_31": 4139,
+   "followers_2027_01_01": 4138,
+   "followers_current": 4138,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": 0,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "empty_daily_series_or_no_delta_returned"
+   },
+   "delta_30d": {
+    "delta": -1,
+    "growth_display": "Follower count is down less than 0.1% over the past 30 days"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-15",
+     "daily_change": -1
+    }
+   ]
+  },
+  {
+   "genre": "育児",
+   "genre_key": "parenting",
+   "username": "hii.papa.kosodate",
+   "followers_2026_12_31": 1691,
+   "followers_2027_01_01": 1689,
+   "followers_current": 1689,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": 0,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "empty_daily_series_or_no_delta_returned"
+   },
+   "delta_30d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "empty_daily_series_or_no_delta_returned"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": []
+  },
+  {
+   "genre": "育児",
+   "genre_key": "parenting",
+   "username": "chotto_raku_kosodate",
+   "followers_2026_12_31": 618,
+   "followers_2027_01_01": 618,
+   "followers_current": 618,
+   "followers_source": "profile",
+   "change_since_prev": 0,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "ACCOUNT_NOT_BUSINESS_OR_CREATOR"
+   },
+   "delta_30d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "ACCOUNT_NOT_BUSINESS_OR_CREATOR"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": []
+  },
+  {
+   "genre": "育児",
+   "genre_key": "parenting",
+   "username": "hiro202642",
+   "followers_2026_12_31": 512,
+   "followers_2027_01_01": 513,
+   "followers_current": 512,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": -1,
+   "delta_7d": {
+    "delta": 1,
+    "growth_display": "Follower count is up 0.2% over the past 7 days"
+   },
+   "delta_30d": {
+    "delta": 2,
+    "growth_display": "Follower count is up 0.4% over the past 30 days"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-19",
+     "daily_change": 1
+    },
+    {
+     "date": "2026-12-29",
+     "daily_change": 1
+    }
+   ]
+  },
+  {
+   "genre": "風景",
+   "genre_key": "scenery",
+   "username": "hiroshima_no_inaka",
+   "followers_2026_12_31": 39324,
+   "followers_2027_01_01": 39518,
+   "followers_current": 39836,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": 318,
+   "delta_7d": {
+    "delta": 1295,
+    "growth_display": "Follower count is up 3.4% over the past 7 days"
+   },
+   "delta_30d": {
+    "delta": 5602,
+    "growth_display": "Follower count is up 16.4% over the past 30 days"
+   },
+   "new_posts_count": 2,
+   "new_posts": [
+    {
+     "published_jst_est": "2027-01-02 11:54",
+     "type": "video",
+     "views_play_count": 4842,
+     "likes": 87,
+     "comments": 1,
+     "url": "https://www.instagram.com/reel/DhrTNqrPig4/",
+     "caption_first_line": "iPhone12 ProMax vs Insta360 Luna Ultra vs Canon SX740HS"
+    },
+    {
+     "published_jst_est": "2027-01-02 12:45",
+     "type": "video",
+     "views_play_count": 1774,
+     "likes": 74,
+     "comments": 1,
+     "url": "https://www.instagram.com/reel/DhrbsI8v6to/",
+     "caption_first_line": "これが私の覚えている、あの夏のすべてだった。"
+    }
+   ],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-03",
+     "daily_change": 128
+    },
+    {
+     "date": "2026-12-04",
+     "daily_change": 170
+    },
+    {
+     "date": "2026-12-05",
+     "daily_change": 256
+    },
+    {
+     "date": "2026-12-06",
+     "daily_change": 280
+    },
+    {
+     "date": "2026-12-07",
+     "daily_change": 180
+    },
+    {
+     "date": "2026-12-08",
+     "daily_change": 165
+    },
+    {
+     "date": "2026-12-09",
+     "daily_change": 113
+    },
+    {
+     "date": "2026-12-10",
+     "daily_change": 144
+    },
+    {
+     "date": "2026-12-11",
+     "daily_change": 142
+    },
+    {
+     "date": "2026-12-12",
+     "daily_change": 211
+    },
+    {
+     "date": "2026-12-13",
+     "daily_change": 164
+    },
+    {
+     "date": "2026-12-14",
+     "daily_change": 150
+    },
+    {
+     "date": "2026-12-15",
+     "daily_change": 173
+    },
+    {
+     "date": "2026-12-16",
+     "daily_change": 204
+    },
+    {
+     "date": "2026-12-17",
+     "daily_change": 221
+    },
+    {
+     "date": "2026-12-18",
+     "daily_change": 185
+    },
+    {
+     "date": "2026-12-19",
+     "daily_change": 235
+    },
+    {
+     "date": "2026-12-20",
+     "daily_change": 253
+    },
+    {
+     "date": "2026-12-21",
+     "daily_change": 172
+    },
+    {
+     "date": "2026-12-22",
+     "daily_change": 150
+    },
+    {
+     "date": "2026-12-23",
+     "daily_change": 166
+    },
+    {
+     "date": "2026-12-24",
+     "daily_change": 172
+    },
+    {
+     "date": "2026-12-25",
+     "daily_change": 273
+    },
+    {
+     "date": "2026-12-26",
+     "daily_change": 205
+    },
+    {
+     "date": "2026-12-27",
+     "daily_change": 228
+    },
+    {
+     "date": "2026-12-28",
+     "daily_change": 176
+    },
+    {
+     "date": "2026-12-29",
+     "daily_change": 272
+    },
+    {
+     "date": "2026-12-30",
+     "daily_change": 220
+    },
+    {
+     "date": "2026-12-31",
+     "daily_change": 194
+    }
+   ]
+  },
+  {
+   "genre": "風景",
+   "genre_key": "scenery",
+   "username": "white_lotlphoto",
+   "followers_2026_12_31": 10075,
+   "followers_2027_01_01": 10139,
+   "followers_current": 10152,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": 13,
+   "delta_7d": {
+    "delta": 316,
+    "growth_display": "Follower count is up 3.2% over the past 7 days"
+   },
+   "delta_30d": {
+    "delta": 1434,
+    "growth_display": "Follower count is up 16.4% over the past 30 days"
+   },
+   "new_posts_count": 1,
+   "new_posts": [
+    {
+     "published_jst_est": "2027-01-02 18:03",
+     "type": "video",
+     "views_play_count": 1286,
+     "likes": 54,
+     "comments": 2,
+     "url": "https://www.instagram.com/reel/DhsAcvNxDMg/",
+     "caption_first_line": "今年初投稿です。今年もよろしくお願い致します！！"
+    }
+   ],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-03",
+     "daily_change": 75
+    },
+    {
+     "date": "2026-12-04",
+     "daily_change": 85
+    },
+    {
+     "date": "2026-12-05",
+     "daily_change": 79
+    },
+    {
+     "date": "2026-12-06",
+     "daily_change": 96
+    },
+    {
+     "date": "2026-12-07",
+     "daily_change": 83
+    },
+    {
+     "date": "2026-12-08",
+     "daily_change": 77
+    },
+    {
+     "date": "2026-12-09",
+     "daily_change": 56
+    },
+    {
+     "date": "2026-12-10",
+     "daily_change": 36
+    },
+    {
+     "date": "2026-12-11",
+     "daily_change": 46
+    },
+    {
+     "date": "2026-12-12",
+     "daily_change": 40
+    },
+    {
+     "date": "2026-12-13",
+     "daily_change": 26
+    },
+    {
+     "date": "2026-12-14",
+     "daily_change": 53
+    },
+    {
+     "date": "2026-12-15",
+     "daily_change": 42
+    },
+    {
+     "date": "2026-12-16",
+     "daily_change": 43
+    },
+    {
+     "date": "2026-12-17",
+     "daily_change": 60
+    },
+    {
+     "date": "2026-12-18",
+     "daily_change": 45
+    },
+    {
+     "date": "2026-12-19",
+     "daily_change": 46
+    },
+    {
+     "date": "2026-12-20",
+     "daily_change": 26
+    },
+    {
+     "date": "2026-12-21",
+     "daily_change": 22
+    },
+    {
+     "date": "2026-12-23",
+     "daily_change": 32
+    },
+    {
+     "date": "2026-12-24",
+     "daily_change": 29
+    },
+    {
+     "date": "2026-12-25",
+     "daily_change": 21
+    },
+    {
+     "date": "2026-12-26",
+     "daily_change": 16
+    },
+    {
+     "date": "2026-12-27",
+     "daily_change": 20
+    },
+    {
+     "date": "2026-12-28",
+     "daily_change": 19
+    },
+    {
+     "date": "2026-12-29",
+     "daily_change": 29
+    },
+    {
+     "date": "2026-12-30",
+     "daily_change": 136
+    },
+    {
+     "date": "2026-12-31",
+     "daily_change": 96
+    }
+   ]
+  },
+  {
+   "genre": "風景",
+   "genre_key": "scenery",
+   "username": "taiyo_travel.step",
+   "followers_2026_12_31": 7791,
+   "followers_2027_01_01": 7799,
+   "followers_current": 7811,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": 12,
+   "delta_7d": {
+    "delta": 65,
+    "growth_display": "Follower count is up 0.8% over the past 7 days"
+   },
+   "delta_30d": {
+    "delta": 1106,
+    "growth_display": "Follower count is up 16.5% over the past 30 days"
+   },
+   "new_posts_count": 1,
+   "new_posts": [
+    {
+     "published_jst_est": "2027-01-02 20:11",
+     "type": "video",
+     "views_play_count": 941,
+     "likes": 34,
+     "comments": 7,
+     "url": "https://www.instagram.com/reel/DhsPNs3vK_8/",
+     "caption_first_line": "🌱"
+    }
+   ],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-03",
+     "daily_change": 59
+    },
+    {
+     "date": "2026-12-04",
+     "daily_change": 83
+    },
+    {
+     "date": "2026-12-05",
+     "daily_change": 43
+    },
+    {
+     "date": "2026-12-06",
+     "daily_change": 52
+    },
+    {
+     "date": "2026-12-07",
+     "daily_change": 28
+    },
+    {
+     "date": "2026-12-08",
+     "daily_change": 62
+    },
+    {
+     "date": "2026-12-09",
+     "daily_change": 42
+    },
+    {
+     "date": "2026-12-10",
+     "daily_change": 40
+    },
+    {
+     "date": "2026-12-11",
+     "daily_change": 208
+    },
+    {
+     "date": "2026-12-12",
+     "daily_change": 89
+    },
+    {
+     "date": "2026-12-13",
+     "daily_change": 37
+    },
+    {
+     "date": "2026-12-14",
+     "daily_change": 27
+    },
+    {
+     "date": "2026-12-15",
+     "daily_change": 31
+    },
+    {
+     "date": "2026-12-16",
+     "daily_change": 26
+    },
+    {
+     "date": "2026-12-17",
+     "daily_change": 22
+    },
+    {
+     "date": "2026-12-18",
+     "daily_change": 34
+    },
+    {
+     "date": "2026-12-19",
+     "daily_change": 13
+    },
+    {
+     "date": "2026-12-20",
+     "daily_change": 7
+    },
+    {
+     "date": "2026-12-21",
+     "daily_change": 18
+    },
+    {
+     "date": "2026-12-22",
+     "daily_change": 14
+    },
+    {
+     "date": "2026-12-23",
+     "daily_change": 15
+    },
+    {
+     "date": "2026-12-24",
+     "daily_change": 39
+    },
+    {
+     "date": "2026-12-25",
+     "daily_change": 52
+    },
+    {
+     "date": "2026-12-26",
+     "daily_change": 9
+    },
+    {
+     "date": "2026-12-27",
+     "daily_change": 13
+    },
+    {
+     "date": "2026-12-28",
+     "daily_change": 13
+    },
+    {
+     "date": "2026-12-29",
+     "daily_change": 14
+    },
+    {
+     "date": "2026-12-30",
+     "daily_change": 7
+    },
+    {
+     "date": "2026-12-31",
+     "daily_change": 9
+    }
+   ]
+  },
+  {
+   "genre": "風景",
+   "genre_key": "scenery",
+   "username": "inakamera._kko",
+   "followers_2026_12_31": 2116,
+   "followers_2027_01_01": 2134,
+   "followers_current": 2142,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": 8,
+   "delta_7d": {
+    "delta": 129,
+    "growth_display": "Follower count is up 6.4% over the past 7 days"
+   },
+   "delta_30d": {
+    "delta": 1198,
+    "growth_display": "Follower count is up 126.9% over the past 30 days"
+   },
+   "new_posts_count": 1,
+   "new_posts": [
+    {
+     "published_jst_est": "2027-01-02 13:28",
+     "type": "video",
+     "views_play_count": 5449,
+     "likes": 104,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhrhJO6BTDm/",
+     "caption_first_line": "田舎の雪景色❄️"
+    }
+   ],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-03",
+     "daily_change": 63
+    },
+    {
+     "date": "2026-12-04",
+     "daily_change": 67
+    },
+    {
+     "date": "2026-12-05",
+     "daily_change": 35
+    },
+    {
+     "date": "2026-12-06",
+     "daily_change": 44
+    },
+    {
+     "date": "2026-12-07",
+     "daily_change": 85
+    },
+    {
+     "date": "2026-12-08",
+     "daily_change": 77
+    },
+    {
+     "date": "2026-12-09",
+     "daily_change": 39
+    },
+    {
+     "date": "2026-12-10",
+     "daily_change": 50
+    },
+    {
+     "date": "2026-12-11",
+     "daily_change": 69
+    },
+    {
+     "date": "2026-12-12",
+     "daily_change": 21
+    },
+    {
+     "date": "2026-12-13",
+     "daily_change": 38
+    },
+    {
+     "date": "2026-12-14",
+     "daily_change": 34
+    },
+    {
+     "date": "2026-12-15",
+     "daily_change": 25
+    },
+    {
+     "date": "2026-12-16",
+     "daily_change": 26
+    },
+    {
+     "date": "2026-12-17",
+     "daily_change": 93
+    },
+    {
+     "date": "2026-12-18",
+     "daily_change": 65
+    },
+    {
+     "date": "2026-12-19",
+     "daily_change": 33
+    },
+    {
+     "date": "2026-12-20",
+     "daily_change": 30
+    },
+    {
+     "date": "2026-12-21",
+     "daily_change": 30
+    },
+    {
+     "date": "2026-12-22",
+     "daily_change": 49
+    },
+    {
+     "date": "2026-12-23",
+     "daily_change": 38
+    },
+    {
+     "date": "2026-12-24",
+     "daily_change": 29
+    },
+    {
+     "date": "2026-12-25",
+     "daily_change": 29
+    },
+    {
+     "date": "2026-12-26",
+     "daily_change": 27
+    },
+    {
+     "date": "2026-12-27",
+     "daily_change": 37
+    },
+    {
+     "date": "2026-12-28",
+     "daily_change": 24
+    },
+    {
+     "date": "2026-12-29",
+     "daily_change": 14
+    },
+    {
+     "date": "2026-12-30",
+     "daily_change": 12
+    },
+    {
+     "date": "2026-12-31",
+     "daily_change": 15
+    }
+   ]
+  },
+  {
+   "genre": "風景",
+   "genre_key": "scenery",
+   "username": "re_japan31",
+   "followers_2026_12_31": 1480,
+   "followers_2027_01_01": 1484,
+   "followers_current": 1485,
+   "followers_source": "profile",
+   "change_since_prev": 1,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "ACCOUNT_NOT_BUSINESS_OR_CREATOR"
+   },
+   "delta_30d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "ACCOUNT_NOT_BUSINESS_OR_CREATOR"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": []
+  },
+  {
+   "genre": "風景",
+   "genre_key": "scenery",
+   "username": "peaceful.jpn",
+   "followers_2026_12_31": 97,
+   "followers_2027_01_01": 96,
+   "followers_current": 96,
+   "followers_source": "profile",
+   "change_since_prev": 0,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "IG_FOLLOWER_HISTORY_FETCH_FAILED"
+   },
+   "delta_30d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "IG_FOLLOWER_HISTORY_FETCH_FAILED"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": []
+  },
+  {
+   "genre": "風景",
+   "genre_key": "scenery",
+   "username": "tom_kamifurano",
+   "followers_2026_12_31": 1219,
+   "followers_2027_01_01": 1224,
+   "followers_current": 1230,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": 6,
+   "delta_7d": {
+    "delta": 20,
+    "growth_display": "Follower count is up 1.7% over the past 7 days"
+   },
+   "delta_30d": {
+    "delta": 90,
+    "growth_display": "Follower count is up 7.9% over the past 30 days"
+   },
+   "new_posts_count": 1,
+   "new_posts": [
+    {
+     "published_jst_est": "2027-01-02 16:24",
+     "type": "video",
+     "views_play_count": 819,
+     "likes": 148,
+     "comments": 3,
+     "url": "https://www.instagram.com/reel/DhrzX7dxR9s/",
+     "caption_first_line": "上富良野神社に願いを捧げ、2027年を始めることにしました。"
+    }
+   ],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-04",
+     "daily_change": 3
+    },
+    {
+     "date": "2026-12-06",
+     "daily_change": 5
+    },
+    {
+     "date": "2026-12-07",
+     "daily_change": 8
+    },
+    {
+     "date": "2026-12-08",
+     "daily_change": 5
+    },
+    {
+     "date": "2026-12-10",
+     "daily_change": 3
+    },
+    {
+     "date": "2026-12-11",
+     "daily_change": 1
+    },
+    {
+     "date": "2026-12-12",
+     "daily_change": 6
+    },
+    {
+     "date": "2026-12-14",
+     "daily_change": 10
+    },
+    {
+     "date": "2026-12-20",
+     "daily_change": 13
+    },
+    {
+     "date": "2026-12-21",
+     "daily_change": 6
+    },
+    {
+     "date": "2026-12-22",
+     "daily_change": 4
+    },
+    {
+     "date": "2026-12-23",
+     "daily_change": 5
+    },
+    {
+     "date": "2026-12-24",
+     "daily_change": 1
+    },
+    {
+     "date": "2026-12-26",
+     "daily_change": 3
+    },
+    {
+     "date": "2026-12-28",
+     "daily_change": 4
+    },
+    {
+     "date": "2026-12-29",
+     "daily_change": 5
+    },
+    {
+     "date": "2026-12-30",
+     "daily_change": 5
+    },
+    {
+     "date": "2026-12-31",
+     "daily_change": 3
+    }
+   ]
+  },
+  {
+   "genre": "風景",
+   "genre_key": "scenery",
+   "username": "miemovie28",
+   "followers_2026_12_31": 29539,
+   "followers_2027_01_01": 29552,
+   "followers_current": 29548,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": -4,
+   "delta_7d": {
+    "delta": 107,
+    "growth_display": "Follower count is up 0.4% over the past 7 days"
+   },
+   "delta_30d": {
+    "delta": 691,
+    "growth_display": "Follower count is up 2.4% over the past 30 days"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-03",
+     "daily_change": -2
+    },
+    {
+     "date": "2026-12-04",
+     "daily_change": 7
+    },
+    {
+     "date": "2026-12-05",
+     "daily_change": 5
+    },
+    {
+     "date": "2026-12-07",
+     "daily_change": 35
+    },
+    {
+     "date": "2026-12-08",
+     "daily_change": 13
+    },
+    {
+     "date": "2026-12-09",
+     "daily_change": 9
+    },
+    {
+     "date": "2026-12-10",
+     "daily_change": 34
+    },
+    {
+     "date": "2026-12-11",
+     "daily_change": 33
+    },
+    {
+     "date": "2026-12-12",
+     "daily_change": 40
+    },
+    {
+     "date": "2026-12-13",
+     "daily_change": 30
+    },
+    {
+     "date": "2026-12-14",
+     "daily_change": 46
+    },
+    {
+     "date": "2026-12-15",
+     "daily_change": 41
+    },
+    {
+     "date": "2026-12-16",
+     "daily_change": 37
+    },
+    {
+     "date": "2026-12-17",
+     "daily_change": 30
+    },
+    {
+     "date": "2026-12-18",
+     "daily_change": 29
+    },
+    {
+     "date": "2026-12-19",
+     "daily_change": 58
+    },
+    {
+     "date": "2026-12-20",
+     "daily_change": 11
+    },
+    {
+     "date": "2026-12-21",
+     "daily_change": 26
+    },
+    {
+     "date": "2026-12-22",
+     "daily_change": 10
+    },
+    {
+     "date": "2026-12-23",
+     "daily_change": 42
+    },
+    {
+     "date": "2026-12-24",
+     "daily_change": 24
+    },
+    {
+     "date": "2026-12-25",
+     "daily_change": 26
+    },
+    {
+     "date": "2026-12-26",
+     "daily_change": 34
+    },
+    {
+     "date": "2026-12-27",
+     "daily_change": 26
+    },
+    {
+     "date": "2026-12-28",
+     "daily_change": 11
+    },
+    {
+     "date": "2026-12-29",
+     "daily_change": 7
+    },
+    {
+     "date": "2026-12-30",
+     "daily_change": 29
+    }
+   ]
+  },
+  {
+   "genre": "風景",
+   "genre_key": "scenery",
+   "username": "showa_meizin",
+   "followers_2026_12_31": 7372,
+   "followers_2027_01_01": 7369,
+   "followers_current": 7369,
+   "followers_source": "analytics-follower-count-delta(30d)",
+   "change_since_prev": 0,
+   "delta_7d": {
+    "delta": 2,
+    "growth_display": "Follower count is up less than 0.1% over the past 7 days"
+   },
+   "delta_30d": {
+    "delta": -15,
+    "growth_display": "Follower count is down 0.2% over the past 30 days"
+   },
+   "new_posts_count": 1,
+   "new_posts": [
+    {
+     "published_jst_est": "2027-01-02 07:56",
+     "type": "video",
+     "views_play_count": 1312,
+     "likes": 10,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/Dhq7HmGT7nU/",
+     "caption_first_line": "とうとう、昭和のアニメまで作り始めました。笑"
+    }
+   ],
+   "daily_series_30d": [
+    {
+     "date": "2026-12-03",
+     "daily_change": 1
+    },
+    {
+     "date": "2026-12-04",
+     "daily_change": -4
+    },
+    {
+     "date": "2026-12-05",
+     "daily_change": -2
+    },
+    {
+     "date": "2026-12-06",
+     "daily_change": 3
+    },
+    {
+     "date": "2026-12-09",
+     "daily_change": 1
+    },
+    {
+     "date": "2026-12-10",
+     "daily_change": -1
+    },
+    {
+     "date": "2026-12-11",
+     "daily_change": -2
+    },
+    {
+     "date": "2026-12-12",
+     "daily_change": -3
+    },
+    {
+     "date": "2026-12-13",
+     "daily_change": -2
+    },
+    {
+     "date": "2026-12-14",
+     "daily_change": -1
+    },
+    {
+     "date": "2026-12-15",
+     "daily_change": -2
+    },
+    {
+     "date": "2026-12-16",
+     "daily_change": 1
+    },
+    {
+     "date": "2026-12-17",
+     "daily_change": -2
+    },
+    {
+     "date": "2026-12-18",
+     "daily_change": -3
+    },
+    {
+     "date": "2026-12-22",
+     "daily_change": 1
+    },
+    {
+     "date": "2026-12-23",
+     "daily_change": -4
+    },
+    {
+     "date": "2026-12-24",
+     "daily_change": 2
+    },
+    {
+     "date": "2026-12-30",
+     "daily_change": 2
+    }
+   ]
+  },
+  {
+   "genre": "風景",
+   "genre_key": "scenery",
+   "username": "yagio_nostalgicjapan",
+   "followers_2026_12_31": 31,
+   "followers_2027_01_01": 31,
+   "followers_current": 31,
+   "followers_source": "profile",
+   "change_since_prev": 0,
+   "delta_7d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "IG_FOLLOWER_HISTORY_FETCH_FAILED"
+   },
+   "delta_30d": {
+    "delta": null,
+    "growth_display": null,
+    "unobtained_reason": "IG_FOLLOWER_HISTORY_FETCH_FAILED"
+   },
+   "new_posts_count": 0,
+   "new_posts": [],
+   "daily_series_30d": []
+  }
+ ]
+}
