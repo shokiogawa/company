@@ -1,0 +1,15 @@
+{
+  "id": "PARENTING-7D-001",
+  "account": "kosod_zatugaku",
+  "script": "story-draft.md",
+  "status": "draft_pending_claude_script_review",
+  "image": null,
+  "published": false,
+  "owner_approved_publication": false,
+  "hypotheses": [
+    "P1",
+    "P2",
+    "H-P-11"
+  ],
+  "duration_seconds_proposed": 20
+}
