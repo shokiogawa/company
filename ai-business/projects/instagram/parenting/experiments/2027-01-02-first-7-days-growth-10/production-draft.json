@@ -2,7 +2,7 @@
   "id": "PARENTING-7D-001",
   "account": "kosod_zatugaku",
   "script": "story-draft.md",
-  "status": "draft_pending_claude_script_review",
+  "status": "draft_claude_script_review_reflected_image_in_progress",
   "image": null,
   "published": false,
   "owner_approved_publication": false,
@@ -11,5 +11,8 @@
     "P2",
     "H-P-11"
   ],
-  "duration_seconds_proposed": 20
+  "duration_seconds_proposed": 20,
+  "script_review": "conditional_ok_2027-01-02_reflected_primary_abstracts_checked",
+  "caption": "caption.md",
+  "image_prompt": "image-prompt.md"
 }
