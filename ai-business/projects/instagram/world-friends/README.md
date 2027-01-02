@@ -1,5 +1,7 @@
 # 世界の友だち｜Museへの引き継ぎ
 
+**2027-01-02 オーナー決定: 国内漫画 @monotike は [台本・画像のClaude二段階レビュー](domestic-review-workflow.md) を必須とする。旧定期投稿ルールも明示承認済の版のみに適用する。**
+
 日本版 @monotike の日報・計測・分析・仮説の正本は [reports/](reports/README.md)。国際版は [en/reports/](en/reports/README.md) に分離する。全社日報は概要・リンクのみ。
 
 [Museへの依頼｜世界一周シリーズとフォロー獲得の分析](muse-world-tour.md)（2026年12月27日、回答待ち）

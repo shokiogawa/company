@@ -19,8 +19,8 @@
   ],
   "duration_seconds_proposed": 12,
   "primary_metric": "follows_per_10000_views",
-  "status": "draft_pending_publication_approval",
+  "status": "superseded_by_v3_do_not_publish",
   "published": false,
   "owner_approved_publication": false,
-  "notes": "制作のみ承認、v1不採用。案内役別会計、3コマ目の青ざめのみ。価格と換算は店舗例、税など別。"
+  "notes": "制作のみ承認、v1不採用。案内役別会計、3コマ目の青ざめのみ。価格と換算は店舗例、税など別。 2027-01-02 Claudeレビュー修正でv3に置換。公開不可。"
 }

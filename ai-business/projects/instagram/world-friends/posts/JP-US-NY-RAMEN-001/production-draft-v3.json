@@ -1,0 +1,28 @@
+{
+  "id": "JP-US-NY-RAMEN-001",
+  "account": "monotike",
+  "title": "ニューヨーク編｜ラーメン4杯、6,000円で足りる？",
+  "image": "image-v3.png",
+  "image_git_blob": "699e8bcf6a71a5693f7bb08cdcde4c661b8cf950",
+  "image_sha256": "9f9e58f7a629c49f71405f8b6d06b576f81a481c2e2249e5af002ce374e79652",
+  "image_dimensions": [
+    1122,
+    1402
+  ],
+  "caption": "caption-v3.md",
+  "prompt": "prompt-v3.md",
+  "experiment": "experiment.md",
+  "hypotheses": [
+    "H-JP-07",
+    "JP1",
+    "JP4"
+  ],
+  "duration_seconds_proposed": 12,
+  "primary_metric": "follows_per_10000_views",
+  "status": "draft_pending_claude_image_review_and_owner_approval",
+  "published": false,
+  "owner_approved_publication": false,
+  "notes": "Claudeのv2レビューを反映。台本レビュー済、v3画像のClaude再レビュー・オーナー公開承認は未実施。Muse投稿不可。",
+  "script": "script.md",
+  "review": "review-v3.md"
+}
